@@ -1,6 +1,6 @@
 # Sightline reference
 
-Everything about how the theme is built and why it looks the way it does. For a quick start, see the [README](../README.md); for working on the theme with a coding agent, see [CLAUDE.md](../CLAUDE.md).
+How the theme is built and why it looks the way it does. For a quick start, see the [README](../README.md); for working on the theme with a coding agent, see [CLAUDE.md](../CLAUDE.md).
 
 ## Commands
 
@@ -18,17 +18,17 @@ Everything about how the theme is built and why it looks the way it does. For a 
 
 The look borrows from [shadcn/ui](https://ui.shadcn.com) (MIT): quiet neutral surfaces, one brand colour, and hierarchy from type weight and muted text instead of boxes and colour.
 
-| shadcn/ui                                           | In this theme                                                                                                                                                                                                                                                                                                                                                           |
-| --------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `background` / `card` / `border` (zinc)             | canvas `#FAFAFA`, cards `#FFFFFF`, hairline `#E7E7EA` (dark: `#09090B` / `#18181B` / `#27272A`)                                                                                                                                                                                                                                                                         |
-| `foreground` / `muted-foreground`                   | text `#09090B`, muted `#6B6B73`: a touch darker than zinc-500, so it still clears 4.5:1 on the muted track                                                                                                                                                                                                                                                              |
-| `rounded-xl` cards, `rounded-md` controls           | `borders.corners` 12 px for visuals, `borders.controlCorners` 8 px for buttons, slicers and navigators                                                                                                                                                                                                                                                                  |
-| `CardTitle` + `CardDescription`                     | visual titles 16 pt Semibold, subtitles 11 pt muted                                                                                                                                                                                                                                                                                                                     |
-| Charts: `CartesianGrid`, muted ticks                | solid gridlines in the border colour, axis labels in muted text                                                                                                                                                                                                                                                                                                         |
-| `Tabs`                                              | the tile slicer's default style: a muted track with the selected tab raised in white and outlined                                                                                                                                                                                                                                                                       |
-| `Button` variants                                   | `default` = outline, `selected` = primary fill, `secondary` = primary outline                                                                                                                                                                                                                                                                                           |
-| `Table` (`TableHead` / `TableCell` / `TableFooter`) | table and matrix share one anatomy: muted semibold headers over a hairline, regular cells with row hairlines only (no zebra, no vertical rules), and the total row as a light `#FAFAFA` footer band in Semibold rather than Bold. The matrix total column stays white. `Bordered` (table and matrix) adds vertical hairlines in the same colour, for wide numeric grids |
-| Stat card (`section-cards`)                         | the default card puts the muted label above a semibold value                                                                                                                                                                                                                                                                                                            |
+| shadcn/ui                                           | In this theme                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| --------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `background` / `card` / `border` (zinc)             | canvas `#FAFAFA`, cards `#FFFFFF`, hairline `#E7E7EA` (dark: `#09090B` / `#18181B` / `#27272A`)                                                                                                                                                                                                                                                                                                                                        |
+| `foreground` / `muted-foreground`                   | text `#09090B`, muted `#6B6B73`: a touch darker than zinc-500, so it still clears 4.5:1 on the muted track                                                                                                                                                                                                                                                                                                                             |
+| `rounded-xl` cards, `rounded-md` controls           | `borders.corners` 12 px for visuals, `borders.controlCorners` 8 px for buttons, slicers and navigators                                                                                                                                                                                                                                                                                                                                 |
+| `CardTitle` + `CardDescription`                     | visual titles 16 pt Semibold, subtitles 11 pt muted                                                                                                                                                                                                                                                                                                                                                                                    |
+| Charts: `CartesianGrid`, muted ticks                | solid gridlines in the border colour, axis labels in muted text                                                                                                                                                                                                                                                                                                                                                                        |
+| `Tabs`                                              | the tile slicer's default style: a muted track with the selected tab raised in white and outlined                                                                                                                                                                                                                                                                                                                                      |
+| `Button` variants                                   | `default` = outline, `selected` = primary fill, `secondary` = primary outline                                                                                                                                                                                                                                                                                                                                                          |
+| `Table` (`TableHead` / `TableCell` / `TableFooter`) | table and matrix share one anatomy: muted semibold headers over a hairline, regular cells with row hairlines only (no zebra, no vertical rules), and the total row as a light `#FAFAFA` footer band in Semibold rather than Bold. The matrix Total column has the same grey as the total row, so the cell where they meet stays grey. `Bordered` (table and matrix) adds vertical hairlines in the same colour, for wide numeric grids |
+| Stat card (`section-cards`)                         | the default card puts the muted label above a semibold value                                                                                                                                                                                                                                                                                                                                                                           |
 
 Two shadcn habits are left out on purpose. There is no drop shadow, because Power BI renders shadows coarsely; the design gate (`surface/elevation`) fails a global one. And bars stay square, because Power BI has no bar corner radius.
 
@@ -36,31 +36,31 @@ Two shadcn habits are left out on purpose. There is no drop shadow, because Powe
 
 The build aborts if either gate fails.
 
-**`scripts/validate.js`** answers: _is this valid Power BI?_ — JSON schema check against `dist/schema.json`.
+**`scripts/validate.js`** answers: _is this valid Power BI?_ It checks the built theme against the JSON schema in `dist/schema.json`.
 
-**`scripts/lint-design.js`** answers: _is this valid design?_ — a set of checks that turn the design standard into an enforced rule rather than a documented intention:
+**`scripts/lint-design.js`** answers: _is this valid design?_ Its checks turn the design rules into build errors:
 
-| Rule                  | Checks                                                                                                   |
-| --------------------- | -------------------------------------------------------------------------------------------------------- |
-| `contrast/text`       | every text token ≥ 4.5:1 on its declared surface (WCAG 1.4.3 AA)                                         |
-| `contrast/palette`    | every palette slot ≥ 3:1 on canvas **and** card (WCAG 1.4.11)                                            |
-| `contrast/semantic`   | semantic fill colours ≥ 3:1                                                                              |
-| `contrast/affordance` | interactive borders ≥ 3:1 — an invisible border is not an affordance                                     |
-| `contrast/onFill`     | label on a filled selected state ≥ 4.5:1 (light: white on dark, dark: dark on light)                     |
-| `palette/unique`      | no duplicate hex — otherwise two series get the same colour                                              |
-| `palette/length`      | 8 slots maximum                                                                                          |
-| `palette/brand`       | the primary colour must not carry white text below the floor — a filled control needs a darker sibling   |
-| `palette/semantic`    | good/warning/bad colours not spent as an arbitrary category                                              |
-| `ramp/sequential`     | sequential ramp strictly monotonic, direction matching the variant                                       |
-| `type/step`           | adjacent font steps ≥ 1.15× apart                                                                        |
-| `type/collapse`       | `title` ≠ `largeTitle`, `label` ≠ `smallLabel`                                                           |
-| `type/callout`        | KPI headline value ≥ 24 pt                                                                               |
-| `surface/separation`  | at least one of canvas step ≥ 1.08:1, a visible card edge, or elevation separates a visual from the page |
-| `surface/hairline`    | the card edge stays between 1.1:1 and 1.25:1 — below it is invisible, above it reads as a box outline    |
-| `surface/elevation`   | `dropShadow` not enabled globally — Power BI renders it coarsely at every strength                       |
-| `surface/page`        | page background not set to `transparency: 100`                                                           |
-| `surface/shadow`      | no visual carrying both `shadow` **and** `dropShadow`                                                    |
-| `build/palette`       | `dist.dataColors` === `chartPalette`                                                                     |
+| Rule                  | Checks                                                                                                    |
+| --------------------- | --------------------------------------------------------------------------------------------------------- |
+| `contrast/text`       | every text token ≥ 4.5:1 on its declared surface (WCAG 1.4.3 AA)                                          |
+| `contrast/palette`    | every palette slot ≥ 3:1 on canvas **and** card (WCAG 1.4.11)                                             |
+| `contrast/semantic`   | semantic fill colours ≥ 3:1                                                                               |
+| `contrast/affordance` | interactive borders ≥ 3:1, so the edge of a control stays visible                                         |
+| `contrast/onFill`     | label on a filled selected state ≥ 4.5:1 (light: white on dark, dark: dark on light)                      |
+| `palette/unique`      | no duplicate hex, so no two series share a colour                                                         |
+| `palette/length`      | 8 slots maximum                                                                                           |
+| `palette/brand`       | white text on the primary colour must clear the floor, or a filled control needs a darker shade           |
+| `palette/semantic`    | good/warning/bad colours not spent as an arbitrary category                                               |
+| `ramp/sequential`     | sequential ramp strictly monotonic, direction matching the variant                                        |
+| `type/step`           | adjacent font steps ≥ 1.15× apart                                                                         |
+| `type/collapse`       | `title` ≠ `largeTitle`, `label` ≠ `smallLabel`                                                            |
+| `type/callout`        | KPI headline value ≥ 24 pt                                                                                |
+| `surface/separation`  | at least one of canvas step ≥ 1.08:1, a visible card edge, or elevation separates a visual from the page  |
+| `surface/hairline`    | the card edge stays between 1.1:1 and 1.25:1; below that it is invisible, above it reads as a box outline |
+| `surface/elevation`   | `dropShadow` not enabled globally, because Power BI renders it coarsely at every strength                 |
+| `surface/page`        | page background not set to `transparency: 100`                                                            |
+| `surface/shadow`      | no visual carrying both `shadow` **and** `dropShadow`                                                     |
+| `build/palette`       | `dist.dataColors` === `chartPalette`                                                                      |
 
 Thresholds are collected in the `FLOOR` object at the top of `scripts/lint-design.js`.
 
@@ -68,9 +68,7 @@ One rule is wired up but currently inert: `contrast/affordance` iterates `a11y.i
 
 `contrast/palette` normally holds every slot to 3:1. If you fork the theme for a brand whose mandated colour is itself below 3:1, name it in `a11y.markFloorToken`: the floor then drops to that colour's own contrast and the gate says so. No such token is declared here, so the floor is the full 3:1.
 
-Findings can be waived per rule via the `a11y.waivers` map in `src/variables.json` (and `src/themes/dark.json`). A waived finding is reported as _decided, not blocking_ — the reason string is printed with it, so a waiver has to be argued for, not just switched off. **Both variants currently pass with no waivers.**
-
----
+Findings can be waived per rule via the `a11y.waivers` map in `src/variables.json` (and `src/themes/dark.json`). A waived finding is reported as _decided, not blocking_, with its reason printed next to it. Both variants currently pass with no waivers.
 
 ## Project structure
 
@@ -96,15 +94,13 @@ scripts/
 ├── lint-design.js          # gate 2: design rules
 └── fetch-schema.js         # downloads the schema named in src/theme.json
 pbi/Preview.pbip            # preview report: every visual type on the theme
-docs/                       # this reference, screenshots, cover art, parked experiments
+docs/                       # this reference, FAQ, screenshots, cover art, parked experiments
 .github/workflows/build.yml # CI: format check, build with both gates, dist/ up to date
 ```
 
----
-
 ## Token architecture
 
-Every token lives at the top level of `src/variables.json`. These are the groups that exist:
+Every token lives at the top level of `src/variables.json`, in these groups:
 
 | Group          | Contents                                                                  | Notes                                                                                                                                                    |
 | -------------- | ------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -115,32 +111,32 @@ Every token lives at the top level of `src/variables.json`. These are the groups
 | `semantic`     | `positive_fill` · `warning_fill` · `negative_fill` · `neutral_fill`       | status colours, checked by the gate and kept out of the series palette                                                                                   |
 | `sequential`   | `step1` … `step6`                                                         | single-hue ramp for magnitude, darkening as values rise (lightening in dark)                                                                             |
 | `borders`      | `corners` (12) · `controlCorners` (8) · `width` (1) · `color` (`#E7E7EA`) | one edge colour for card edges, dividers and gridlines; `controlCorners` rounds buttons, slicers and navigators                                          |
-| `font`         | `sizes` · `chrome` · `family` · `semibold` · `bold`                       | two size scales — see below                                                                                                                              |
+| `font`         | `sizes` · `chrome` · `family` · `semibold` · `bold`                       | two size scales, see below                                                                                                                               |
 | `gridlines`    | the full gridline property set                                            | applied identically to both axes                                                                                                                         |
 | `buttons`      | `default` · `hover` · `pressed` · `selected` · `secondary`                | each a complete `value` / `background` / `border` triple                                                                                                 |
 | `margin`       | `10`                                                                      | a bare number                                                                                                                                            |
 | `a11y`         | check contract                                                            | tells the gate which token lands on which surface, plus `waivers`                                                                                        |
 
-`dataColors.positive` / `neutral` / `negative` map onto green `#2B8A3E`, slate `#5F6B7A` and red `#C92A2A`. Green and red deliberately do **not** appear in the series palette, so a reader never has to wonder whether a red bar means "bad" or just "category 5".
+`dataColors.positive` / `neutral` / `negative` map onto green `#2B8A3E`, slate `#5F6B7A` and red `#C92A2A`. Green and red are left out of the series palette, so a reader does not have to wonder whether a red bar means "bad" or "category 5".
 
 ### The series palette
 
 8 slots per variant. Contrast is measured against the canvas, the harsher of the two surfaces.
 
-| Slot | Light     | Contrast on `#FAFAFA` | Dark      | Contrast on `#09090B` | Hue                     |
-| ---- | --------- | --------------------- | --------- | --------------------- | ----------------------- |
-| 1    | `#0F766E` | 5.24                  | `#2DD4BF` | 10.69                 | petrol (primary)        |
-| 2    | `#D9480F` | 4.12                  | `#FF8A50` | 8.53                  | orange                  |
-| 3    | `#7B4FD6` | 5.12                  | `#B39BFF` | 8.57                  | violet                  |
-| 4    | `#C2255C` | 5.42                  | `#F06A9B` | 6.86                  | magenta                 |
-| 5    | `#9A6B00` | 4.49                  | `#E0B341` | 10.13                 | ochre                   |
-| 6    | `#5C7F1E` | 4.46                  | `#9CC35A` | 9.82                  | olive                   |
-| 7    | `#2F7CB8` | 4.28                  | `#5EB1F2` | 8.57                  | sky                     |
-| 8    | `#5F6B7A` | 5.20                  | `#9BA6B5` | 8.07                  | slate — use for "Other" |
+| Slot | Light     | Contrast on `#FAFAFA` | Dark      | Contrast on `#09090B` | Hue                |
+| ---- | --------- | --------------------- | --------- | --------------------- | ------------------ |
+| 1    | `#0F766E` | 5.24                  | `#2DD4BF` | 10.69                 | petrol (primary)   |
+| 2    | `#D9480F` | 4.12                  | `#FF8A50` | 8.53                  | orange             |
+| 3    | `#7B4FD6` | 5.12                  | `#B39BFF` | 8.57                  | violet             |
+| 4    | `#C2255C` | 5.42                  | `#F06A9B` | 6.86                  | magenta            |
+| 5    | `#9A6B00` | 4.49                  | `#E0B341` | 10.13                 | ochre              |
+| 6    | `#5C7F1E` | 4.46                  | `#9CC35A` | 9.82                  | olive              |
+| 7    | `#2F7CB8` | 4.28                  | `#5EB1F2` | 8.57                  | sky                |
+| 8    | `#5F6B7A` | 5.20                  | `#9BA6B5` | 8.07                  | slate, for "Other" |
 
 Slot N names the same hue in both variants, so a report keeps its colour meaning when switched to dark.
 
-The order alternates cool and warm hues (petrol, orange, violet, magenta, …) so that the first few series — the common case — stay apart for readers with red-green colour-vision deficiency. **From five series onwards, colour needs a second channel** — direct labels or distinguishable markers. No palette can carry eight hues on colour alone.
+The order alternates cool and warm hues (petrol, orange, violet, magenta, …) so that the first few series, which is what most charts have, stay apart for readers with red-green colour-vision deficiency. From five series on, add a second channel such as direct labels or distinct markers; no palette keeps eight hues apart on colour alone.
 
 Status colours (`semantic`): positive `#2B8A3E` / `#55C26F`, warning `#B35C00` / `#FFA94D`, negative `#C92A2A` / `#FF7676` (light / dark).
 
@@ -148,7 +144,7 @@ Status colours (`semantic`): positive `#2B8A3E` / `#55C26F`, warning `#B35C00` /
 
 Two separate scales, because they scale differently.
 
-**`font.sizes`** — canvas. The 1920×1080 canvas is scaled down to the window width in the browser (typically ~0.78×), so canvas text appears smaller than its point size. That is why the floor is 11 pt, not 9.
+**`font.sizes`** is for the canvas. The 1920×1080 canvas is scaled down to the window width in the browser (typically ~0.78×), so canvas text appears smaller than its point size. That is why the floor is 11 pt, not 9.
 
 | Step   | pt  | Role                                      |
 | ------ | --- | ----------------------------------------- |
@@ -160,41 +156,41 @@ Two separate scales, because they scale differently.
 | `xxl`  | 28  | KPI headline value (`callout`)            |
 | `xxxl` | 36  | hero KPI                                  |
 
-Step ratios 1.18–1.29× — every step reads as hierarchy, not as inconsistency.
+Neighbouring steps are 1.18 to 1.29 times apart, enough to read as a change in level.
 
-**`font.chrome`** — filter pane. The filter pane sits **outside** the canvas and does not scale with it. It therefore needs smaller numbers than the canvas scale: `title` 12, `header` 11, `body` 11. `tooltip` (10) is the hover tooltip (`visualTooltip`): Power BI draws it in screen pixels, so it does not shrink when the canvas is fitted to a smaller window, and at 11 it read about 1.3 times larger than the 13 pt card labels next to it.
+**`font.chrome`** is for the filter pane, which sits outside the canvas and does not scale with it. It needs smaller numbers than the canvas scale: `title` 12, `header` 11, `body` 11. `tooltip` (10) is the hover tooltip (`visualTooltip`): Power BI draws it in screen pixels, so it does not shrink when the canvas is fitted to a smaller window, and at 11 it read about 1.3 times larger than the 13 pt card labels next to it.
 
 ### Weights
 
 Distinguish by weight first, by size second.
 
-| Element                                 | Weight                      |
-| --------------------------------------- | --------------------------- |
-| page and visual titles                  | Semibold                    |
-| table column headers, card labels       | Semibold                    |
-| axes, data labels, legend, table values | Regular                     |
-| KPI headline value                      | **Bold** — and nowhere else |
+| Element                                 | Weight                 |
+| --------------------------------------- | ---------------------- |
+| page and visual titles                  | Semibold               |
+| table column headers, card labels       | Semibold               |
+| axes, data labels, legend, table values | Regular                |
+| KPI headline value                      | Bold, and nowhere else |
 
 ### Gridlines
 
 One `gridlines` group in `src/variables.json`, applied identically by both `def.chart.categoryAxis` and `def.chart.valueAxis`:
 
-| Property               | Value                                          |
-| ---------------------- | ---------------------------------------------- |
-| `gridlineShow`         | `true` — on both axes                          |
-| `gridlineStyle`        | `solid` — a hairline, like shadcn's chart grid |
-| `gridlineColor`        | `borders.color`                                |
-| `gridlineThickness`    | `1`                                            |
-| `gridlineTransparency` | `0`                                            |
-| `gridlineDashCap`      | `square`                                       |
+| Property               | Value                                        |
+| ---------------------- | -------------------------------------------- |
+| `gridlineShow`         | `true`, on both axes                         |
+| `gridlineStyle`        | `solid`, a hairline like shadcn's chart grid |
+| `gridlineColor`        | `borders.color`                              |
+| `gridlineThickness`    | `1`                                          |
+| `gridlineTransparency` | `0`                                          |
+| `gridlineDashCap`      | `square`                                     |
 
 Because both axes read the same group, a bar chart gets a grid across its category axis too. Turning that off means splitting the group, or overriding `gridlineShow` in `categoryAxis.json`. See _Known limitations_.
 
 ### Data labels
 
-`def.chart.labels` sets `show: false`; report authors switch them on where they help, and the labels themselves carry no `labelPrecision`, so they inherit the measure's number format instead of rendering whole numbers as `1234.0`. `labelPrecision` does still survive in three other places — `def.chart.totals` (`1`), `filledMap` (`1`) and `pivotTable` (`0`).
+`def.chart.labels` sets `show: false`; report authors switch them on where they help, and the labels themselves carry no `labelPrecision`, so they inherit the measure's number format instead of rendering whole numbers as `1234.0`. It is still set in three other places: `def.chart.totals` (`1`), `filledMap` (`1`) and `pivotTable` (`0`).
 
-`scripts/build.js` adds label precision for some visual types after the visual files are merged (`LABEL_PRECISION`). Without it, percentages render with Power BI's automatic two decimals (`15,47%`, `€ 3M (19,84%)`), and the funnel's automatic millions turn small stages into `€ 0M`. The build sets `percentageLabelPrecision: 0` on `pieChart`, `donutChart` and `funnel`, `labelPrecision: 1` on `funnel`, and `labelPrecision: 0` on the two `hundredPercentStacked*` bar/column types — in every style. These cannot live in the shared preset label objects: `percentageLabelPrecision` exists only on those three visuals, and `labelPrecision: 0` on an ordinary bar chart would turn `€ 1,3M` into `€ 1M`.
+`scripts/build.js` adds label precision for some visual types after the visual files are merged (`LABEL_PRECISION`). Without it, percentages render with Power BI's automatic two decimals (`15,47%`, `€ 3M (19,84%)`), and the funnel's automatic millions turn small stages into `€ 0M`. The build sets `percentageLabelPrecision: 0` on `pieChart`, `donutChart` and `funnel`, `labelPrecision: 1` on `funnel`, and `labelPrecision: 0` on the two `hundredPercentStacked*` bar/column types, in every style. These settings cannot live in the shared preset label objects: `percentageLabelPrecision` exists only on those three visuals, and `labelPrecision: 0` on an ordinary bar chart would turn `€ 1,3M` into `€ 1M`.
 
 ### Button states
 
@@ -205,15 +201,13 @@ Light variant, from the `buttons` group. `value.fontFamily` is Segoe UI Semibold
 | `default`  | `otherColors.white`            | `otherColors.text` | `#E7E7EA`, 1 px            |
 | `hover`    | `#F4F4F5`                      | `otherColors.text` | `#E7E7EA`, 1 px            |
 | `pressed`  | `#E4E4E7`                      | `otherColors.text` | `#D4D4D8`, 1 px            |
-| `selected` | `dataColors.primary` `#0F766E` | white — **5.47:1** | `dataColors.primary`, 1 px |
+| `selected` | `dataColors.primary` `#0F766E` | white, 5.47:1      | `dataColors.primary`, 1 px |
 
 A `buttons.secondary` set mirrors these four with a transparent ground and the primary colour as text and border.
 
-The dark variant inverts the selected state: `#09090B` on `#2DD4BF` is **10.69:1**. White on that same petrol would be 1.86:1 — the mistake an automatically derived dark variant makes.
+The dark variant inverts the selected state: `#09090B` on `#2DD4BF` is 10.69:1. White on the same petrol would be 1.86:1, which is what a dark variant derived automatically from the light one gets wrong.
 
-There is no `focus` state: Power BI does not expose focus-ring styling as a theme property. The standard relies on the Power BI default — do not override it.
-
----
+There is no `focus` state: Power BI does not expose focus-ring styling as a theme property, so the Power BI default applies. Do not override it.
 
 ## Template syntax
 
@@ -258,17 +252,15 @@ Not everything belongs at the top. `labels` stays per visual: its shared default
 
 When moving anything up a level, compare screenshots of every preview page before and after. The move into the wildcards was checked this way: every page was pixel-identical apart from map tiles, which load asynchronously.
 
----
-
 ## Common tasks
 
 ### Change a colour
 
-In `src/variables.json` only. If the design gate aborts, the new colour is below a contrast threshold — the message names the actual and the required value.
+In `src/variables.json` only. If the design gate aborts, the new colour is below a contrast threshold; the message names the actual and the required value.
 
 ### Add a new data colour to the series palette
 
-Extend `chartPalette` in `src/variables.json` **and** `src/themes/dark.json`. The gate checks uniqueness, length and contrast on both surfaces.
+Extend `chartPalette` in `src/variables.json` and `src/themes/dark.json`. The gate checks uniqueness, length and contrast on both surfaces.
 
 ### Add a new visual
 
@@ -315,7 +307,7 @@ plus `dataColors.primary_tint`. Each one sets its own `layout`, `value`, `fillCu
 | `Accent Tiles` | hairline tiles, the selected one tinted with a 4 px left accent bar and a second line  | multi     | categories with their share    |
 
 The second line in `Stepper`, `Value Chips` and `Accent Tiles` comes from the **Highlight
-label** well (PBIR role `Label`): put a measure there. **Tile size comes from the preset.**
+label** well (PBIR role `Label`): put a measure there. Tile size comes from the preset.
 `layout.rowCount` and `columnCount` from a theme are ignored (Desktop 2.160.1233), but
 `autoGrid` (_Fit to space_) together with `showFixedSize` and `fixedWidth` works, and
 `customizePadding` must be on for the width to apply. So every preset except `Segmented` and
@@ -341,73 +333,73 @@ the single-select presets use it.
 
 `Default` and `None` are left alone. `Default` already is `"*"`, and `None` stays the escape hatch for conditional cell colours.
 
-`Tab` is the name of one of Power BI's own button-slicer presets. Without a theme style of that name, a slicer set to it inherited the `"*"` selected state — white text on a transparent fill, so the selected tab disappeared. The theme's `Tab` is a copy of `Text Slicer` without its forced single select: primary-coloured text plus an underline on the selected item.
+`Tab` is the name of one of Power BI's own button-slicer presets. Without a theme style of that name, a slicer set to it inherited the `"*"` selected state: white text on a transparent fill, so the selected tab disappeared. The theme's `Tab` is a copy of `Text Slicer` without its forced single select: primary-coloured text plus an underline on the selected item.
 
-`ganttChart` (the native Gantt, preview since Desktop 2.159) has a `"*"` style built only from existing tokens: the primary colour cascading from `row.color`, `borders.color` row dividers, the shared gridline tokens on the time axis, and table typography for the column panel. Bars sit at `transparency: 65`, and progress is drawn in the full colour on top (`progress.customizeColor`, `relativeHeight: 100`). Done work therefore reads as solid and open work as pale. Power BI's default does the opposite — a white overlay that makes finished tasks look faded. None of the Gantt objects take `$id`. Its columns must be measures (`SELECTEDVALUE` behind `ISINSCOPE`): a text column in the Columns well becomes an extra grouping level and replaces the task label.
+`ganttChart` (the native Gantt, preview since Desktop 2.159) has a `"*"` style built only from existing tokens: the primary colour cascading from `row.color`, `borders.color` row dividers, the shared gridline tokens on the time axis, and table typography for the column panel. Bars sit at `transparency: 65`, and progress is drawn in the full colour on top (`progress.customizeColor`, `relativeHeight: 100`). Done work therefore reads as solid and open work as pale. Power BI's default does the opposite: a white overlay makes finished tasks look faded. None of the Gantt objects take `$id`. Its columns must be measures (`SELECTEDVALUE` behind `ISINSCOPE`): a text column in the Columns well becomes an extra grouping level and replaces the task label.
 
-### `KPI Tile` — the web-style stat card
+### `KPI Tile`: a web-style stat card
 
-The style for KPI rows. It derives from `KPI Card` and changes only what made that card look cramped: a muted 13 px label above a 28 px Semibold value, no accent bar, no divider, comparison lines in 11 px (muted title, value in text colour, delta muted), and real breathing room.
+The style for KPI rows. It derives from `KPI Card` and changes only what made that card look cramped: a muted 13 px label above a 28 px Semibold value, no accent bar, no divider, comparison lines in 11 px (muted title, value in text colour, delta muted), and more space around the content.
 
-The breathing room comes from `padding[$id=default]` with `leftMargin` / `rightMargin` / `topMargin` / `bottomMargin` (24 / 24 / 24 / 16). The `top` / `left` / … keys in the same entry do **not** move the content (that was checked on the render). Neither do the container padding VCO or `layout.paddingUniform` — both shrink or shift the whole tile — nor `cardCalloutArea` padding, which clips the label and value inside a fixed-height area. Empty deltas use `showBlankAs: " "`: an empty string renders as "(Blank)".
+The space comes from `padding[$id=default]` with `leftMargin` / `rightMargin` / `topMargin` / `bottomMargin` (24 / 24 / 24 / 16). The `top` / `left` / … keys in the same entry do not move the content (checked on the render). Neither do the container padding VCO or `layout.paddingUniform`, which shrink or shift the whole tile, nor `cardCalloutArea` padding, which clips the label and value inside a fixed-height area. Empty deltas use `showBlankAs: " "`: an empty string renders as "(Blank)".
 
 Data-driven colour (red when behind target) belongs on the visual as a conditional `value.fontColor` or `referenceLabelValue.valueFontColor`; the theme cannot know the sign.
 
-### The inverted pair — `Dark KPI Card` and `Dark Panel`
+### The inverted pair: `Dark KPI Card` and `Dark Panel`
 
 Two opt-in styles that put an inverted, dark plane on the page: a hero KPI band
-at the top of a report, a dark section behind a group of visuals, a cover strip. They are
-siblings — same surface, same border, same accent — so a `shape` set to `Dark Panel` can
+at the top of a report, a dark section behind a group of visuals, a cover strip. They share
+the surface, border and accent, so a `shape` set to `Dark Panel` can
 sit directly behind or beside `cardVisual` tiles set to `Dark KPI Card` without a seam.
 
-|         | `cardVisual` → `Dark KPI Card`                            | `shape` → `Dark Panel`                                                             |
-| ------- | --------------------------------------------------------- | ---------------------------------------------------------------------------------- |
-| Surface | `darkPanel.surface`, corner radius from `borders.corners` | same                                                                               |
-| Edge    | no outline — the fill is the edge                         | 1 px `darkPanel.border` outline                                                    |
-| Accent  | inner top-left glow, no accent bar, no divider            | none — the shape visual's glow is outer-only and reads as a halo on a light canvas |
-| Type    | label `s` muted / value `xxl` bold white                  | text `m` semibold white, title `xl` bold                                           |
-| Padding | 24 px sides and top, 16 px bottom, like `KPI Tile`        | 16 / 12 px text margins                                                            |
+|         | `cardVisual` → `Dark KPI Card`                            | `shape` → `Dark Panel`                                                            |
+| ------- | --------------------------------------------------------- | --------------------------------------------------------------------------------- |
+| Surface | `darkPanel.surface`, corner radius from `borders.corners` | same                                                                              |
+| Edge    | no outline; the fill is the edge                          | 1 px `darkPanel.border` outline                                                   |
+| Accent  | inner top-left glow, no accent bar, no divider            | none; the shape visual's glow is outer-only and reads as a halo on a light canvas |
+| Type    | label `s` muted / value `xxl` bold white                  | text `m` semibold white, title `xl` bold                                          |
+| Padding | 24 px sides and top, 16 px bottom, like `KPI Tile`        | 16 / 12 px text margins                                                           |
 
 **`$id` is per object, not per visual.** On `cardVisual` the style entries need
 `"$id": "default"` or they no-op. On `shape` it splits: `fill`, `shadow` and `outline`
-need it — without `$id` on `outline`, `lineColor` is dropped and Desktop draws its own
-default stroke instead — while the `shape` object must **not** have it, or the corner
+need it (without `$id` on `outline`, `lineColor` is dropped and Desktop draws its own
+default stroke), while the `shape` object must not have it, or the corner
 radius and `tileShape` are silently dropped and the rectangle comes back square. The
 `"*"` block in `src/visuals/shape.json` already encodes the split; follow it
-object by object. Verified by render and pixel-check, not by schema.
+object by object. This was checked on the render with a pixel check; the schema does not say so.
 
-**Chrome colours belong to the page, not to the panel.** Both styles' container `title`
-and `subTitle` draw _above_ the visual, on the page surface — so they use
+**Chrome colours belong to the page.** Both styles' container `title`
+and `subTitle` draw _above_ the visual, on the page surface, so they use
 `otherColors.text` / `text_muted`, not the light `darkPanel` tokens. Only the card's own
 label/value and the shape's `text` object sit on the dark fill. Related: a card preset
 that hides the title hides the subtitle with it, so a label on a `Dark KPI Card` has to
 go in the title slot.
 
-Both draw from a dedicated `darkPanel` token block in `src/variables.json`, **not** from
-`surfaces` / `borders` / `dataColors` — the default `"*"` look is untouched. The dark
+Both draw from a dedicated `darkPanel` token block in `src/variables.json`, not from
+`surfaces`, `borders` or `dataColors`, so the default `"*"` look stays as it is. The dark
 variant overrides `darkPanel` in `src/themes/dark.json`: on a dark canvas the panel cannot
 go darker than the page, so it becomes a _raised_ slightly teal plane (`#1A2624`) instead of
 a sunken near-black one.
 
-Everything is opt-in per visual, exactly like a chart preset: pick it under
+Like a chart preset, both are picked per visual under
 **Format visual → Style preset**.
 
 ### Card trend charts (sparklines)
 
 Since the November 2026 release (Desktop 2.160, theme schema 2.160) a card draws a small
 chart under its value once a field sits in **Trend axis (Preview)**. In PBIR that well is the
-query role `TrendVisualCategory`. The chart is a real chart, not an image, so the theme styles
+query role `TrendVisualCategory`. It is a real chart, so the theme styles
 it like every other chart. The look comes from `"*"` and carries into every card preset:
 
-| Object                  | What the theme sets                                                                                                                                                                                         |
-| ----------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `lineTrendVisual`       | 2 px solid, `linear`, no markers, no area fill — the same line as `lineChart` `"*"`. Markers, when switched on, are 5 px circles in the line colour; area fill, when switched on, sits at 85 % transparency |
-| `barColumnTrendVisual`  | no column border, labels `OutsideEnd`                                                                                                                                                                       |
-| `cartesianTrendVisual`  | both axes off (sparkline). When switched on, axis labels and data labels are `xs` in `text_muted`, like every other chart                                                                                   |
-| `valueAxis`             | hairline gridlines in `gridlines.*`                                                                                                                                                                         |
-| `trendVisualLibrary`    | tooltip on, legend off (`xs`, `text_muted`, top when switched on), padding                                                                                                                                  |
-| `shapeMapTrendVisual`   | `sequential.step1` → `step5`, card-coloured borders                                                                                                                                                         |
-| `divider` (colour only) | `borders.color`. Power BI draws a divider between value and trend on the default card; without this it is near-white in the dark variant                                                                    |
+| Object                  | What the theme sets                                                                                                                                                                                        |
+| ----------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `lineTrendVisual`       | 2 px solid, `linear`, no markers, no area fill, the same line as `lineChart` `"*"`. Markers, when switched on, are 5 px circles in the line colour; area fill, when switched on, sits at 85 % transparency |
+| `barColumnTrendVisual`  | no column border, labels `OutsideEnd`                                                                                                                                                                      |
+| `cartesianTrendVisual`  | both axes off (sparkline). When switched on, axis labels and data labels are `xs` in `text_muted`, like every other chart                                                                                  |
+| `valueAxis`             | hairline gridlines in `gridlines.*`                                                                                                                                                                        |
+| `trendVisualLibrary`    | tooltip on, legend off (`xs`, `text_muted`, top when switched on), padding                                                                                                                                 |
+| `shapeMapTrendVisual`   | `sequential.step1` → `step5`, card-coloured borders                                                                                                                                                        |
+| `divider` (colour only) | `borders.color`. Power BI draws a divider between value and trend on the default card; without this it is near-white in the dark variant                                                                   |
 
 The series colour is not set: the first trend series takes `dataColors[0]`, further custom
 values take the next palette slots. Only `Dark KPI Card` overrides it, with
@@ -420,7 +412,7 @@ card's own content margin, so the line starts under the label and value: `{{marg
 measurement on Desktop 2.160.1233.
 
 **Height.** `KPI Tile` needs 200 px for a trend: at 112 px the value is clipped, at 152 px the
-chart is a flat strip. `Record View` is a label–value list and has no room for a trend at any
+chart is a flat strip. `Record View` is a list of labels and values and has no room for a trend at any
 height; use another preset for cards with a trend axis.
 
 **The y-axis starts at zero.** A measure that moves between 1.0 M and 1.5 M therefore draws a
@@ -438,7 +430,7 @@ the label. The icon itself is an image URL set on the visual per value (see _Car
 the image slot_ under _Known pitfalls_); without one the card looks like `KPI Tile`. It needs
 the same 112 px as `KPI Tile` without comparison lines.
 
-The chart **beside** the value is not reachable yet. Schema 2.160 offers
+The chart beside the value is not reachable yet. Schema 2.160 offers
 `layout.collage: "ChartRight"` (and `ChartLeft`, `ChartTopRight` and others), but on Desktop
 2.160.1233 it changed nothing, neither from the theme (with or without `$id`) nor set on the
 visual, on cards without reference labels. CLI 0.5.0 knows only `None`, `Default` and
@@ -456,62 +448,59 @@ _Known pitfalls_). The same filter may explain the [parked slicer objects](parke
 The trend objects carry no `$id`. They render with or without `"$id": "default"`; the theme
 follows the form Desktop's own **Save as style preset** writes, which has none.
 
----
-
 ## Chart style presets
 
 Every chart type ships named presets. They appear in Power BI Desktop under
-**Format visual → Style preset** and change **nothing** about the default look —
-`"*"` remains the standard, a preset is a deliberate per-visual decision.
+**Format visual → Style preset** and leave the default look alone:
+`"*"` stays the standard, and a preset is chosen per visual.
 
 The goal is a shared vocabulary: "Minimal" means the same thing on every chart type.
 
-| Preset         | Axes          | Gridlines  | Legend     | Data labels   | For                                                                            |
-| -------------- | ------------- | ---------- | ---------- | ------------- | ------------------------------------------------------------------------------ |
-| _(no preset)_  | both          | value axis | top        | off           | default, widest use                                                            |
-| `Labelled`     | category only | off        | top        | **on**        | exact values matter more than comparison — direct labelling instead of an axis |
-| `Minimal`      | category only | off        | **off**    | **on**        | dashboard tiles, small multiples                                               |
-| `Dense`        | both, 11 pt   | value axis | top        | off           | many categories, narrow marks                                                  |
-| `Presentation` | both, 13 pt   | value axis | top, 13 pt | **on**, 13 pt | slides, management readouts                                                    |
-| `Comparison`   | both          | value axis | **bottom** | off           | reading several series against each other                                      |
+| Preset         | Axes          | Gridlines  | Legend     | Data labels   | For                                                                     |
+| -------------- | ------------- | ---------- | ---------- | ------------- | ----------------------------------------------------------------------- |
+| _(no preset)_  | both          | value axis | top        | off           | default, widest use                                                     |
+| `Labelled`     | category only | off        | top        | **on**        | exact values matter more than comparison; labels replace the value axis |
+| `Minimal`      | category only | off        | **off**    | **on**        | dashboard tiles, small multiples                                        |
+| `Dense`        | both, 11 pt   | value axis | top        | off           | many categories, narrow marks                                           |
+| `Presentation` | both, 13 pt   | value axis | top, 13 pt | **on**, 13 pt | slides, management readouts                                             |
+| `Comparison`   | both          | value axis | **bottom** | off           | reading several series against each other                               |
 
 **Availability.** `Labelled` · `Minimal` · `Dense` · `Presentation` · `Comparison` on
 `columnChart`, `barChart`, `clusteredColumnChart`, `clusteredBarChart`,
 `hundredPercentStacked{Bar,Column}Chart`, `waterfallChart`, `ribbonChart`, `scatterChart`.
 `Labelled` · `Minimal` · `Presentation` on `donutChart`, `pieChart`, `treemap` and `funnel`.
-The area and combo charts — `areaChart`, `stackedAreaChart`,
+The area and combo charts (`areaChart`, `stackedAreaChart`,
 `hundredPercentStackedAreaChart`, `lineClusteredColumnComboChart`,
-`lineStackedColumnComboChart` — carry those three plus `Smooth`.
+`lineStackedColumnComboChart`) carry those three plus `Smooth`.
 
 ### Line presets
 
 `lineChart` has its own, because with lines the interpolation changes the statement:
 
-| Preset        | Effect                                                                            |
-| ------------- | --------------------------------------------------------------------------------- |
-| _(no preset)_ | **straight segments**, 2 px, no markers                                           |
-| `Markers`     | straight segments + circle markers — few data points, exact sample points visible |
-| `Smooth`      | monotoneX smoothing — only when the curve matters more than the individual value  |
-| `Step`        | steps (center) — states and rates that stay constant between points               |
-| `Labelled`    | markers + direct labelling, value axis off                                        |
-| `Sparkline`   | no axes, gridlines, legend or labels — for tiles                                  |
+| Preset        | Effect                                                                 |
+| ------------- | ---------------------------------------------------------------------- |
+| _(no preset)_ | straight segments, 2 px, no markers                                    |
+| `Markers`     | straight segments with circle markers, for charts with few data points |
+| `Smooth`      | monotoneX smoothing, when the curve matters more than single values    |
+| `Step`        | steps (center), for states and rates that stay constant between points |
+| `Labelled`    | markers + direct labelling, value axis off                             |
+| `Sparkline`   | no axes, gridlines, legend or labels, for tiles                        |
 
 **The default is `linear`, not `smooth`.** Power BI smooths line and area charts by
 default; a smoothed curve invents values between the data points and over-/undershoots
 at extrema. The theme sets `lineStyles.lineChartType: "linear"` on `lineChart` and on all
 area and combo charts. If you want the curve, take `Smooth`.
 
-> The property is called **`lineChartType`** (`linear` · `smooth` · `step`), not
-> `interpolation` — the latter does appear in the JSON schema but is rejected by
-> Power BI. Verify with
+> The property is `lineChartType` (`linear` · `smooth` · `step`). The JSON schema
+> also lists `interpolation`, but Power BI rejects it. Check with
 > `powerbi-report-author formatting describe-object lineChart lineStyles`.
 
 ### Why stacked charts get no segment labels
 
-`Labelled`/`Minimal`/`Presentation` switch on **no** data labels for `stackedAreaChart`,
+`Labelled`/`Minimal`/`Presentation` switch on no data labels for `stackedAreaChart`,
 `hundredPercentStackedAreaChart` and both combo charts: with 12 categories × 4 series
-that would be 48 labels stacked on top of each other. `labelDensity` does not help there
-— Power BI ignores it for these types. Instead `totals` carries the value: one label per
+that would be 48 labels stacked on top of each other. `labelDensity` does not help,
+because Power BI ignores it for these types. `totals` carries the value instead: one label per
 category. For stacked columns Power BI does this by itself.
 
 ### Preset sources
@@ -544,12 +533,12 @@ Wiring a preset into a visual file:
 **Only set objects the visual type actually knows.** `funnel` has no ordinary
 `categoryAxis`, `donutChart` no `labels.enableBackground`, `waterfallChart` no gridline
 properties on the category axis, and `innerPadding` exists only where there are bars (not
-on area charts). Mistakes like these show up neither in the build nor in the schema gate —
+on area charts). Neither the build nor the schema gate catches these;
 only `powerbi-report-author validate <report>` reports them as
 `PBIR_THEME_VISUAL_PROP_UNKNOWN`. Run it once after every preset change.
 
 That is why there are side variants for types with a differing property set:
-`categoryAxisBars` (with `innerPadding` — bar thickness, 10 / 20 / 35 depending on the
+`categoryAxisBars` (with `innerPadding` for bar thickness, 10 / 20 / 35 depending on the
 preset), `categoryAxisPlain` (without gridline properties, for `waterfallChart`) and
 `labelsThinned` (with `labelDensity`, for `lineChart`).
 
@@ -561,14 +550,12 @@ preset), `categoryAxisPlain` (without gridline properties, for `waterfallChart`)
 
 `src/visuals/page.json` → `pageSize`.
 
----
-
 ## Known pitfalls
 
 - **Set axis and label colours explicitly.** `labelColor` in `categoryAxis`/`valueAxis` and `color` in `labels` have to be set, otherwise Power BI inherits `backgroundLight` or picks auto-contrast.
 - **Tokens keep their JSON type.** `"{{borders.corners}}"` becomes the number `12`, not the string `"12"`, so numeric properties need numeric tokens.
 - **6-digit hex only.** The gate's contrast parser rejects 8-digit alpha hex and reports it as a violation.
-- **Do not edit `dist/` by hand** — it is overwritten on every build.
+- **Do not edit `dist/` by hand.** The build overwrites it.
 - **Legend position** is called `Top`, not `TopLeft`. `gridlineDashCap` only knows `none`, `round`, `square`.
 - **Canvas size via theme** requires schema 2.152 / March 2026 or later.
 - **Card tiles draw their own corners.** A card preset that switches the container border off draws its tile with `shapeCustomRectangle`, and a preset that does not set it inherits `"*"`. The theme sets `borders.corners` on `"*"` and on every card preset, so cards and containers have the same radius.
@@ -588,13 +575,11 @@ preset), `categoryAxisPlain` (without gridline properties, for `waterfallChart`)
   Desktop writes into the report's `visual.json` files (`2.15.0` for Desktop 2.160). Found with
   the card trend objects; see _Card trend charts_.
 
----
-
 ## Not controllable via a theme
 
-- **The "Pages" pane** (page navigation on the left) and the **collapsed "Filters" bar** on the right are Power BI Service chrome. No theme reaches them. Their size follows browser zoom and Windows display scaling — not the theme. Only the **expanded** filter pane is styleable, via `page.outspacePane` and `page.filterCard` (see `font.chrome`).
+- **The "Pages" pane** (page navigation on the left) and the **collapsed "Filters" bar** on the right are Power BI Service chrome. No theme reaches them. Their size follows browser zoom and Windows display scaling. Only the expanded filter pane is styleable, via `page.outspacePane` and `page.filterCard` (see `font.chrome`).
 - **Treemap label colour.** `treemap.categoryLabels.color` and `treemap.labels.color`
-  exist as properties but are ignored — Power BI enforces auto-contrast and writes the
+  exist as properties but are ignored: Power BI forces auto-contrast and writes the
   labels white. The theme still sets them, in case Power BI ever respects them. Setting
   `stylePreset: 'None'` on the visual does not help either.
 - **A text-only action button renders blank.** A button whose text is set but which has no
@@ -605,13 +590,11 @@ preset), `categoryAxisPlain` (without gridline properties, for `waterfallChart`)
 - Focus ring / keyboard focus styling
 - Drillthrough styling
 - Tooltip visual styling (global defaults only)
-- Excluding individual pages — the theme applies report-wide
-
----
+- Excluding individual pages (the theme applies to the whole report)
 
 ## Known limitations
 
-The build gates check the theme file: its schema and the design rules above. Nothing below is covered by them. These points are known and documented, not waived, and some are only visible in Power BI itself.
+The build gates check the theme file: its schema and the design rules above. Nothing below is covered by them. Some of them only show in Power BI itself.
 
 **`powerbi-report-author validate` is not fully green on reports using this theme.** A report that imports it gets these findings from the CLI (0.5.0, Desktop 2.159). They are safe to ignore:
 
@@ -629,6 +612,4 @@ Anything else `validate` reports is a real problem.
 
 **Schema 2.159 slicer objects are in the schema but not themeable.** See [docs/parked-slicer-objects.md](parked-slicer-objects.md) for the tested behaviour and the parked JSON.
 
-**Classic `slicer` dropdown box** (`slicer.dropdown`) is themed and verified on Desktop 2.159: `borders.color` hairline, `borders.corners` radius, `text_muted` chevron. It also needs `accentBarShow: false` — otherwise the box's default accent bar draws a darker underline over the bottom edge.
-
----
+**Classic `slicer` dropdown box** (`slicer.dropdown`) is themed and verified on Desktop 2.159: `borders.color` hairline, `borders.corners` radius, `text_muted` chevron. It also needs `accentBarShow: false`; otherwise the box's default accent bar draws a darker underline over the bottom edge.

@@ -2,7 +2,7 @@
 
 Report theme schema 2.159 lists `selectionBox`, `dropdownButton`, `dropdownMenu`, `pills`, `search` and `selectedOnly` for `listSlicer` (plus `data.dropdownMode` as a `Dropdown` style), and `search` / `selectedOnly` for `advancedSlicerVisual`.
 
-Power BI Desktop 2.159 renders these when they are set **on the visual**, but ignores them **from a theme** — with or without `"$id": "default"`, and even in a minimal theme that sets nothing else. The visual code takes these parts' defaults from the theme _palette_ (`foregroundNeutralSecondary` and so on), not from `visualStyles`. They were therefore taken out of the theme.
+Power BI Desktop 2.159 renders these when they are set on the visual, but ignores them in a theme, with or without `"$id": "default"` and even in a minimal theme that sets nothing else. The visual code takes these parts' defaults from the theme _palette_ (`foregroundNeutralSecondary` and so on), not from `visualStyles`. They were therefore taken out of the theme.
 
 To try again on a newer Desktop release: merge each block into the `"*"` style of its visual (and `Dropdown` next to `"*"` in `listSlicer`), rebuild, and first compare one property set on a test visual against the same property coming from the theme. The placeholder text `All` matches the classic dropdown.
 

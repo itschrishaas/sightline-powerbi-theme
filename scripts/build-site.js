@@ -344,13 +344,13 @@ function landing() {
       '<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>',
     ],
     [
-      "Accessible by construction",
+      "Contrast checked on every build",
       "Series colours clear WCAG 3:1 on the canvas, text clears 4.5:1. A build that misses either never reaches dist/.",
       '<path d="M20 6 9 17l-5-5"/>',
     ],
     [
-      "Light and dark, one source",
-      "The dark variant overrides tokens, not templates, so a fix lands in both. Slot N names the same hue in both.",
+      "Light and dark from one source",
+      "The dark variant only overrides tokens, so a fix to a template lands in both. Slot N is the same hue in both.",
       '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
     ],
     [
@@ -384,8 +384,8 @@ function landing() {
 <main>
 <div class="wrap hero">
 <span class="pill"><b>v${pkg.version}</b> Power BI report theme · light and dark · MIT</span>
-<h1>A Power BI theme that passes a design review.</h1>
-<p class="lead">Sightline styles every Power BI visual from design tokens, in a calm, web-app look after shadcn/ui. Every build is checked for WCAG contrast before it ships.</p>
+<h1>A Power BI report theme, light and dark.</h1>
+<p class="lead">Sightline styles every Power BI visual from one set of design tokens, in a look modelled on shadcn/ui. The build checks WCAG contrast and stops if a colour fails.</p>
 <div class="actions">
 <a class="btn btn-primary" href="${RELEASE}/theme.json">${ICON.download}Download light</a>
 <a class="btn" href="${RELEASE}/theme.dark.json">${ICON.download}Download dark</a>
@@ -399,8 +399,8 @@ function landing() {
 
 <section><div class="wrap">
 <div class="eyebrow">What you get</div>
-<h2 class="section-title">Power BI defaults, replaced with a design system.</h2>
-<p class="section-lead">Import one file and every visual follows the same rules: one brand colour, quiet neutrals, hairline borders and type that sets the hierarchy.</p>
+<h2 class="section-title">What the theme covers</h2>
+<p class="section-lead">Import one file and every visual gets the same brand colour, neutral greys, hairline borders and type scale.</p>
 <div class="grid">
 ${features.map(([t, d, i]) => `<div class="card"><div class="icon">${SVG(i)}</div><h3>${t}</h3><p>${d}</p></div>`).join("\n")}
 </div>
@@ -408,8 +408,8 @@ ${features.map(([t, d, i]) => `<div class="card"><div class="icon">${SVG(i)}</di
 
 <section><div class="wrap">
 <div class="eyebrow">Palette</div>
-<h2 class="section-title">Eight series colours, checked on every build.</h2>
-<p class="section-lead">Read from the theme tokens when this page was built. The contrast is measured against the page canvas, the harsher of the two surfaces. The swatches follow your system setting: switch between light and dark mode to see the other palette.</p>
+<h2 class="section-title">Eight series colours, checked on every build</h2>
+<p class="section-lead">The values come from the theme tokens when this page is built. The contrast is measured against the page canvas, the harsher of the two surfaces. The swatches follow your system setting: switch between light and dark mode to see the other palette.</p>
 <div class="palette">
 ${swatches()}
 </div>
@@ -417,7 +417,7 @@ ${swatches()}
 
 <section><div class="wrap">
 <div class="eyebrow">In the preview report</div>
-<h2 class="section-title">Every visual type, on fictional data.</h2>
+<h2 class="section-title">Every visual type, on fictional data</h2>
 <p class="section-lead">The repository includes a Power BI project with a page per visual family. Presets: ${presets.map((p) => `<code>${p}</code>`).join(", ")}.</p>
 <div class="gallery">
 <figure><img src="img/product-mix.png" ${size("product-mix.png")} loading="lazy" alt="A product mix dashboard with KPI tiles, a scatter chart, a table and a line chart"><figcaption><b>Product mix.</b> KPI tiles with trend lines and field-parameter tabs.</figcaption></figure>
@@ -435,7 +435,7 @@ ${swatches()}
 <section><div class="wrap split">
 <div>
 <div class="eyebrow">Use it</div>
-<h2 class="section-title">Two minutes, no build.</h2>
+<h2 class="section-title">No build needed</h2>
 <ol class="steps">
 <li><span class="n">1</span><div><b>Download</b><p><a href="${RELEASE}/theme.json">theme.json</a> for light, <a href="${RELEASE}/theme.dark.json">theme.dark.json</a> for dark.</p></div></li>
 <li><span class="n">2</span><div><b>Import</b><p>In Power BI Desktop: View → Themes → Browse for themes.</p></div></li>
@@ -444,7 +444,7 @@ ${swatches()}
 </div>
 <div>
 <div class="eyebrow">Make it yours</div>
-<h2 class="section-title">Change the tokens, keep the guarantees.</h2>
+<h2 class="section-title">Use your own colours</h2>
 <pre><code>npm install
 npm run build</code></pre>
 <p class="section-lead" style="margin-top:16px">Put your brand colours into <code>src/variables.json</code> and their dark values into <code>src/themes/dark.json</code>. The build fails with the token, the measured value and the threshold if a colour is not readable. <a href="reference.html">Read the reference</a>.</p>
@@ -454,14 +454,13 @@ npm run build</code></pre>
 <section><div class="wrap">
 <div class="eyebrow">FAQ</div>
 <h2 class="section-title">Why not just …?</h2>
-<p class="section-lead">The questions this approach usually gets, answered.</p>
 <div class="faq">
 ${faqFromReadme()}
 </div>
 </div></section>
 
 <section class="cta"><div class="wrap">
-<h2 class="section-title">Ship reports that look designed.</h2>
+<h2 class="section-title">Download Sightline</h2>
 <p class="section-lead" style="margin:0 auto 28px">Free and open source under the MIT licence.</p>
 <div class="actions">
 <a class="btn btn-primary" href="${RELEASE}/theme.json">${ICON.download}Download light</a>
