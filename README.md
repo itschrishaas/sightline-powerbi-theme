@@ -77,7 +77,7 @@ still do not render.
 
 - [Documentation site](https://itschrishaas.github.io/sightline-powerbi-theme/)
 - [Reference](docs/reference.md): tokens, checks, template syntax, every preset, known limits
-- [FAQ](docs/faq.md): why tokens instead of the theme dialog, why no drop shadows, and similar
+- [FAQ](docs/faq.md): why not the theme dialog, a generator or drop shadows
 - [Changelog](CHANGELOG.md)
 
 ## Contributing
