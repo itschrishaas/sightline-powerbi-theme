@@ -80,7 +80,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Table on Bordered; matrix on default, Condensed and Embedded'"
+                  "Value": "'Theme default, Condensed and Embedded'"
                 }
               }
             },

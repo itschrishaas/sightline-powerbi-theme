@@ -8,6 +8,7 @@
   "dataColors": {
     "primary": "#0F766E",
     "primary_lighter": "#99D5CE",
+    "primary_tint": "#E7F2F1",
     "secondary": "#7B4FD6",
     "secondary_lighter": "#C9B8F0",
     "red": "#C92A2A",
@@ -66,7 +67,8 @@
     "chrome": {
       "title": 12,
       "header": 11,
-      "body": 11
+      "body": 11,
+      "tooltip": 10
     },
     "family": "Segoe UI",
     "size": "{{font.sizes.s}}",

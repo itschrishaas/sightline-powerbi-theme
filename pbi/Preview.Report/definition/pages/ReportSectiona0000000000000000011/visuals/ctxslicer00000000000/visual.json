@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "ctxslicer00000000000",
   "position": {
-    "x": 1384,
-    "y": 664,
-    "z": 37,
-    "width": 200,
+    "x": 1336,
+    "y": 616,
+    "z": 30000,
     "height": 48,
-    "tabOrder": 37
+    "width": 247.99999999999997,
+    "tabOrder": 30000
   },
   "visual": {
     "visualType": "slicer",
@@ -47,13 +47,41 @@
             }
           }
         }
+      ],
+      "items": [
+        {
+          "properties": {
+            "textSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "14D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "5D"
+                }
+              }
+            }
+          }
+        }
       ]
     }
   },
   "filterConfig": {
     "filters": [
       {
-        "name": "ctxslicerflt",
+        "name": "f21963a78d80b4b9f8a6",
         "field": {
           "Column": {
             "Expression": {
@@ -64,7 +92,7 @@
             "Property": "Year"
           }
         },
-        "type": "Categorical"
+        "type": "Advanced"
       }
     ]
   }

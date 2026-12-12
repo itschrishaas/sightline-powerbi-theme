@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "coverimage0000000001",
   "position": {
     "x": 8,
     "y": 168,
-    "z": 2,
-    "width": 948,
+    "z": 2000,
     "height": 904,
-    "tabOrder": 2
+    "width": 948,
+    "tabOrder": 2000
   },
   "visual": {
     "visualType": "image",
@@ -34,6 +34,19 @@
               "expr": {
                 "Literal": {
                   "Value": "'Fit'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "image": [
+        {
+          "properties": {
+            "cornerRadius": {
+              "expr": {
+                "Literal": {
+                  "Value": "8L"
                 }
               }
             }

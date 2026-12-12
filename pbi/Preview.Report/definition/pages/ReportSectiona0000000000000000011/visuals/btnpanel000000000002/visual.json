@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "btnpanel000000000002",
   "position": {
     "x": 8,
     "y": 440,
-    "z": 3,
-    "width": 1904,
+    "z": 3000,
     "height": 160,
-    "tabOrder": 3
+    "width": 1904,
+    "tabOrder": 3000
   },
   "visual": {
     "visualType": "shape",

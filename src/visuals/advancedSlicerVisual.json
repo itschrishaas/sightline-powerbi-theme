@@ -1,5 +1,5 @@
 {
-  "$schema": "https://raw.githubusercontent.com/microsoft/powerbi-desktop-samples/refs/heads/main/Report%20Theme%20JSON%20Schema/reportThemeSchema-2.159.json",
+  "$schema": "https://raw.githubusercontent.com/microsoft/powerbi-desktop-samples/refs/heads/main/Report%20Theme%20JSON%20Schema/reportThemeSchema-2.160.json",
   "name": "advancedSlicerVisual",
   "visualStyles": {
     "advancedSlicerVisual": {
@@ -655,6 +655,1097 @@
             "color": {
               "solid": {
                 "color": "{{buttons.selected.value.fontColor}}"
+              }
+            }
+          }
+        ]
+      },
+      "Segmented": {
+        "selection": [
+          {
+            "strictSingleSelect": true
+          }
+        ],
+        "layout": [
+          {
+            "orientation": 2,
+            "rowPadding": 0,
+            "columnPadding": 4,
+            "cellPadding": "{{margin}}",
+            "alignment": "left",
+            "fixedHeight": 40,
+            "backgroundShow": true,
+            "style": "Table",
+            "backgroundFillColor": {
+              "solid": {
+                "color": "{{otherColors.light_active}}"
+              }
+            },
+            "backgroundTransparency": 0,
+            "rectangleRoundedCurve": "{{borders.controlCorners}}",
+            "leftOuterMargin": 4,
+            "rightOuterMargin": 4,
+            "topOuterMargin": 4,
+            "bottomOuterMargin": 4,
+            "lineTransparency": 100,
+            "gridlineTransparency": 100,
+            "autoGrid": true
+          }
+        ],
+        "overFlow": [
+          {
+            "overFlowStyle": 0
+          }
+        ],
+        "value": [
+          {
+            "$id": "default",
+            "fontColor": {
+              "solid": {
+                "color": "{{otherColors.text_muted}}"
+              }
+            },
+            "verticalAlignment": "middle",
+            "horizontalAlignment": "center",
+            "bold": false,
+            "fontFamily": "{{font.semibold.family}}",
+            "fontSize": "{{font.sizes.s}}"
+          },
+          {
+            "$id": "interaction:hover",
+            "fontColor": {
+              "solid": {
+                "color": "{{otherColors.text}}"
+              }
+            },
+            "verticalAlignment": "middle",
+            "horizontalAlignment": "center",
+            "bold": false,
+            "fontFamily": "{{font.semibold.family}}",
+            "fontSize": "{{font.sizes.s}}"
+          },
+          {
+            "$id": "selection:selected",
+            "fontColor": {
+              "solid": {
+                "color": "{{otherColors.text}}"
+              }
+            },
+            "verticalAlignment": "middle",
+            "horizontalAlignment": "center",
+            "bold": false,
+            "fontFamily": "{{font.semibold.family}}",
+            "fontSize": "{{font.sizes.s}}"
+          }
+        ],
+        "fillCustom": [
+          {
+            "$id": "default",
+            "fillColor": {
+              "solid": {
+                "color": "{{otherColors.white}}"
+              }
+            },
+            "imageShow": false,
+            "transparency": 100
+          },
+          {
+            "$id": "interaction:hover",
+            "fillColor": {
+              "solid": {
+                "color": "{{otherColors.white}}"
+              }
+            },
+            "imageShow": false,
+            "transparency": 100
+          },
+          {
+            "$id": "selection:selected",
+            "fillColor": {
+              "solid": {
+                "color": "{{otherColors.white}}"
+              }
+            },
+            "imageShow": false,
+            "transparency": 0
+          },
+          {
+            "show": true
+          }
+        ],
+        "outline": [
+          {
+            "$id": "default",
+            "show": false
+          },
+          {
+            "$id": "interaction:hover",
+            "show": false
+          },
+          {
+            "$id": "selection:selected",
+            "show": false
+          }
+        ],
+        "shapeCustomRectangle": [
+          {
+            "$id": "default",
+            "tileShape": "rectangleRoundedByPixel",
+            "rectangleRoundedCurve": "{{borders.controlCorners}}"
+          }
+        ],
+        "shadowCustom": [
+          {
+            "$id": "default",
+            "show": false
+          },
+          {
+            "$id": "selection:selected",
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "{{otherColors.black}}"
+              }
+            },
+            "transparency": 78,
+            "shadowBlur": 10,
+            "shadowDistance": 2,
+            "shadowSpread": 0,
+            "angle": 90,
+            "shadowPositionPreset": "custom",
+            "position": "Outer"
+          }
+        ]
+      },
+      "Dark Switch": {
+        "selection": [
+          {
+            "strictSingleSelect": true
+          }
+        ],
+        "layout": [
+          {
+            "orientation": 2,
+            "rowPadding": 0,
+            "columnPadding": 0,
+            "cellPadding": 0,
+            "alignment": "center",
+            "fixedHeight": 40,
+            "backgroundShow": true,
+            "style": "Table",
+            "backgroundFillColor": {
+              "solid": {
+                "color": "{{darkPanel.surface}}"
+              }
+            },
+            "backgroundTransparency": 0,
+            "rectangleRoundedCurve": 20,
+            "leftOuterMargin": 4,
+            "rightOuterMargin": 4,
+            "topOuterMargin": 4,
+            "bottomOuterMargin": 4,
+            "lineTransparency": 100,
+            "gridlineTransparency": 100,
+            "autoGrid": true,
+            "customizePadding": true
+          }
+        ],
+        "overFlow": [
+          {
+            "overFlowStyle": 0
+          }
+        ],
+        "value": [
+          {
+            "$id": "default",
+            "fontColor": {
+              "solid": {
+                "color": "{{darkPanel.text_muted}}"
+              }
+            },
+            "verticalAlignment": "middle",
+            "horizontalAlignment": "center",
+            "bold": false,
+            "fontFamily": "{{font.semibold.family}}",
+            "fontSize": "{{font.sizes.s}}"
+          },
+          {
+            "$id": "interaction:hover",
+            "fontColor": {
+              "solid": {
+                "color": "{{darkPanel.text}}"
+              }
+            },
+            "verticalAlignment": "middle",
+            "horizontalAlignment": "center",
+            "bold": false,
+            "fontFamily": "{{font.semibold.family}}",
+            "fontSize": "{{font.sizes.s}}"
+          },
+          {
+            "$id": "selection:selected",
+            "fontColor": {
+              "solid": {
+                "color": "{{darkPanel.surface}}"
+              }
+            },
+            "verticalAlignment": "middle",
+            "horizontalAlignment": "center",
+            "bold": false,
+            "fontFamily": "{{font.semibold.family}}",
+            "fontSize": "{{font.sizes.s}}"
+          }
+        ],
+        "fillCustom": [
+          {
+            "$id": "default",
+            "fillColor": {
+              "solid": {
+                "color": "{{otherColors.white}}"
+              }
+            },
+            "imageShow": false,
+            "transparency": 100
+          },
+          {
+            "$id": "interaction:hover",
+            "fillColor": {
+              "solid": {
+                "color": "{{otherColors.white}}"
+              }
+            },
+            "imageShow": false,
+            "transparency": 100
+          },
+          {
+            "$id": "selection:selected",
+            "fillColor": {
+              "solid": {
+                "color": "{{darkPanel.text}}"
+              }
+            },
+            "imageShow": false,
+            "transparency": 0
+          },
+          {
+            "show": true
+          }
+        ],
+        "outline": [
+          {
+            "$id": "default",
+            "show": false
+          },
+          {
+            "$id": "interaction:hover",
+            "show": false
+          },
+          {
+            "$id": "selection:selected",
+            "show": true,
+            "lineColor": {
+              "solid": {
+                "color": "{{darkPanel.surface}}"
+              }
+            },
+            "weight": 4,
+            "transparency": 0
+          }
+        ],
+        "shapeCustomRectangle": [
+          {
+            "$id": "default",
+            "tileShape": "pill"
+          }
+        ]
+      },
+      "Stepper": {
+        "selection": [
+          {
+            "strictSingleSelect": true
+          }
+        ],
+        "layout": [
+          {
+            "orientation": 2,
+            "rowPadding": 0,
+            "columnPadding": 0,
+            "cellPadding": 4,
+            "alignment": "left",
+            "fixedHeight": 48,
+            "backgroundShow": false,
+            "autoGrid": true,
+            "customizePadding": true,
+            "showFixedSize": true,
+            "fixedWidth": 216
+          }
+        ],
+        "padding": [
+          {
+            "$id": "default",
+            "paddingSelection": "Custom",
+            "leftMargin": 20,
+            "rightMargin": 8,
+            "topMargin": 0,
+            "bottomMargin": 0
+          }
+        ],
+        "overFlow": [
+          {
+            "overFlowStyle": 0
+          }
+        ],
+        "value": [
+          {
+            "$id": "default",
+            "fontColor": {
+              "solid": {
+                "color": "{{dataColors.primary}}"
+              }
+            },
+            "verticalAlignment": "middle",
+            "horizontalAlignment": "center",
+            "bold": false,
+            "fontFamily": "{{font.semibold.family}}",
+            "fontSize": "{{font.sizes.s}}"
+          },
+          {
+            "$id": "interaction:hover",
+            "fontColor": {
+              "solid": {
+                "color": "{{dataColors.primary}}"
+              }
+            },
+            "verticalAlignment": "middle",
+            "horizontalAlignment": "center",
+            "bold": false,
+            "fontFamily": "{{font.semibold.family}}",
+            "fontSize": "{{font.sizes.s}}"
+          },
+          {
+            "$id": "selection:selected",
+            "fontColor": {
+              "solid": {
+                "color": "{{buttons.selected.value.fontColor}}"
+              }
+            },
+            "verticalAlignment": "middle",
+            "horizontalAlignment": "center",
+            "bold": false,
+            "fontFamily": "{{font.semibold.family}}",
+            "fontSize": "{{font.sizes.s}}"
+          }
+        ],
+        "label": [
+          {
+            "$id": "default",
+            "show": true,
+            "position": "belowValue",
+            "fontFamily": "{{font.family}}",
+            "fontSize": "{{font.sizes.xs}}",
+            "bold": false,
+            "fontColor": {
+              "solid": {
+                "color": "{{otherColors.text_muted}}"
+              }
+            }
+          },
+          {
+            "$id": "selection:selected",
+            "show": true,
+            "position": "belowValue",
+            "fontFamily": "{{font.family}}",
+            "fontSize": "{{font.sizes.xs}}",
+            "bold": false,
+            "fontColor": {
+              "solid": {
+                "color": "{{buttons.selected.value.fontColor}}"
+              }
+            }
+          }
+        ],
+        "fillCustom": [
+          {
+            "$id": "default",
+            "fillColor": {
+              "solid": {
+                "color": "{{dataColors.primary_tint}}"
+              }
+            },
+            "imageShow": false,
+            "transparency": 0
+          },
+          {
+            "$id": "interaction:hover",
+            "fillColor": {
+              "solid": {
+                "color": "{{dataColors.primary_tint}}"
+              }
+            },
+            "imageShow": false,
+            "transparency": 0
+          },
+          {
+            "$id": "selection:selected",
+            "fillColor": {
+              "solid": {
+                "color": "{{dataColors.primary}}"
+              }
+            },
+            "imageShow": false,
+            "transparency": 0
+          },
+          {
+            "show": true
+          }
+        ],
+        "outline": [
+          {
+            "$id": "default",
+            "show": false
+          },
+          {
+            "$id": "interaction:hover",
+            "show": false
+          },
+          {
+            "$id": "selection:selected",
+            "show": false
+          }
+        ],
+        "shapeCustomRectangle": [
+          {
+            "$id": "default",
+            "tileShape": "arrowChevron"
+          }
+        ]
+      },
+      "Mini Tiles": {
+        "layout": [
+          {
+            "orientation": 2,
+            "rowPadding": 0,
+            "columnPadding": 8,
+            "cellPadding": 2,
+            "alignment": "left",
+            "fixedHeight": 32,
+            "backgroundShow": false,
+            "autoGrid": true,
+            "customizePadding": true,
+            "showFixedSize": true,
+            "fixedWidth": 44
+          }
+        ],
+        "overFlow": [
+          {
+            "overFlowStyle": 0
+          }
+        ],
+        "value": [
+          {
+            "$id": "default",
+            "fontColor": {
+              "solid": {
+                "color": "{{otherColors.text_muted}}"
+              }
+            },
+            "verticalAlignment": "middle",
+            "horizontalAlignment": "center",
+            "bold": false,
+            "fontFamily": "{{font.semibold.family}}",
+            "fontSize": "{{font.sizes.s}}"
+          },
+          {
+            "$id": "interaction:hover",
+            "fontColor": {
+              "solid": {
+                "color": "{{otherColors.text}}"
+              }
+            },
+            "verticalAlignment": "middle",
+            "horizontalAlignment": "center",
+            "bold": false,
+            "fontFamily": "{{font.semibold.family}}",
+            "fontSize": "{{font.sizes.s}}"
+          },
+          {
+            "$id": "selection:selected",
+            "fontColor": {
+              "solid": {
+                "color": "{{dataColors.primary}}"
+              }
+            },
+            "verticalAlignment": "middle",
+            "horizontalAlignment": "center",
+            "bold": false,
+            "fontFamily": "{{font.semibold.family}}",
+            "fontSize": "{{font.sizes.s}}"
+          }
+        ],
+        "fillCustom": [
+          {
+            "$id": "default",
+            "fillColor": {
+              "solid": {
+                "color": "{{otherColors.white}}"
+              }
+            },
+            "imageShow": false,
+            "transparency": 100
+          },
+          {
+            "$id": "interaction:hover",
+            "fillColor": {
+              "solid": {
+                "color": "{{otherColors.light_active}}"
+              }
+            },
+            "imageShow": false,
+            "transparency": 0
+          },
+          {
+            "$id": "selection:selected",
+            "fillColor": {
+              "solid": {
+                "color": "{{dataColors.primary_tint}}"
+              }
+            },
+            "imageShow": false,
+            "transparency": 0
+          },
+          {
+            "show": true
+          }
+        ],
+        "outline": [
+          {
+            "$id": "default",
+            "show": false
+          },
+          {
+            "$id": "interaction:hover",
+            "show": false
+          },
+          {
+            "$id": "selection:selected",
+            "show": true,
+            "lineColor": {
+              "solid": {
+                "color": "{{dataColors.primary}}"
+              }
+            },
+            "weight": 1,
+            "transparency": 0
+          }
+        ],
+        "shapeCustomRectangle": [
+          {
+            "$id": "default",
+            "tileShape": "rectangleRoundedByPixel",
+            "rectangleRoundedCurve": "{{borders.controlCorners}}"
+          }
+        ]
+      },
+      "Folder Tabs": {
+        "selection": [
+          {
+            "strictSingleSelect": true
+          }
+        ],
+        "layout": [
+          {
+            "orientation": 2,
+            "rowPadding": 0,
+            "columnPadding": 2,
+            "cellPadding": "{{margin}}",
+            "alignment": "left",
+            "fixedHeight": 36,
+            "backgroundShow": false,
+            "autoGrid": true,
+            "customizePadding": true,
+            "showFixedSize": true,
+            "fixedWidth": 176
+          }
+        ],
+        "overFlow": [
+          {
+            "overFlowStyle": 0
+          }
+        ],
+        "value": [
+          {
+            "$id": "default",
+            "fontColor": {
+              "solid": {
+                "color": "{{otherColors.text_muted}}"
+              }
+            },
+            "verticalAlignment": "middle",
+            "horizontalAlignment": "center",
+            "bold": false,
+            "fontFamily": "{{font.semibold.family}}",
+            "fontSize": "{{font.sizes.s}}"
+          },
+          {
+            "$id": "interaction:hover",
+            "fontColor": {
+              "solid": {
+                "color": "{{otherColors.text}}"
+              }
+            },
+            "verticalAlignment": "middle",
+            "horizontalAlignment": "center",
+            "bold": false,
+            "fontFamily": "{{font.semibold.family}}",
+            "fontSize": "{{font.sizes.s}}"
+          },
+          {
+            "$id": "selection:selected",
+            "fontColor": {
+              "solid": {
+                "color": "{{buttons.selected.value.fontColor}}"
+              }
+            },
+            "verticalAlignment": "middle",
+            "horizontalAlignment": "center",
+            "bold": false,
+            "fontFamily": "{{font.semibold.family}}",
+            "fontSize": "{{font.sizes.s}}"
+          }
+        ],
+        "fillCustom": [
+          {
+            "$id": "default",
+            "fillColor": {
+              "solid": {
+                "color": "{{otherColors.light_active}}"
+              }
+            },
+            "imageShow": false,
+            "transparency": 0
+          },
+          {
+            "$id": "interaction:hover",
+            "fillColor": {
+              "solid": {
+                "color": "{{otherColors.gray_light}}"
+              }
+            },
+            "imageShow": false,
+            "transparency": 0
+          },
+          {
+            "$id": "selection:selected",
+            "fillColor": {
+              "solid": {
+                "color": "{{dataColors.primary}}"
+              }
+            },
+            "imageShow": false,
+            "transparency": 0
+          },
+          {
+            "show": true
+          }
+        ],
+        "outline": [
+          {
+            "$id": "default",
+            "show": false
+          },
+          {
+            "$id": "interaction:hover",
+            "show": false
+          },
+          {
+            "$id": "selection:selected",
+            "show": false
+          }
+        ],
+        "shapeCustomRectangle": [
+          {
+            "$id": "default",
+            "tileShape": "tabRoundTopCorners"
+          }
+        ],
+        "accentBar": [
+          {
+            "$id": "default",
+            "show": true,
+            "position": "Bottom",
+            "width": 2,
+            "color": {
+              "solid": {
+                "color": "{{dataColors.primary}}"
+              }
+            }
+          },
+          {
+            "$id": "selection:selected",
+            "show": true,
+            "position": "Bottom",
+            "width": 2,
+            "color": {
+              "solid": {
+                "color": "{{dataColors.primary}}"
+              }
+            }
+          }
+        ]
+      },
+      "Value Chips": {
+        "layout": [
+          {
+            "orientation": 2,
+            "rowPadding": 12,
+            "columnPadding": 12,
+            "cellPadding": 12,
+            "alignment": "left",
+            "fixedHeight": 56,
+            "backgroundShow": false,
+            "autoGrid": true,
+            "customizePadding": true,
+            "showFixedSize": true,
+            "fixedWidth": 232
+          }
+        ],
+        "overFlow": [
+          {
+            "overFlowStyle": 0
+          }
+        ],
+        "value": [
+          {
+            "$id": "default",
+            "fontColor": {
+              "solid": {
+                "color": "{{otherColors.text}}"
+              }
+            },
+            "verticalAlignment": "middle",
+            "horizontalAlignment": "center",
+            "bold": false,
+            "fontFamily": "{{font.semibold.family}}",
+            "fontSize": "{{font.sizes.s}}"
+          },
+          {
+            "$id": "interaction:hover",
+            "fontColor": {
+              "solid": {
+                "color": "{{otherColors.text}}"
+              }
+            },
+            "verticalAlignment": "middle",
+            "horizontalAlignment": "center",
+            "bold": false,
+            "fontFamily": "{{font.semibold.family}}",
+            "fontSize": "{{font.sizes.s}}"
+          },
+          {
+            "$id": "selection:selected",
+            "fontColor": {
+              "solid": {
+                "color": "{{buttons.selected.value.fontColor}}"
+              }
+            },
+            "verticalAlignment": "middle",
+            "horizontalAlignment": "center",
+            "bold": false,
+            "fontFamily": "{{font.semibold.family}}",
+            "fontSize": "{{font.sizes.s}}"
+          }
+        ],
+        "label": [
+          {
+            "$id": "default",
+            "show": true,
+            "position": "belowValue",
+            "fontFamily": "{{font.family}}",
+            "fontSize": "{{font.sizes.xs}}",
+            "bold": false,
+            "fontColor": {
+              "solid": {
+                "color": "{{otherColors.text_muted}}"
+              }
+            }
+          },
+          {
+            "$id": "selection:selected",
+            "show": true,
+            "position": "belowValue",
+            "fontFamily": "{{font.family}}",
+            "fontSize": "{{font.sizes.xs}}",
+            "bold": false,
+            "fontColor": {
+              "solid": {
+                "color": "{{buttons.selected.value.fontColor}}"
+              }
+            }
+          }
+        ],
+        "fillCustom": [
+          {
+            "$id": "default",
+            "fillColor": {
+              "solid": {
+                "color": "{{otherColors.white}}"
+              }
+            },
+            "imageShow": false,
+            "transparency": 0
+          },
+          {
+            "$id": "interaction:hover",
+            "fillColor": {
+              "solid": {
+                "color": "{{otherColors.gray_lighter}}"
+              }
+            },
+            "imageShow": false,
+            "transparency": 0
+          },
+          {
+            "$id": "selection:selected",
+            "fillColor": {
+              "solid": {
+                "color": "{{dataColors.primary}}"
+              }
+            },
+            "imageShow": false,
+            "transparency": 0
+          },
+          {
+            "show": true
+          }
+        ],
+        "outline": [
+          {
+            "$id": "default",
+            "show": true,
+            "lineColor": {
+              "solid": {
+                "color": "{{borders.color}}"
+              }
+            },
+            "weight": 1,
+            "transparency": 0
+          },
+          {
+            "$id": "interaction:hover",
+            "show": true,
+            "lineColor": {
+              "solid": {
+                "color": "{{buttons.hover.border.color}}"
+              }
+            },
+            "weight": 1,
+            "transparency": 0
+          },
+          {
+            "$id": "selection:selected",
+            "show": true,
+            "lineColor": {
+              "solid": {
+                "color": "{{dataColors.primary}}"
+              }
+            },
+            "weight": 1,
+            "transparency": 0
+          }
+        ],
+        "shapeCustomRectangle": [
+          {
+            "$id": "default",
+            "tileShape": "rectangleRoundedByPixel",
+            "rectangleRoundedCurve": "{{borders.controlCorners}}"
+          }
+        ]
+      },
+      "Accent Tiles": {
+        "layout": [
+          {
+            "orientation": 2,
+            "rowPadding": 12,
+            "columnPadding": 12,
+            "cellPadding": 12,
+            "alignment": "left",
+            "fixedHeight": 56,
+            "backgroundShow": false,
+            "autoGrid": true,
+            "customizePadding": true,
+            "showFixedSize": true,
+            "fixedWidth": 216
+          }
+        ],
+        "overFlow": [
+          {
+            "overFlowStyle": 0
+          }
+        ],
+        "value": [
+          {
+            "$id": "default",
+            "fontColor": {
+              "solid": {
+                "color": "{{otherColors.text_muted}}"
+              }
+            },
+            "verticalAlignment": "middle",
+            "horizontalAlignment": "left",
+            "bold": false,
+            "fontFamily": "{{font.semibold.family}}",
+            "fontSize": "{{font.sizes.s}}"
+          },
+          {
+            "$id": "interaction:hover",
+            "fontColor": {
+              "solid": {
+                "color": "{{otherColors.text}}"
+              }
+            },
+            "verticalAlignment": "middle",
+            "horizontalAlignment": "left",
+            "bold": false,
+            "fontFamily": "{{font.semibold.family}}",
+            "fontSize": "{{font.sizes.s}}"
+          },
+          {
+            "$id": "selection:selected",
+            "fontColor": {
+              "solid": {
+                "color": "{{otherColors.text}}"
+              }
+            },
+            "verticalAlignment": "middle",
+            "horizontalAlignment": "left",
+            "bold": false,
+            "fontFamily": "{{font.semibold.family}}",
+            "fontSize": "{{font.sizes.s}}"
+          }
+        ],
+        "label": [
+          {
+            "$id": "default",
+            "show": true,
+            "position": "belowValue",
+            "fontFamily": "{{font.family}}",
+            "fontSize": "{{font.sizes.xs}}",
+            "bold": false,
+            "fontColor": {
+              "solid": {
+                "color": "{{otherColors.text_muted}}"
+              }
+            },
+            "horizontalAlignment": "left"
+          },
+          {
+            "$id": "selection:selected",
+            "show": true,
+            "position": "belowValue",
+            "fontFamily": "{{font.family}}",
+            "fontSize": "{{font.sizes.xs}}",
+            "bold": false,
+            "fontColor": {
+              "solid": {
+                "color": "{{dataColors.primary}}"
+              }
+            },
+            "horizontalAlignment": "left"
+          }
+        ],
+        "fillCustom": [
+          {
+            "$id": "default",
+            "fillColor": {
+              "solid": {
+                "color": "{{otherColors.white}}"
+              }
+            },
+            "imageShow": false,
+            "transparency": 100
+          },
+          {
+            "$id": "interaction:hover",
+            "fillColor": {
+              "solid": {
+                "color": "{{otherColors.gray_lighter}}"
+              }
+            },
+            "imageShow": false,
+            "transparency": 0
+          },
+          {
+            "$id": "selection:selected",
+            "fillColor": {
+              "solid": {
+                "color": "{{dataColors.primary_tint}}"
+              }
+            },
+            "imageShow": false,
+            "transparency": 0
+          },
+          {
+            "show": true
+          }
+        ],
+        "outline": [
+          {
+            "$id": "default",
+            "show": true,
+            "lineColor": {
+              "solid": {
+                "color": "{{borders.color}}"
+              }
+            },
+            "weight": 1,
+            "transparency": 0
+          },
+          {
+            "$id": "interaction:hover",
+            "show": true,
+            "lineColor": {
+              "solid": {
+                "color": "{{buttons.hover.border.color}}"
+              }
+            },
+            "weight": 1,
+            "transparency": 0
+          },
+          {
+            "$id": "selection:selected",
+            "show": false
+          }
+        ],
+        "shapeCustomRectangle": [
+          {
+            "$id": "default",
+            "tileShape": "rectangleRoundedByPixel",
+            "rectangleRoundedCurve": "{{borders.controlCorners}}"
+          }
+        ],
+        "padding": [
+          {
+            "$id": "default",
+            "paddingSelection": "Custom",
+            "leftMargin": 16,
+            "rightMargin": 8,
+            "topMargin": 0,
+            "bottomMargin": 0
+          }
+        ],
+        "accentBar": [
+          {
+            "$id": "default",
+            "show": false
+          },
+          {
+            "$id": "selection:selected",
+            "show": true,
+            "position": "Left",
+            "width": 4,
+            "color": {
+              "solid": {
+                "color": "{{dataColors.primary}}"
               }
             }
           }

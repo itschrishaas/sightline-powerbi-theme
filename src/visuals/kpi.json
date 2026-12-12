@@ -1,5 +1,5 @@
 {
-  "$schema": "https://raw.githubusercontent.com/microsoft/powerbi-desktop-samples/refs/heads/main/Report%20Theme%20JSON%20Schema/reportThemeSchema-2.159.json",
+  "$schema": "https://raw.githubusercontent.com/microsoft/powerbi-desktop-samples/refs/heads/main/Report%20Theme%20JSON%20Schema/reportThemeSchema-2.160.json",
   "name": "kpi",
   "visualStyles": {
     "kpi": {
@@ -56,7 +56,7 @@
         "trendline": [
           {
             "show": true,
-            "transparency": 40
+            "transparency": 15
           }
         ],
         "lastDate": [

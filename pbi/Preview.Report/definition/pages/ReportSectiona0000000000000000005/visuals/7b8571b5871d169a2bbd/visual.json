@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "7b8571b5871d169a2bbd",
   "position": {
     "x": 8,
     "y": 104,
-    "z": 1,
+    "z": 1000,
     "height": 968,
     "width": 948,
-    "tabOrder": 1
+    "tabOrder": 1000
   },
   "visual": {
     "visualType": "scatterChart",
@@ -108,20 +108,27 @@
       }
     },
     "visualContainerObjects": {
-      "stylePreset": [
+      "subTitle": [
         {
           "properties": {
-            "name": {
+            "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Minimal'"
+                  "Value": "'Bubble size is units sold'"
+                }
+              }
+            },
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
                 }
               }
             }
           }
         }
       ],
-      "subTitle": [
+      "title": [
         {
           "properties": {
             "show": {
@@ -134,7 +141,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Preset: Minimal'"
+                  "Value": "'Sales against satisfaction by product'"
                 }
               }
             }

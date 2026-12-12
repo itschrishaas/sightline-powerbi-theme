@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "productmcluste000009",
   "position": {
     "x": 1264,
-    "y": 320,
-    "z": 9,
-    "height": 324,
+    "y": 376,
+    "z": 9000,
+    "height": 208,
     "width": 648,
-    "tabOrder": 9
+    "tabOrder": 9000
   },
   "visual": {
     "visualType": "clusteredBarChart",
@@ -30,22 +30,6 @@
               "nativeQueryRef": "Category",
               "active": true,
               "displayName": "Category"
-            },
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Sales"
-                    }
-                  },
-                  "Property": "Subcategory"
-                }
-              },
-              "queryRef": "Sales.Subcategory",
-              "nativeQueryRef": "Subcategory",
-              "active": true,
-              "displayName": "Subcategory"
             }
           ],
           "fieldParameters": [
@@ -61,7 +45,7 @@
                 }
               },
               "index": 0,
-              "length": 2
+              "length": 1
             }
           ]
         },
@@ -84,7 +68,47 @@
             }
           ]
         }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "_Measures"
+                  }
+                },
+                "Property": "Total Profit"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
       }
+    },
+    "objects": {
+      "categoryAxis": [
+        {
+          "properties": {
+            "autoExpand": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "preferredCategoryWidth": {
+              "expr": {
+                "Literal": {
+                  "Value": "20D"
+                }
+              }
+            }
+          }
+        }
+      ]
     },
     "visualContainerObjects": {
       "title": [
@@ -161,21 +185,6 @@
               "expr": {
                 "Literal": {
                   "Value": "'Pick one or more fields above; two or more build a hierarchy'"
-                }
-              }
-            }
-          }
-        }
-      ]
-    },
-    "objects": {
-      "categoryAxis": [
-        {
-          "properties": {
-            "autoExpand": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
                 }
               }
             }

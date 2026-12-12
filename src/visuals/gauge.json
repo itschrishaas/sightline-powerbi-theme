@@ -1,14 +1,9 @@
 {
-  "$schema": "https://raw.githubusercontent.com/microsoft/powerbi-desktop-samples/refs/heads/main/Report%20Theme%20JSON%20Schema/reportThemeSchema-2.159.json",
+  "$schema": "https://raw.githubusercontent.com/microsoft/powerbi-desktop-samples/refs/heads/main/Report%20Theme%20JSON%20Schema/reportThemeSchema-2.160.json",
   "name": "gauge",
   "visualStyles": {
     "gauge": {
       "*": {
-        "title": [
-          {
-            "alignment": "center"
-          }
-        ],
         "spacing": [
           {
             "spaceBelowTitle": 10,
@@ -26,7 +21,7 @@
             "fontSize": "{{font.sizes.xs}}",
             "color": {
               "solid": {
-                "color": "{{dataColors.secondary}}"
+                "color": "{{otherColors.text_muted}}"
               }
             }
           }
@@ -50,12 +45,12 @@
           {
             "fill": {
               "solid": {
-                "color": "{{dataColors.primary_lighter}}"
+                "color": "{{dataColors.primary}}"
               }
             },
             "target": {
               "solid": {
-                "color": "{{dataColors.secondary}}"
+                "color": "{{otherColors.text}}"
               }
             }
           }

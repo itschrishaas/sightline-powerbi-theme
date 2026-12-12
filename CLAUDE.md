@@ -9,6 +9,10 @@ Power BI traps that cost real time to find. `docs/reference.md` is the full refe
 A Power BI report theme compiled from design tokens. Light and dark variants are built from
 the same templates and checked by two gates before they are written.
 
+This repo is the **upstream**. Private, branded forks of it exist. New presets, objects and
+Power BI workarounds land here first, are verified in `pbi/Preview.pbip`, and are ported to
+the forks afterwards. Keep fork-specific names, paths and colours out of this repo.
+
 ```
 src/variables.json        design tokens (light). Every colour, radius, size lives here
 src/themes/dark.json      dark overrides, deep-merged over variables.json
@@ -31,7 +35,7 @@ docs/                    reference, screenshots, cover art, parked experiments
 2. `npm run build`. It downloads the schema on first run, builds both variants and runs
    both gates on each. A failure stops with the file and JSON path, and `dist/` stays untouched.
    Run `npm run format` before you finish; CI runs `format:check`.
-3. Check it in Power BI (see *Verify in Power BI*). The gates cannot see rendering, and a
+3. Check it in Power BI (see _Verify in Power BI_). The gates cannot see rendering, and a
    property can pass both gates and still be ignored by Power BI.
 
 ## Rules
@@ -59,7 +63,7 @@ docs/                    reference, screenshots, cover art, parked experiments
   (`Minimal`, `Labelled`, `Dense`, `Presentation`, `Comparison`).
 - **Font sizes are points**, on a 1920×1080 canvas. `font.sizes` is for the canvas,
   `font.chrome` for the filter pane. Do not mix them.
-- **Keep the design language** (`docs/reference.md` → *Design language*): zinc neutrals, one brand
+- **Keep the design language** (`docs/reference.md` → _Design language_): zinc neutrals, one brand
   colour, 12 px cards and 8 px controls, hairline borders, solid light gridlines, muted
   axis labels and table headers, semibold rather than bold.
 
@@ -67,13 +71,19 @@ docs/                    reference, screenshots, cover art, parked experiments
 
 Each of these looked like a theme bug and was not, or looked fine and was broken.
 
+- **The report's import version filters the theme.** Desktop applies `visualStyles` objects only
+  if they existed in the visual schema recorded in `report.json` →
+  `themeCollection.customTheme.reportVersionAtImport.visual`. With `2.12.0` there, the card
+  trend objects (new in 2.15.0) did nothing, in `"*"` and in presets, while older objects in
+  the same preset rendered. Before calling a new object "not themeable", check that value.
+
 - **The schema is not a contract.** `dist/schema.json` lists properties Power BI ignores
   from a theme (for example the 2.159 `listSlicer` objects, see `docs/parked-slicer-objects.md`).
   If a property does nothing, set it on a test visual first. If it works there and not from
   the theme, the theme cannot reach it.
 - **`$id` is decided per object.** Many state arrays need `"$id": "default"` on the base
   entry, or they are silently dropped (`cardVisual`, `listSlicer.value`,
-  `shape.fill/outline/shadow`). But `shape.shape` breaks *with* `$id`. Check the schema's
+  `shape.fill/outline/shadow`). But `shape.shape` breaks _with_ `$id`. Check the schema's
   `definitions.visual-<type>`: if the items reference an action-state enum, add `$id`.
 - **A preset replaces whole object arrays.** A preset that defines `value` replaces all of
   `"*"`'s `value` entries, including the `selection:selected` state. Redefine every state
@@ -83,8 +93,8 @@ Each of these looked like a theme bug and was not, or looked fine and was broken
   `BoldHeaderFlashyRows`, `Sparse`, `Condensed`. Without a theme style of that name they
   render like `"*"`, or break. The theme defines all of them; keep it that way when you
   change table tokens. The tile slicer's `Tab` is the same case.
-- **Matrix totals read backwards:** `pivotTable.columnTotal` is the Total *column*,
-  `rowTotal` the Total *row*.
+- **Matrix totals read backwards:** `pivotTable.columnTotal` is the Total _column_,
+  `rowTotal` the Total _row_.
 - **Tile slicer (`advancedSlicerVisual`):** the muted tab track (`layout.backgroundShow`)
   renders only with `layout.style: "Table"`. Its container padding must stay 0, or its title
   sits 10 px lower than the dropdown slicers beside it.
@@ -97,12 +107,13 @@ Each of these looked like a theme bug and was not, or looked fine and was broken
 - **No fixed text colours in the preview report.** A hex literal does not switch with the variant.
   `ThemeDataColor` `ColorId 1` is pure black, not the theme foreground; to fall back to the theme
   text colour, leave the property (or a conditional `DefaultValue`) out.
+- **`kpi.trendline.transparency` is the opacity**, not the transparency: higher is more solid.
 - **Raising the global `margin`** (container padding) clips the 88 px header-row slicers.
 
 ## Verify in Power BI
 
-Manual: open `pbi/Preview.pbip` in Power BI Desktop, then *View → Themes → Browse for
-themes* and pick `dist/theme.json`. Click *Refresh* once after cloning, because the data
+Manual: open `pbi/Preview.pbip` in Power BI Desktop, then _View → Themes → Browse for
+themes_ and pick `dist/theme.json`. Click _Refresh_ once after cloning, because the data
 cache is not in the repo.
 
 Scripted: the Power BI authoring plugin for Claude Code (`powerbi-authoring`) brings two
@@ -113,12 +124,17 @@ formatting lookup). If they are installed:
    under a **new** filename (Desktop caches by filename). Set the copy's internal `"name"`
    to exactly that filename including `.json`, update both references in
    `pbi/Preview.Report/definition/report.json` (`themeCollection.customTheme.name` and the
-   `RegisteredResources` item), and delete the old file.
+   `RegisteredResources` item), and delete the old file. Set
+   `themeCollection.customTheme.reportVersionAtImport.visual` to the visual schema version
+   Desktop writes (`2.15.0` for Desktop 2.160): objects newer than that version are ignored.
 2. `powerbi-report-author validate pbi/Preview.Report`. These findings are known and accepted:
    `PBIR_THEME_VISUAL_PROP_UNKNOWN` for `padding.*` on `cardVisual` and `advancedSlicerVisual`,
-   `PBIR_FORMATTING_OBJECT_UNKNOWN` for `slicer.dropdown`, `PBIR_THEME_VISUAL_UNKNOWN` and
+   `PBIR_FORMATTING_OBJECT_UNKNOWN` for `slicer.dropdown` and for the card trend objects
+   (`trendVisualLibrary`, `lineTrendVisual`, `barColumnTrendVisual`, `cartesianTrendVisual`,
+   `valueAxis`, `shapeMapTrendVisual`), `PBIR_THEME_VISUAL_UNKNOWN` and
    `PBIR_VISUAL_TYPE_UNKNOWN` for `ganttChart`, `PBIR_FORMATTING_PROP_UNKNOWN` for
-   `categoryAxis.autoExpand`, `PBIR_SCHEMA_UNREACHABLE`, and the warning
+   `categoryAxis.autoExpand`, `PBIR_ROLE_UNKNOWN` for the card role `TrendVisualCategory`,
+   `PBIR_SCHEMA_UNREACHABLE`, and the warning
    `PBIR_SLICER_HEADER_MAY_CLIP`. Anything else is a real error.
 3. `powerbi-desktop reload`, then screenshot the affected pages. A screenshot taken right
    after a reload can be blank or half-drawn, so take it twice before judging. Compare

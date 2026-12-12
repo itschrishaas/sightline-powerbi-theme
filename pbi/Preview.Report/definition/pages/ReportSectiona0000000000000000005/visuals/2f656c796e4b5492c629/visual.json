@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "2f656c796e4b5492c629",
   "position": {
     "x": 964,
     "y": 104,
-    "z": 2,
+    "z": 2000,
     "height": 968,
     "width": 948,
-    "tabOrder": 2
+    "tabOrder": 2000
   },
   "visual": {
     "visualType": "waterfallChart",
@@ -80,6 +80,26 @@
               "expr": {
                 "Literal": {
                   "Value": "'Preset: Labelled'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Profit by category'"
                 }
               }
             }

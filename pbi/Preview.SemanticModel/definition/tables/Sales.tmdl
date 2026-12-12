@@ -66,14 +66,14 @@ table Sales
 		sourceColumn: Segment
 
 	column Sales
-		dataType: decimal
+		dataType: double
 		formatString: € #,##0
 		lineageTag: 8adc9b1a-941b-4069-b74d-c84700c0e9a0
 		summarizeBy: sum
 		sourceColumn: Sales
 
 	column Cost
-		dataType: decimal
+		dataType: double
 		formatString: € #,##0
 		lineageTag: 362d2f9e-0497-40a5-a4b3-6c715c4a2ac6
 		summarizeBy: sum
@@ -94,7 +94,7 @@ table Sales
 		sourceColumn: SatisfactionScore
 
 	column Target
-		dataType: decimal
+		dataType: double
 		formatString: € #,##0
 		lineageTag: bfe3a489-107f-403f-98e5-ed246189ecac
 		summarizeBy: sum
@@ -620,4 +620,6 @@ table Sales
 				})
 				in
 					#"Changed Type"
+
+	annotation PBI_ResultType = Table
 

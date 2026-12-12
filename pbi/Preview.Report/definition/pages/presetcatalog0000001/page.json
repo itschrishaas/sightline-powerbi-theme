@@ -1,0 +1,790 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "presetcatalog0000001",
+  "displayName": "Style presets",
+  "displayOption": "FitToPage",
+  "height": 1080,
+  "width": 1920,
+  "visualInteractions": [
+    {
+      "source": "presetcatheader00001",
+      "target": "presetcatslicer00001",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatheader00001",
+      "target": "presetcatslicer00002",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatheader00001",
+      "target": "presetcatslicer00003",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatheader00001",
+      "target": "presetcatslicer00004",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatheader00001",
+      "target": "presetcatslicer00006",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatheader00001",
+      "target": "presetcatslicer00008",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatheader00001",
+      "target": "presetcatslicer00009",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatheader00001",
+      "target": "presetcatslicer00010",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatheader00001",
+      "target": "presetcatcard0000001",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatheader00001",
+      "target": "presetcatcard0000002",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatheader00001",
+      "target": "presetcatcard0000003",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatheader00001",
+      "target": "presetcatcard0000004",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00001",
+      "target": "presetcatheader00001",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00001",
+      "target": "presetcatslicer00002",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00001",
+      "target": "presetcatslicer00003",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00001",
+      "target": "presetcatslicer00004",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00001",
+      "target": "presetcatslicer00006",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00001",
+      "target": "presetcatslicer00008",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00001",
+      "target": "presetcatslicer00009",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00001",
+      "target": "presetcatslicer00010",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00001",
+      "target": "presetcatcard0000001",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00001",
+      "target": "presetcatcard0000002",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00001",
+      "target": "presetcatcard0000003",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00001",
+      "target": "presetcatcard0000004",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00002",
+      "target": "presetcatheader00001",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00002",
+      "target": "presetcatslicer00001",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00002",
+      "target": "presetcatslicer00003",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00002",
+      "target": "presetcatslicer00004",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00002",
+      "target": "presetcatslicer00006",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00002",
+      "target": "presetcatslicer00008",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00002",
+      "target": "presetcatslicer00009",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00002",
+      "target": "presetcatslicer00010",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00002",
+      "target": "presetcatcard0000001",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00002",
+      "target": "presetcatcard0000002",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00002",
+      "target": "presetcatcard0000003",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00002",
+      "target": "presetcatcard0000004",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00003",
+      "target": "presetcatheader00001",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00003",
+      "target": "presetcatslicer00001",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00003",
+      "target": "presetcatslicer00002",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00003",
+      "target": "presetcatslicer00004",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00003",
+      "target": "presetcatslicer00006",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00003",
+      "target": "presetcatslicer00008",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00003",
+      "target": "presetcatslicer00009",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00003",
+      "target": "presetcatslicer00010",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00003",
+      "target": "presetcatcard0000001",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00003",
+      "target": "presetcatcard0000002",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00003",
+      "target": "presetcatcard0000003",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00003",
+      "target": "presetcatcard0000004",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00004",
+      "target": "presetcatheader00001",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00004",
+      "target": "presetcatslicer00001",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00004",
+      "target": "presetcatslicer00002",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00004",
+      "target": "presetcatslicer00003",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00004",
+      "target": "presetcatslicer00006",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00004",
+      "target": "presetcatslicer00008",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00004",
+      "target": "presetcatslicer00009",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00004",
+      "target": "presetcatslicer00010",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00004",
+      "target": "presetcatcard0000001",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00004",
+      "target": "presetcatcard0000002",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00004",
+      "target": "presetcatcard0000003",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00004",
+      "target": "presetcatcard0000004",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00006",
+      "target": "presetcatheader00001",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00006",
+      "target": "presetcatslicer00001",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00006",
+      "target": "presetcatslicer00002",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00006",
+      "target": "presetcatslicer00003",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00006",
+      "target": "presetcatslicer00004",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00006",
+      "target": "presetcatslicer00008",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00006",
+      "target": "presetcatslicer00009",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00006",
+      "target": "presetcatslicer00010",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00006",
+      "target": "presetcatcard0000001",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00006",
+      "target": "presetcatcard0000002",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00006",
+      "target": "presetcatcard0000003",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00006",
+      "target": "presetcatcard0000004",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00008",
+      "target": "presetcatheader00001",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00008",
+      "target": "presetcatslicer00001",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00008",
+      "target": "presetcatslicer00002",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00008",
+      "target": "presetcatslicer00003",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00008",
+      "target": "presetcatslicer00004",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00008",
+      "target": "presetcatslicer00006",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00008",
+      "target": "presetcatslicer00009",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00008",
+      "target": "presetcatslicer00010",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00008",
+      "target": "presetcatcard0000001",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00008",
+      "target": "presetcatcard0000002",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00008",
+      "target": "presetcatcard0000003",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00008",
+      "target": "presetcatcard0000004",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00009",
+      "target": "presetcatheader00001",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00009",
+      "target": "presetcatslicer00001",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00009",
+      "target": "presetcatslicer00002",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00009",
+      "target": "presetcatslicer00003",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00009",
+      "target": "presetcatslicer00004",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00009",
+      "target": "presetcatslicer00006",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00009",
+      "target": "presetcatslicer00008",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00009",
+      "target": "presetcatslicer00010",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00009",
+      "target": "presetcatcard0000001",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00009",
+      "target": "presetcatcard0000002",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00009",
+      "target": "presetcatcard0000003",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00009",
+      "target": "presetcatcard0000004",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00010",
+      "target": "presetcatheader00001",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00010",
+      "target": "presetcatslicer00001",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00010",
+      "target": "presetcatslicer00002",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00010",
+      "target": "presetcatslicer00003",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00010",
+      "target": "presetcatslicer00004",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00010",
+      "target": "presetcatslicer00006",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00010",
+      "target": "presetcatslicer00008",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00010",
+      "target": "presetcatslicer00009",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00010",
+      "target": "presetcatcard0000001",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00010",
+      "target": "presetcatcard0000002",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00010",
+      "target": "presetcatcard0000003",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatslicer00010",
+      "target": "presetcatcard0000004",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatcard0000001",
+      "target": "presetcatheader00001",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatcard0000001",
+      "target": "presetcatslicer00001",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatcard0000001",
+      "target": "presetcatslicer00002",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatcard0000001",
+      "target": "presetcatslicer00003",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatcard0000001",
+      "target": "presetcatslicer00004",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatcard0000001",
+      "target": "presetcatslicer00006",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatcard0000001",
+      "target": "presetcatslicer00008",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatcard0000001",
+      "target": "presetcatslicer00009",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatcard0000001",
+      "target": "presetcatslicer00010",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatcard0000001",
+      "target": "presetcatcard0000002",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatcard0000001",
+      "target": "presetcatcard0000003",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatcard0000001",
+      "target": "presetcatcard0000004",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatcard0000002",
+      "target": "presetcatheader00001",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatcard0000002",
+      "target": "presetcatslicer00001",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatcard0000002",
+      "target": "presetcatslicer00002",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatcard0000002",
+      "target": "presetcatslicer00003",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatcard0000002",
+      "target": "presetcatslicer00004",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatcard0000002",
+      "target": "presetcatslicer00006",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatcard0000002",
+      "target": "presetcatslicer00008",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatcard0000002",
+      "target": "presetcatslicer00009",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatcard0000002",
+      "target": "presetcatslicer00010",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatcard0000002",
+      "target": "presetcatcard0000001",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatcard0000002",
+      "target": "presetcatcard0000003",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatcard0000002",
+      "target": "presetcatcard0000004",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatcard0000003",
+      "target": "presetcatheader00001",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatcard0000003",
+      "target": "presetcatslicer00001",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatcard0000003",
+      "target": "presetcatslicer00002",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatcard0000003",
+      "target": "presetcatslicer00003",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatcard0000003",
+      "target": "presetcatslicer00004",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatcard0000003",
+      "target": "presetcatslicer00006",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatcard0000003",
+      "target": "presetcatslicer00008",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatcard0000003",
+      "target": "presetcatslicer00009",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatcard0000003",
+      "target": "presetcatslicer00010",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatcard0000003",
+      "target": "presetcatcard0000001",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatcard0000003",
+      "target": "presetcatcard0000002",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatcard0000003",
+      "target": "presetcatcard0000004",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatcard0000004",
+      "target": "presetcatheader00001",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatcard0000004",
+      "target": "presetcatslicer00001",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatcard0000004",
+      "target": "presetcatslicer00002",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatcard0000004",
+      "target": "presetcatslicer00003",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatcard0000004",
+      "target": "presetcatslicer00004",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatcard0000004",
+      "target": "presetcatslicer00006",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatcard0000004",
+      "target": "presetcatslicer00008",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatcard0000004",
+      "target": "presetcatslicer00009",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatcard0000004",
+      "target": "presetcatslicer00010",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatcard0000004",
+      "target": "presetcatcard0000001",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatcard0000004",
+      "target": "presetcatcard0000002",
+      "type": "NoFilter"
+    },
+    {
+      "source": "presetcatcard0000004",
+      "target": "presetcatcard0000003",
+      "type": "NoFilter"
+    }
+  ]
+}

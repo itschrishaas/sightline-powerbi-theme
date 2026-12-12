@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "11ac50b438ce2441d70b",
   "position": {
-    "x": 536,
+    "x": 1088,
     "y": 104,
-    "z": 2,
-    "height": 176,
-    "width": 520,
-    "tabOrder": 2
+    "z": 4000,
+    "height": 144,
+    "width": 824,
+    "tabOrder": 4000
   },
   "visual": {
     "visualType": "cardVisual",
@@ -46,6 +46,24 @@
           ]
         }
       }
+    },
+    "objects": {
+      "value": [
+        {
+          "properties": {
+            "labelDisplayUnits": {
+              "expr": {
+                "Literal": {
+                  "Value": "1000D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "_Measures.Total Sales"
+          }
+        }
+      ]
     },
     "visualContainerObjects": {
       "stylePreset": [
@@ -89,37 +107,5 @@
         }
       ]
     }
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "fbf8758cf597f5113e36",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "Total Sales"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "cbf9d83e1224babd41db",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "Sales vs Target %"
-          }
-        },
-        "type": "Advanced"
-      }
-    ]
   }
 }

@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "75f3255c54fc2fc98ca7",
   "position": {
     "x": 648,
-    "y": 168,
-    "z": 4,
-    "height": 232,
+    "y": 312,
+    "z": 9000,
+    "height": 440,
     "width": 632,
-    "tabOrder": 4
+    "tabOrder": 9000
   },
   "visual": {
     "visualType": "listSlicer",
@@ -89,7 +89,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'List (Single-Select)'"
+                  "Value": "'List, single select'"
                 }
               }
             },
@@ -118,23 +118,5 @@
         }
       ]
     }
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "43ab74fa5a16386f0a40",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Sales"
-              }
-            },
-            "Property": "Country"
-          }
-        },
-        "type": "Categorical"
-      }
-    ]
   }
 }

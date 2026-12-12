@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "9bc98d05dcb47e15891b",
   "position": {
     "x": 8,
     "y": 592,
-    "z": 4,
+    "z": 4000,
     "height": 480,
     "width": 632,
-    "tabOrder": 4
+    "tabOrder": 4000
   },
   "visual": {
     "visualType": "areaChart",
@@ -80,6 +80,26 @@
               "expr": {
                 "Literal": {
                   "Value": "'Preset: Smooth'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Sales by month'"
+                }
+              }
+            },
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
                 }
               }
             }

@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "7575ca23fcd577554f4c",
   "position": {
-    "x": 8,
-    "y": 168,
-    "z": 3,
-    "height": 232,
-    "width": 632,
-    "tabOrder": 3
+    "x": 1288,
+    "y": 312,
+    "z": 10000,
+    "height": 440,
+    "width": 624,
+    "tabOrder": 10000
   },
   "visual": {
     "visualType": "slicer",
@@ -23,11 +23,11 @@
                       "Entity": "Sales"
                     }
                   },
-                  "Property": "Category"
+                  "Property": "Subcategory"
                 }
               },
-              "queryRef": "Sales.Category",
-              "nativeQueryRef": "Category",
+              "queryRef": "Sales.Subcategory",
+              "nativeQueryRef": "Subcategory",
               "active": true
             }
           ]
@@ -89,7 +89,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Checkbox List'"
+                  "Value": "'Checkbox list'"
                 }
               }
             },
@@ -133,7 +133,8 @@
             "Property": "Category"
           }
         },
-        "type": "Categorical"
+        "type": "Categorical",
+        "howCreated": "User"
       }
     ]
   }

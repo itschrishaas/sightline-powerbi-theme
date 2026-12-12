@@ -1,12 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "tooltipscardVi000000",
   "position": {
     "x": 8,
     "y": 8,
     "z": 0,
-    "width": 504,
     "height": 152,
+    "width": 504,
     "tabOrder": 0
   },
   "visual": {
@@ -94,5 +94,65 @@
         }
       ]
     }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "58fce81808c47139e781",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Deals"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "538302ce01824f2d4da1",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Pipeline Value"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "7e6ae07303cb5aa1583f",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Avg Deal Size"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "c257f7789e402c0e3e70",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Stage Conversion %"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
   }
 }

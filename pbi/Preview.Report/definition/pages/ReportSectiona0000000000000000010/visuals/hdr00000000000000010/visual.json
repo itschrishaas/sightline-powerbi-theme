@@ -6,7 +6,7 @@
     "y": 8,
     "z": 0,
     "height": 88,
-    "width": 400,
+    "width": 1736,
     "tabOrder": 0
   },
   "visual": {
@@ -61,6 +61,33 @@
               "expr": {
                 "Literal": {
                   "Value": "'Page Header'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'List, dropdown, tile, text and date slicers as the theme styles them. Each one filters the whole page.'"
+                }
+              }
+            },
+            "titleWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }

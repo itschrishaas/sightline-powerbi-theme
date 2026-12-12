@@ -1,6 +1,6 @@
 {
   "name": "sightline-powerbi-theme",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Accessible light and dark Power BI report theme, compiled from design tokens and checked by a schema gate and a design gate.",
   "keywords": [
     "powerbi",

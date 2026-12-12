@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "50de871c1355b5431da6",
   "position": {
     "x": 8,
-    "y": 104,
-    "z": 1,
-    "height": 968,
+    "y": 160,
+    "z": 1000,
+    "height": 912,
     "width": 632,
-    "tabOrder": 1
+    "tabOrder": 1000
   },
   "visual": {
     "visualType": "treemap",
@@ -90,14 +90,20 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
+                  "Value": "false"
                 }
               }
-            },
-            "text": {
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
               "expr": {
                 "Literal": {
-                  "Value": "'Preset: Minimal'"
+                  "Value": "false"
                 }
               }
             }
@@ -105,51 +111,5 @@
         }
       ]
     }
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "e5f9cc0974df8a9e290a",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Sales"
-              }
-            },
-            "Property": "Subcategory"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "8ef5999ef8ce5041249a",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Sales"
-              }
-            },
-            "Property": "Category"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "c28946f16530104231bf",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "Total Sales"
-          }
-        },
-        "type": "Advanced"
-      }
-    ]
   }
 }

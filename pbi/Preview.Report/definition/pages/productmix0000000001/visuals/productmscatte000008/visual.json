@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "productmscatte000008",
   "position": {
     "x": 8,
-    "y": 224,
-    "z": 8,
-    "height": 420,
+    "y": 312,
+    "z": 8000,
+    "height": 272,
     "width": 1248,
-    "tabOrder": 8
+    "tabOrder": 8000
   },
   "visual": {
     "visualType": "scatterChart",

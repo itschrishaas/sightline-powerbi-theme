@@ -1,5 +1,5 @@
 {
-  "$schema": "https://raw.githubusercontent.com/microsoft/powerbi-desktop-samples/refs/heads/main/Report%20Theme%20JSON%20Schema/reportThemeSchema-2.159.json",
+  "$schema": "https://raw.githubusercontent.com/microsoft/powerbi-desktop-samples/refs/heads/main/Report%20Theme%20JSON%20Schema/reportThemeSchema-2.160.json",
   "name": "cardVisual",
   "visualStyles": {
     "cardVisual": {
@@ -126,6 +126,16 @@
             "show": true
           }
         ],
+        "divider": [
+          {
+            "$id": "default",
+            "dividerColor": {
+              "solid": {
+                "color": "{{borders.color}}"
+              }
+            }
+          }
+        ],
         "cardImage": [
           {
             "imageHeight": 20
@@ -134,8 +144,114 @@
         "shapeCustomRectangle": [
           {
             "$id": "default",
-            "rectangleRoundedCurve": 6,
+            "rectangleRoundedCurve": "{{borders.corners}}",
             "tileShape": "rectangleRoundedByPixel"
+          }
+        ],
+        "trendVisualLibrary": [
+          {
+            "showTooltip": true,
+            "legendShow": false,
+            "legendPosition": "Top",
+            "legendFontFamily": "{{font.family}}",
+            "legendFontSize": "{{font.sizes.xs}}",
+            "legendColor": {
+              "solid": {
+                "color": "{{otherColors.text_muted}}"
+              }
+            },
+            "legendBold": false,
+            "paddingIndividual": true,
+            "leftMargin": "{{margin}}",
+            "rightMargin": "{{margin}}",
+            "topMargin": 8,
+            "bottomMargin": "{{margin}}"
+          }
+        ],
+        "lineTrendVisual": [
+          {
+            "lineWidth": 2,
+            "lineStyle": "solid",
+            "lineShape": "linear",
+            "lineTransparency": 0,
+            "fillArea": false,
+            "fillAreaTransparency": 85,
+            "showMarkers": false,
+            "markerShape": "circle",
+            "markerSize": 5,
+            "markerMatchLineColor": true,
+            "dataLabelPosition": "Above"
+          }
+        ],
+        "barColumnTrendVisual": [
+          {
+            "columnTransparency": 0,
+            "columnBorderShow": false,
+            "dataLabelPosition": "OutsideEnd"
+          }
+        ],
+        "cartesianTrendVisual": [
+          {
+            "showXAxis": false,
+            "showYAxis": false,
+            "categoryAxisFontFamily": "{{font.family}}",
+            "categoryAxisFontSize": "{{font.sizes.xs}}",
+            "categoryAxisColor": {
+              "solid": {
+                "color": "{{otherColors.text_muted}}"
+              }
+            },
+            "categoryAxisBold": false,
+            "valueAxisFontFamily": "{{font.family}}",
+            "valueAxisFontSize": "{{font.sizes.xs}}",
+            "valueAxisColor": {
+              "solid": {
+                "color": "{{otherColors.text_muted}}"
+              }
+            },
+            "valueAxisBold": false,
+            "showDataLabels": false,
+            "dataLabelFontFamily": "{{font.family}}",
+            "dataLabelFontSize": "{{font.sizes.xs}}",
+            "dataLabelColor": {
+              "solid": {
+                "color": "{{otherColors.text_muted}}"
+              }
+            },
+            "dataLabelBold": false
+          }
+        ],
+        "valueAxis": [
+          {
+            "gridlineColor": "{{gridlines.gridlineColor}}",
+            "gridlineStyle": "{{gridlines.gridlineStyle}}",
+            "gridlineThickness": "{{gridlines.gridlineThickness}}"
+          }
+        ],
+        "shapeMapTrendVisual": [
+          {
+            "mapBorderColor": {
+              "solid": {
+                "color": "{{surfaces.card}}"
+              }
+            },
+            "mapBorderWidth": 1,
+            "mapDefaultColor": {
+              "solid": {
+                "color": "{{otherColors.gray_light}}"
+              }
+            },
+            "mapMinColor": {
+              "solid": {
+                "color": "{{sequential.step1}}"
+              }
+            },
+            "mapMaxColor": {
+              "solid": {
+                "color": "{{sequential.step5}}"
+              }
+            },
+            "mapUseMidColor": false
           }
         ]
       },
@@ -290,6 +406,13 @@
             "dividerWidth": 1,
             "dividerIgnorePadding": true
           }
+        ],
+        "shapeCustomRectangle": [
+          {
+            "$id": "default",
+            "tileShape": "rectangleRoundedByPixel",
+            "rectangleRoundedCurve": "{{borders.corners}}"
+          }
         ]
       },
       "KPI Card 2": {
@@ -390,6 +513,13 @@
                 "color": "{{otherColors.gray_lighter}}"
               }
             }
+          }
+        ],
+        "shapeCustomRectangle": [
+          {
+            "$id": "default",
+            "tileShape": "rectangleRoundedByPixel",
+            "rectangleRoundedCurve": "{{borders.corners}}"
           }
         ]
       },
@@ -535,6 +665,26 @@
             "left": 0
           }
         ],
+        "trendVisualLibrary": [
+          {
+            "showTooltip": true,
+            "legendShow": false,
+            "legendPosition": "Top",
+            "legendFontFamily": "{{font.family}}",
+            "legendFontSize": "{{font.sizes.xs}}",
+            "legendColor": {
+              "solid": {
+                "color": "{{otherColors.text_muted}}"
+              }
+            },
+            "legendBold": false,
+            "paddingIndividual": true,
+            "leftMargin": 24,
+            "rightMargin": 24,
+            "topMargin": 8,
+            "bottomMargin": 16
+          }
+        ],
         "accentBar": [
           {
             "$id": "default",
@@ -598,6 +748,742 @@
                 "color": "{{otherColors.white}}"
               }
             }
+          }
+        ],
+        "shapeCustomRectangle": [
+          {
+            "$id": "default",
+            "tileShape": "rectangleRoundedByPixel",
+            "rectangleRoundedCurve": "{{borders.corners}}"
+          }
+        ]
+      },
+      "KPI Trend Area": {
+        "title": [
+          {
+            "show": false
+          }
+        ],
+        "border": [
+          {
+            "show": false
+          }
+        ],
+        "background": [
+          {
+            "show": false,
+            "transparency": 100
+          }
+        ],
+        "cardImage": [
+          {
+            "$id": "default",
+            "show": false,
+            "paddingIndividual": false,
+            "backgroundTransparency": 100,
+            "backgroundFillColor": {
+              "solid": {
+                "color": "{{dataColors.red}}"
+              }
+            }
+          }
+        ],
+        "fillCustom": [
+          {},
+          {
+            "$id": "default",
+            "show": true,
+            "fillColor": {
+              "solid": {
+                "color": "{{otherColors.white}}"
+              }
+            }
+          }
+        ],
+        "grid": [
+          {
+            "show": false
+          }
+        ],
+        "smallMultiplesLayout": [{}],
+        "smallMultiplesGrid": [{}],
+        "value": [
+          {
+            "$id": "default",
+            "show": true,
+            "fontFamily": "{{font.semibold.family}}",
+            "fontSize": "{{font.sizes.xxl}}",
+            "bold": false,
+            "fontColor": {
+              "solid": {
+                "color": "{{otherColors.text}}"
+              }
+            },
+            "horizontalAlignment": "left"
+          }
+        ],
+        "cardCalloutArea": [
+          {
+            "show": true
+          },
+          {
+            "$id": "default",
+            "paddingUniform": 0,
+            "backgroundTransparency": 100
+          }
+        ],
+        "image": [
+          {
+            "$id": "default",
+            "show": true,
+            "position": "Bottom",
+            "imageAreaSize": 25
+          }
+        ],
+        "referenceLabelLayout": [
+          {
+            "$id": "default",
+            "position": "below",
+            "arrangement": "rows",
+            "style": "tabular"
+          }
+        ],
+        "smallMultiplesBorder": [
+          {
+            "gridlineColor": {
+              "solid": {
+                "color": "{{borders.color}}"
+              }
+            }
+          }
+        ],
+        "smallMultiplesCellBackGround": [
+          {
+            "backgroundShow": false,
+            "backgroundTransparency": 100
+          }
+        ],
+        "spacing": [
+          {
+            "$id": "default",
+            "verticalSpacing": 4
+          }
+        ],
+        "label": [
+          {
+            "$id": "default",
+            "show": true,
+            "position": "aboveValue",
+            "fontSize": "{{font.sizes.s}}",
+            "bold": false,
+            "fontColor": {
+              "solid": {
+                "color": "{{otherColors.text_muted}}"
+              }
+            },
+            "horizontalAlignment": "left",
+            "textWrap": false
+          }
+        ],
+        "padding": [
+          {
+            "$id": "default",
+            "paddingSelection": "Custom",
+            "paddingIndividual": true,
+            "leftMargin": 24,
+            "rightMargin": 24,
+            "topMargin": 24,
+            "bottomMargin": 16,
+            "top": 0,
+            "bottom": 0,
+            "right": 0,
+            "left": 0
+          }
+        ],
+        "trendVisualLibrary": [
+          {
+            "showTooltip": true,
+            "legendShow": false,
+            "legendPosition": "Top",
+            "legendFontFamily": "{{font.family}}",
+            "legendFontSize": "{{font.sizes.xs}}",
+            "legendColor": {
+              "solid": {
+                "color": "{{otherColors.text_muted}}"
+              }
+            },
+            "legendBold": false,
+            "paddingIndividual": true,
+            "leftMargin": 24,
+            "rightMargin": 24,
+            "topMargin": 8,
+            "bottomMargin": 16,
+            "chartType": "line"
+          }
+        ],
+        "accentBar": [
+          {
+            "$id": "default",
+            "show": false
+          }
+        ],
+        "visualHeader": [
+          {
+            "showTooltipButton": true
+          }
+        ],
+        "divider": [
+          {
+            "$id": "default",
+            "show": false
+          }
+        ],
+        "referenceLabelTitle": [
+          {
+            "$id": "default",
+            "show": true,
+            "titleFontFamily": "{{font.family}}",
+            "titleFontSize": "{{font.sizes.xs}}",
+            "titleFontColor": {
+              "solid": {
+                "color": "{{otherColors.text_muted}}"
+              }
+            }
+          }
+        ],
+        "referenceLabelValue": [
+          {
+            "$id": "default",
+            "show": true,
+            "valueFontFamily": "{{font.semibold.family}}",
+            "valueFontSize": "{{font.sizes.xs}}",
+            "valueFontColor": {
+              "solid": {
+                "color": "{{otherColors.text}}"
+              }
+            },
+            "showBlankAs": "–"
+          }
+        ],
+        "referenceLabelDetail": [
+          {
+            "$id": "default",
+            "show": true,
+            "detailFontFamily": "{{font.semibold.family}}",
+            "detailFontSize": "{{font.sizes.xs}}",
+            "detailFontColor": {
+              "solid": {
+                "color": "{{otherColors.text_muted}}"
+              }
+            },
+            "detailItalic": false,
+            "detailBold": false,
+            "showBlankAs": " ",
+            "detailBackgroundColor": {
+              "solid": {
+                "color": "{{otherColors.white}}"
+              }
+            }
+          }
+        ],
+        "shapeCustomRectangle": [
+          {
+            "$id": "default",
+            "tileShape": "rectangleRoundedByPixel",
+            "rectangleRoundedCurve": "{{borders.corners}}"
+          }
+        ],
+        "lineTrendVisual": [
+          {
+            "lineWidth": 2,
+            "lineStyle": "solid",
+            "lineShape": "smooth",
+            "lineTransparency": 0,
+            "fillArea": true,
+            "fillAreaTransparency": 80,
+            "showMarkers": false,
+            "markerShape": "circle",
+            "markerSize": 5,
+            "markerMatchLineColor": true,
+            "dataLabelPosition": "Above"
+          }
+        ]
+      },
+      "KPI Trend Columns": {
+        "title": [
+          {
+            "show": false
+          }
+        ],
+        "border": [
+          {
+            "show": false
+          }
+        ],
+        "background": [
+          {
+            "show": false,
+            "transparency": 100
+          }
+        ],
+        "cardImage": [
+          {
+            "$id": "default",
+            "show": false,
+            "paddingIndividual": false,
+            "backgroundTransparency": 100,
+            "backgroundFillColor": {
+              "solid": {
+                "color": "{{dataColors.red}}"
+              }
+            }
+          }
+        ],
+        "fillCustom": [
+          {},
+          {
+            "$id": "default",
+            "show": true,
+            "fillColor": {
+              "solid": {
+                "color": "{{otherColors.white}}"
+              }
+            }
+          }
+        ],
+        "grid": [
+          {
+            "show": false
+          }
+        ],
+        "smallMultiplesLayout": [{}],
+        "smallMultiplesGrid": [{}],
+        "value": [
+          {
+            "$id": "default",
+            "show": true,
+            "fontFamily": "{{font.semibold.family}}",
+            "fontSize": "{{font.sizes.xxl}}",
+            "bold": false,
+            "fontColor": {
+              "solid": {
+                "color": "{{otherColors.text}}"
+              }
+            },
+            "horizontalAlignment": "left"
+          }
+        ],
+        "cardCalloutArea": [
+          {
+            "show": true
+          },
+          {
+            "$id": "default",
+            "paddingUniform": 0,
+            "backgroundTransparency": 100
+          }
+        ],
+        "image": [
+          {
+            "$id": "default",
+            "show": true,
+            "position": "Bottom",
+            "imageAreaSize": 25
+          }
+        ],
+        "referenceLabelLayout": [
+          {
+            "$id": "default",
+            "position": "below",
+            "arrangement": "rows",
+            "style": "tabular"
+          }
+        ],
+        "smallMultiplesBorder": [
+          {
+            "gridlineColor": {
+              "solid": {
+                "color": "{{borders.color}}"
+              }
+            }
+          }
+        ],
+        "smallMultiplesCellBackGround": [
+          {
+            "backgroundShow": false,
+            "backgroundTransparency": 100
+          }
+        ],
+        "spacing": [
+          {
+            "$id": "default",
+            "verticalSpacing": 4
+          }
+        ],
+        "label": [
+          {
+            "$id": "default",
+            "show": true,
+            "position": "aboveValue",
+            "fontSize": "{{font.sizes.s}}",
+            "bold": false,
+            "fontColor": {
+              "solid": {
+                "color": "{{otherColors.text_muted}}"
+              }
+            },
+            "horizontalAlignment": "left",
+            "textWrap": false
+          }
+        ],
+        "padding": [
+          {
+            "$id": "default",
+            "paddingSelection": "Custom",
+            "paddingIndividual": true,
+            "leftMargin": 24,
+            "rightMargin": 24,
+            "topMargin": 24,
+            "bottomMargin": 16,
+            "top": 0,
+            "bottom": 0,
+            "right": 0,
+            "left": 0
+          }
+        ],
+        "trendVisualLibrary": [
+          {
+            "showTooltip": true,
+            "legendShow": false,
+            "legendPosition": "Top",
+            "legendFontFamily": "{{font.family}}",
+            "legendFontSize": "{{font.sizes.xs}}",
+            "legendColor": {
+              "solid": {
+                "color": "{{otherColors.text_muted}}"
+              }
+            },
+            "legendBold": false,
+            "paddingIndividual": true,
+            "leftMargin": 24,
+            "rightMargin": 24,
+            "topMargin": 8,
+            "bottomMargin": 16,
+            "chartType": "column"
+          }
+        ],
+        "accentBar": [
+          {
+            "$id": "default",
+            "show": false
+          }
+        ],
+        "visualHeader": [
+          {
+            "showTooltipButton": true
+          }
+        ],
+        "divider": [
+          {
+            "$id": "default",
+            "show": false
+          }
+        ],
+        "referenceLabelTitle": [
+          {
+            "$id": "default",
+            "show": true,
+            "titleFontFamily": "{{font.family}}",
+            "titleFontSize": "{{font.sizes.xs}}",
+            "titleFontColor": {
+              "solid": {
+                "color": "{{otherColors.text_muted}}"
+              }
+            }
+          }
+        ],
+        "referenceLabelValue": [
+          {
+            "$id": "default",
+            "show": true,
+            "valueFontFamily": "{{font.semibold.family}}",
+            "valueFontSize": "{{font.sizes.xs}}",
+            "valueFontColor": {
+              "solid": {
+                "color": "{{otherColors.text}}"
+              }
+            },
+            "showBlankAs": "–"
+          }
+        ],
+        "referenceLabelDetail": [
+          {
+            "$id": "default",
+            "show": true,
+            "detailFontFamily": "{{font.semibold.family}}",
+            "detailFontSize": "{{font.sizes.xs}}",
+            "detailFontColor": {
+              "solid": {
+                "color": "{{otherColors.text_muted}}"
+              }
+            },
+            "detailItalic": false,
+            "detailBold": false,
+            "showBlankAs": " ",
+            "detailBackgroundColor": {
+              "solid": {
+                "color": "{{otherColors.white}}"
+              }
+            }
+          }
+        ],
+        "shapeCustomRectangle": [
+          {
+            "$id": "default",
+            "tileShape": "rectangleRoundedByPixel",
+            "rectangleRoundedCurve": "{{borders.corners}}"
+          }
+        ]
+      },
+      "KPI Tile Icon": {
+        "title": [
+          {
+            "show": false
+          }
+        ],
+        "border": [
+          {
+            "show": false
+          }
+        ],
+        "background": [
+          {
+            "show": false,
+            "transparency": 100
+          }
+        ],
+        "cardImage": [
+          {
+            "$id": "default",
+            "show": false,
+            "paddingIndividual": false,
+            "backgroundTransparency": 100,
+            "backgroundFillColor": {
+              "solid": {
+                "color": "{{dataColors.red}}"
+              }
+            }
+          }
+        ],
+        "fillCustom": [
+          {},
+          {
+            "$id": "default",
+            "show": true,
+            "fillColor": {
+              "solid": {
+                "color": "{{otherColors.white}}"
+              }
+            }
+          }
+        ],
+        "grid": [
+          {
+            "show": false
+          }
+        ],
+        "smallMultiplesLayout": [{}],
+        "smallMultiplesGrid": [{}],
+        "value": [
+          {
+            "$id": "default",
+            "show": true,
+            "fontFamily": "{{font.semibold.family}}",
+            "fontSize": "{{font.sizes.xxl}}",
+            "bold": false,
+            "fontColor": {
+              "solid": {
+                "color": "{{otherColors.text}}"
+              }
+            },
+            "horizontalAlignment": "left"
+          }
+        ],
+        "cardCalloutArea": [
+          {
+            "show": true
+          },
+          {
+            "$id": "default",
+            "paddingUniform": 0,
+            "backgroundTransparency": 100
+          }
+        ],
+        "image": [
+          {
+            "$id": "default",
+            "show": true,
+            "position": "Right",
+            "imageType": "imageUrl",
+            "fixedSize": true,
+            "size": 40,
+            "padding": 16,
+            "imageAreaSize": 12,
+            "rectangleRoundedCurveCustomStyle": false,
+            "rectangleRoundedCurve": 0,
+            "imageEffects": false
+          }
+        ],
+        "referenceLabelLayout": [
+          {
+            "$id": "default",
+            "position": "below",
+            "arrangement": "rows",
+            "style": "tabular"
+          }
+        ],
+        "smallMultiplesBorder": [
+          {
+            "gridlineColor": {
+              "solid": {
+                "color": "{{borders.color}}"
+              }
+            }
+          }
+        ],
+        "smallMultiplesCellBackGround": [
+          {
+            "backgroundShow": false,
+            "backgroundTransparency": 100
+          }
+        ],
+        "spacing": [
+          {
+            "$id": "default",
+            "verticalSpacing": 4
+          }
+        ],
+        "label": [
+          {
+            "$id": "default",
+            "show": true,
+            "position": "aboveValue",
+            "fontSize": "{{font.sizes.s}}",
+            "bold": false,
+            "fontColor": {
+              "solid": {
+                "color": "{{otherColors.text_muted}}"
+              }
+            },
+            "horizontalAlignment": "left",
+            "textWrap": false
+          }
+        ],
+        "padding": [
+          {
+            "$id": "default",
+            "paddingSelection": "Custom",
+            "paddingIndividual": true,
+            "leftMargin": 24,
+            "rightMargin": 24,
+            "topMargin": 20,
+            "bottomMargin": 20,
+            "top": 0,
+            "bottom": 0,
+            "right": 0,
+            "left": 0
+          }
+        ],
+        "trendVisualLibrary": [
+          {
+            "showTooltip": true,
+            "legendShow": false,
+            "legendPosition": "Top",
+            "legendFontFamily": "{{font.family}}",
+            "legendFontSize": "{{font.sizes.xs}}",
+            "legendColor": {
+              "solid": {
+                "color": "{{otherColors.text_muted}}"
+              }
+            },
+            "legendBold": false,
+            "paddingIndividual": true,
+            "leftMargin": 24,
+            "rightMargin": 24,
+            "topMargin": 8,
+            "bottomMargin": 16
+          }
+        ],
+        "accentBar": [
+          {
+            "$id": "default",
+            "show": false
+          }
+        ],
+        "visualHeader": [
+          {
+            "showTooltipButton": true
+          }
+        ],
+        "divider": [
+          {
+            "$id": "default",
+            "show": false
+          }
+        ],
+        "referenceLabelTitle": [
+          {
+            "$id": "default",
+            "show": true,
+            "titleFontFamily": "{{font.family}}",
+            "titleFontSize": "{{font.sizes.xs}}",
+            "titleFontColor": {
+              "solid": {
+                "color": "{{otherColors.text_muted}}"
+              }
+            }
+          }
+        ],
+        "referenceLabelValue": [
+          {
+            "$id": "default",
+            "show": true,
+            "valueFontFamily": "{{font.semibold.family}}",
+            "valueFontSize": "{{font.sizes.xs}}",
+            "valueFontColor": {
+              "solid": {
+                "color": "{{otherColors.text}}"
+              }
+            },
+            "showBlankAs": "–"
+          }
+        ],
+        "referenceLabelDetail": [
+          {
+            "$id": "default",
+            "show": true,
+            "detailFontFamily": "{{font.semibold.family}}",
+            "detailFontSize": "{{font.sizes.xs}}",
+            "detailFontColor": {
+              "solid": {
+                "color": "{{otherColors.text_muted}}"
+              }
+            },
+            "detailItalic": false,
+            "detailBold": false,
+            "showBlankAs": " ",
+            "detailBackgroundColor": {
+              "solid": {
+                "color": "{{otherColors.white}}"
+              }
+            }
+          }
+        ],
+        "shapeCustomRectangle": [
+          {
+            "$id": "default",
+            "tileShape": "rectangleRoundedByPixel",
+            "rectangleRoundedCurve": "{{borders.corners}}"
           }
         ]
       },
@@ -787,6 +1673,13 @@
             "dividerWidth": 1,
             "dividerIgnorePadding": true
           }
+        ],
+        "shapeCustomRectangle": [
+          {
+            "$id": "default",
+            "tileShape": "rectangleRoundedByPixel",
+            "rectangleRoundedCurve": 0
+          }
         ]
       },
       "Info Panel": {
@@ -953,6 +1846,13 @@
           {
             "show": false
           }
+        ],
+        "shapeCustomRectangle": [
+          {
+            "$id": "default",
+            "tileShape": "rectangleRoundedByPixel",
+            "rectangleRoundedCurve": 0
+          }
         ]
       },
       "Dark KPI Card": {
@@ -1054,10 +1954,81 @@
             "$id": "default",
             "paddingSelection": "Custom",
             "paddingIndividual": true,
+            "leftMargin": 24,
+            "rightMargin": 24,
+            "topMargin": 24,
+            "bottomMargin": 16,
             "top": 0,
             "bottom": 0,
             "right": 0,
             "left": 0
+          }
+        ],
+        "trendVisualLibrary": [
+          {
+            "showTooltip": true,
+            "legendShow": false,
+            "legendPosition": "Top",
+            "legendFontFamily": "{{font.family}}",
+            "legendFontSize": "{{font.sizes.xs}}",
+            "legendColor": {
+              "solid": {
+                "color": "{{darkPanel.text_muted}}"
+              }
+            },
+            "legendBold": false,
+            "paddingIndividual": true,
+            "leftMargin": 24,
+            "rightMargin": 24,
+            "topMargin": 8,
+            "bottomMargin": 16
+          }
+        ],
+        "cartesianTrendVisual": [
+          {
+            "showXAxis": false,
+            "showYAxis": false,
+            "categoryAxisFontFamily": "{{font.family}}",
+            "categoryAxisFontSize": "{{font.sizes.xs}}",
+            "categoryAxisColor": {
+              "solid": {
+                "color": "{{darkPanel.text_muted}}"
+              }
+            },
+            "categoryAxisBold": false,
+            "valueAxisFontFamily": "{{font.family}}",
+            "valueAxisFontSize": "{{font.sizes.xs}}",
+            "valueAxisColor": {
+              "solid": {
+                "color": "{{darkPanel.text_muted}}"
+              }
+            },
+            "valueAxisBold": false,
+            "showDataLabels": false,
+            "dataLabelFontFamily": "{{font.family}}",
+            "dataLabelFontSize": "{{font.sizes.xs}}",
+            "dataLabelColor": {
+              "solid": {
+                "color": "{{darkPanel.text_muted}}"
+              }
+            },
+            "dataLabelBold": false,
+            "seriesColor": {
+              "solid": {
+                "color": "{{darkPanel.accent}}"
+              }
+            }
+          }
+        ],
+        "valueAxis": [
+          {
+            "gridlineColor": {
+              "solid": {
+                "color": "{{darkPanel.border}}"
+              }
+            },
+            "gridlineStyle": "{{gridlines.gridlineStyle}}",
+            "gridlineThickness": "{{gridlines.gridlineThickness}}"
           }
         ],
         "spacing": [
@@ -1172,20 +2143,13 @@
         "accentBar": [
           {
             "$id": "default",
-            "show": true,
-            "position": "Top",
-            "width": 4,
-            "color": {
-              "solid": {
-                "color": "{{darkPanel.accent}}"
-              }
-            }
+            "show": false
           }
         ],
         "divider": [
           {
             "$id": "default",
-            "show": true,
+            "show": false,
             "dividerColor": {
               "solid": {
                 "color": "{{darkPanel.border}}"
@@ -1221,6 +2185,21 @@
         "visualHeader": [
           {
             "showTooltipButton": true
+          }
+        ],
+        "lineTrendVisual": [
+          {
+            "lineWidth": 2,
+            "lineStyle": "solid",
+            "lineShape": "smooth",
+            "lineTransparency": 0,
+            "fillArea": true,
+            "fillAreaTransparency": 85,
+            "showMarkers": false,
+            "markerShape": "circle",
+            "markerSize": 5,
+            "markerMatchLineColor": true,
+            "dataLabelPosition": "Above"
           }
         ]
       }

@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "kpigantt000000000000",
   "position": {
     "x": 964,
     "y": 824,
-    "z": 2,
-    "width": 470,
+    "z": 2000,
     "height": 120,
-    "tabOrder": 2
+    "width": 470,
+    "tabOrder": 2000
   },
   "visual": {
     "visualType": "cardVisual",
@@ -41,10 +41,35 @@
             "name": {
               "expr": {
                 "Literal": {
-                  "Value": "'KPI Tile'"
+                  "Value": "'KPI Tile Icon'"
                 }
               }
             }
+          }
+        }
+      ]
+    },
+    "objects": {
+      "image": [
+        {
+          "properties": {
+            "imageUrl": {
+              "expr": {
+                "Literal": {
+                  "Value": "'data:image/svg+xml;utf8,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 40 40%27%3E%3Crect width=%2740%27 height=%2740%27 rx=%278%27 fill=%27%230D9488%27 fill-opacity=%270.16%27/%3E%3Cpath transform=%27translate(8 8)%27 fill=%27%230D9488%27 d=%27M12 2C17.5228 2 22 6.47715 22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2ZM12 3.5C7.30558 3.5 3.5 7.30558 3.5 12C3.5 16.6944 7.30558 20.5 12 20.5C16.6944 20.5 20.5 16.6944 20.5 12C20.5 7.30558 16.6944 3.5 12 3.5ZM10.75 13.4393L15.2197 8.96967C15.5126 8.67678 15.9874 8.67678 16.2803 8.96967C16.5466 9.23594 16.5708 9.6526 16.3529 9.94621L16.2803 10.0303L11.2803 15.0303C11.0141 15.2966 10.5974 15.3208 10.3038 15.1029L10.2197 15.0303L7.71967 12.5303C7.42678 12.2374 7.42678 11.7626 7.71967 11.4697C7.98594 11.2034 8.4026 11.1792 8.69621 11.3971L8.78033 11.4697L10.75 13.4393L15.2197 8.96967L10.75 13.4393Z%27/%3E%3C/svg%3E'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "data": [
+              {
+                "dataViewWildcard": {
+                  "matchingOption": 0
+                }
+              }
+            ],
+            "metadata": "Projects.Tasks Done"
           }
         }
       ]
@@ -53,7 +78,7 @@
   "filterConfig": {
     "filters": [
       {
-        "name": "kpiganttflt0",
+        "name": "843e307016be92c3f492",
         "field": {
           "Measure": {
             "Expression": {

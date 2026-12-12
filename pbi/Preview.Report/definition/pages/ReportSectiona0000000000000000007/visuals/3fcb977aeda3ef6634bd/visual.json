@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "3fcb977aeda3ef6634bd",
   "position": {
-    "x": 964,
-    "y": 480,
-    "z": 4,
-    "height": 256,
-    "width": 948,
-    "tabOrder": 4
+    "x": 980,
+    "y": 384,
+    "z": 4002,
+    "height": 320,
+    "width": 560,
+    "tabOrder": 4002
   },
   "visual": {
     "visualType": "pivotTable",
@@ -79,6 +79,32 @@
               "expr": {
                 "Literal": {
                   "Value": "'Embedded'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }

@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "btndesc0000000000120",
   "position": {
     "x": 1176,
     "y": 336,
-    "z": 25,
-    "width": 352,
+    "z": 20000,
     "height": 96,
-    "tabOrder": 25
+    "width": 352,
+    "tabOrder": 20000
   },
   "visual": {
     "visualType": "textbox",
@@ -29,7 +29,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Icon preset · opens Q&A. Retiring Feb 2027, avoid in new reports.",
+                    "value": "Icon preset. Opens Q&A, which retires in February 2027, so leave it out of new reports.",
                     "textStyle": {
                       "color": "#59636E"
                     }

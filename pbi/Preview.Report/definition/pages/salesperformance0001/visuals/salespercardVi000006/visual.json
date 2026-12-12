@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "salespercardVi000006",
   "position": {
     "x": 776,
     "y": 104,
-    "z": 6,
-    "width": 376,
+    "z": 6000,
     "height": 152,
-    "tabOrder": 6
+    "width": 376,
+    "tabOrder": 6000
   },
   "visual": {
     "visualType": "cardVisual",
@@ -33,21 +33,6 @@
           ]
         }
       }
-    },
-    "visualContainerObjects": {
-      "stylePreset": [
-        {
-          "properties": {
-            "name": {
-              "expr": {
-                "Literal": {
-                  "Value": "'KPI Tile'"
-                }
-              }
-            }
-          }
-        }
-      ]
     },
     "objects": {
       "referenceLabel": [
@@ -128,14 +113,14 @@
             "valueDisplayUnits": {
               "expr": {
                 "Literal": {
-                  "Value": "1000000D"
+                  "Value": "1000D"
                 }
               }
             },
             "valuePrecision": {
               "expr": {
                 "Literal": {
-                  "Value": "1L"
+                  "Value": "0L"
                 }
               }
             }
@@ -206,6 +191,21 @@
               }
             ],
             "metadata": "_Measures.Sales YoY %"
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "stylePreset": [
+        {
+          "properties": {
+            "name": {
+              "expr": {
+                "Literal": {
+                  "Value": "'KPI Tile'"
+                }
+              }
+            }
           }
         }
       ]

@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "732a6909d357dae18b24",
   "position": {
     "x": 8,
     "y": 104,
-    "z": 6,
+    "z": 6000,
     "height": 712,
     "width": 1904,
-    "tabOrder": 6
+    "tabOrder": 6000
   },
   "visual": {
     "visualType": "ganttChart",
@@ -160,13 +160,57 @@
       "columnHeaders": [
         {
           "properties": {
-            "defaultColumnWidth": {
+            "customColumnWidth": {
               "expr": {
                 "Literal": {
-                  "Value": "200D"
+                  "Value": "true"
                 }
               }
             }
+          }
+        }
+      ],
+      "columnWidth": [
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "100D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Projects.Task Status"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "300D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Projects.Task"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "150D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Projects.Task Owner"
           }
         }
       ]
@@ -218,7 +262,7 @@
   "filterConfig": {
     "filters": [
       {
-        "name": "c96d237bcd8c73c26118",
+        "name": "546e22da34fcd5bce622",
         "field": {
           "Column": {
             "Expression": {
@@ -232,7 +276,7 @@
         "type": "Categorical"
       },
       {
-        "name": "3c94bdd3d69f90723982",
+        "name": "761886e7227067e46b1b",
         "field": {
           "Measure": {
             "Expression": {
@@ -246,7 +290,7 @@
         "type": "Advanced"
       },
       {
-        "name": "865b105be9d1f2060acd",
+        "name": "0d2d6ece522896c62f78",
         "field": {
           "Measure": {
             "Expression": {
@@ -260,7 +304,7 @@
         "type": "Advanced"
       },
       {
-        "name": "3f0b8e3533db86167dfc",
+        "name": "7b8eef4c810819c91389",
         "field": {
           "Measure": {
             "Expression": {
@@ -274,7 +318,7 @@
         "type": "Advanced"
       },
       {
-        "name": "aa7ae130c679794828f1",
+        "name": "b97d3ce2670532a31377",
         "field": {
           "Measure": {
             "Expression": {
@@ -288,7 +332,7 @@
         "type": "Advanced"
       },
       {
-        "name": "319fa0caaddf235dcd99",
+        "name": "2b11b51febdea41e7d07",
         "field": {
           "Measure": {
             "Expression": {
@@ -302,7 +346,7 @@
         "type": "Advanced"
       },
       {
-        "name": "e03af6d7911c88bc48de",
+        "name": "23f30c6d28784d9345bd",
         "field": {
           "Column": {
             "Expression": {

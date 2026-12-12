@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "b79102be2d8067b5667c",
   "position": {
-    "x": 8,
-    "y": 408,
-    "z": 13,
-    "height": 168,
+    "x": 648,
+    "y": 216,
+    "z": 6000,
+    "height": 88,
     "width": 632,
-    "tabOrder": 13
+    "tabOrder": 6000
   },
   "visual": {
     "visualType": "slicer",
@@ -138,23 +138,5 @@
         }
       ]
     }
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "1ce8f43bbd76b19a2c9d",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Sales"
-              }
-            },
-            "Property": "Category"
-          }
-        },
-        "type": "Categorical"
-      }
-    ]
   }
 }

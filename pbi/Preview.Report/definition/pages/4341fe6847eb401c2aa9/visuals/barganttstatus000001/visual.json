@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "barganttstatus000001",
   "position": {
     "x": 8,
     "y": 824,
-    "z": 7,
-    "width": 948,
+    "z": 7000,
     "height": 248,
-    "tabOrder": 7
+    "width": 948,
+    "tabOrder": 7000
   },
   "visual": {
     "visualType": "hundredPercentStackedBarChart",

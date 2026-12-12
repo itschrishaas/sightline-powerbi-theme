@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "e47411775e985a59f975",
   "position": {
-    "x": 8,
-    "y": 936,
-    "z": 11,
-    "height": 136,
-    "width": 948,
-    "tabOrder": 11
+    "x": 1288,
+    "y": 760,
+    "z": 12000,
+    "height": 160,
+    "width": 624,
+    "tabOrder": 12000
   },
   "visual": {
     "visualType": "slicer",
@@ -88,7 +88,6 @@
         }
       ]
     },
-    "drillFilterOtherVisuals": true,
     "visualContainerObjects": {
       "title": [
         {
@@ -103,7 +102,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Relative Date'"
+                  "Value": "'Relative date'"
                 }
               }
             },
@@ -131,24 +130,7 @@
           }
         }
       ]
-    }
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "0c0260356ae353b40766",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Sales"
-              }
-            },
-            "Property": "OrderDate"
-          }
-        },
-        "type": "Categorical"
-      }
-    ]
+    },
+    "drillFilterOtherVisuals": true
   }
 }

@@ -80,7 +80,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Actuals against target and prior year · fictional demo data'"
+                  "Value": "'Actuals against target and prior year (fictional demo data)'"
                 }
               }
             }

@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "salespercardVi000004",
   "position": {
     "x": 8,
     "y": 104,
-    "z": 4,
-    "width": 376,
+    "z": 4000,
     "height": 152,
-    "tabOrder": 4
+    "width": 376,
+    "tabOrder": 4000
   },
   "visual": {
     "visualType": "cardVisual",
@@ -34,21 +34,6 @@
         }
       }
     },
-    "visualContainerObjects": {
-      "stylePreset": [
-        {
-          "properties": {
-            "name": {
-              "expr": {
-                "Literal": {
-                  "Value": "'KPI Tile'"
-                }
-              }
-            }
-          }
-        }
-      ]
-    },
     "objects": {
       "value": [
         {
@@ -56,14 +41,14 @@
             "labelDisplayUnits": {
               "expr": {
                 "Literal": {
-                  "Value": "1000000D"
+                  "Value": "1000D"
                 }
               }
             },
             "labelPrecision": {
               "expr": {
                 "Literal": {
-                  "Value": "1L"
+                  "Value": "0L"
                 }
               }
             }
@@ -201,14 +186,14 @@
             "valueDisplayUnits": {
               "expr": {
                 "Literal": {
-                  "Value": "1000000D"
+                  "Value": "1000D"
                 }
               }
             },
             "valuePrecision": {
               "expr": {
                 "Literal": {
-                  "Value": "1L"
+                  "Value": "0L"
                 }
               }
             }
@@ -223,14 +208,14 @@
             "valueDisplayUnits": {
               "expr": {
                 "Literal": {
-                  "Value": "1000000D"
+                  "Value": "1000D"
                 }
               }
             },
             "valuePrecision": {
               "expr": {
                 "Literal": {
-                  "Value": "1L"
+                  "Value": "0L"
                 }
               }
             }
@@ -300,6 +285,21 @@
             ],
             "metadata": "_Measures.Total Sales",
             "id": "field-2558bc40-de28-4cc8-9fb6-ae2c70f5325c"
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "stylePreset": [
+        {
+          "properties": {
+            "name": {
+              "expr": {
+                "Literal": {
+                  "Value": "'KPI Tile'"
+                }
+              }
+            }
           }
         }
       ]

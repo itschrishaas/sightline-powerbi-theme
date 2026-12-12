@@ -80,7 +80,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Scatter on Minimal, waterfall on Labelled'"
+                  "Value": "'Scatter on the theme default, waterfall on Labelled'"
                 }
               }
             },

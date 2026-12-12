@@ -80,7 +80,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Which products earn the margin · fictional demo data'"
+                  "Value": "'Which products earn the margin (fictional demo data)'"
                 }
               }
             }

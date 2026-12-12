@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "btndesc0000000000200",
   "position": {
     "x": 456,
     "y": 504,
-    "z": 30,
-    "width": 472,
+    "z": 25000,
     "height": 96,
-    "tabOrder": 30
+    "width": 472,
+    "tabOrder": 25000
   },
   "visual": {
     "visualType": "textbox",
@@ -29,7 +29,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Theme default · bound to a bookmark that restores the default filters.",
+                    "value": "Theme default. Bound to a bookmark that restores the default filters.",
                     "textStyle": {
                       "color": "#59636E"
                     }

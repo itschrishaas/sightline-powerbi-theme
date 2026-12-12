@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "169632fbfe5f8284e62a",
   "position": {
-    "x": 1288,
-    "y": 168,
-    "z": 8,
-    "height": 232,
-    "width": 624,
-    "tabOrder": 8
+    "x": 8,
+    "y": 312,
+    "z": 8000,
+    "height": 608,
+    "width": 632,
+    "tabOrder": 8000
   },
   "visual": {
     "visualType": "slicer",
@@ -167,6 +167,16 @@
                   "isToggled": true
                 }
               ]
+            },
+            {
+              "identityValues": [
+                {
+                  "Literal": {
+                    "Value": "'Managed Services'"
+                  }
+                }
+              ],
+              "isToggled": true
             }
           ]
         }
@@ -175,7 +185,156 @@
     "objects": {
       "general": [
         {
-          "properties": {}
+          "properties": {
+            "filter": {
+              "filter": {
+                "Version": 2,
+                "From": [
+                  {
+                    "Name": "s",
+                    "Entity": "Sales",
+                    "Type": 0
+                  }
+                ],
+                "Where": [
+                  {
+                    "Condition": {
+                      "In": {
+                        "Expressions": [
+                          {
+                            "Column": {
+                              "Expression": {
+                                "SourceRef": {
+                                  "Source": "s"
+                                }
+                              },
+                              "Property": "Category"
+                            }
+                          },
+                          {
+                            "Column": {
+                              "Expression": {
+                                "SourceRef": {
+                                  "Source": "s"
+                                }
+                              },
+                              "Property": "Subcategory"
+                            }
+                          }
+                        ],
+                        "Values": [
+                          [
+                            {
+                              "Literal": {
+                                "Value": "'Consulting'"
+                              }
+                            },
+                            {
+                              "Literal": {
+                                "Value": "'Strategy'"
+                              }
+                            }
+                          ]
+                        ]
+                      }
+                    },
+                    "Annotations": {
+                      "filterExpressionMetadata": {
+                        "expressions": [
+                          {
+                            "HierarchyLevel": {
+                              "Expression": {
+                                "Hierarchy": {
+                                  "Expression": {
+                                    "SourceRef": {
+                                      "Entity": "Sales"
+                                    }
+                                  },
+                                  "Hierarchy": "Category Hierarchy"
+                                }
+                              },
+                              "Level": "Category"
+                            }
+                          },
+                          {
+                            "HierarchyLevel": {
+                              "Expression": {
+                                "Hierarchy": {
+                                  "Expression": {
+                                    "SourceRef": {
+                                      "Entity": "Sales"
+                                    }
+                                  },
+                                  "Hierarchy": "Category Hierarchy"
+                                }
+                              },
+                              "Level": "Subcategory"
+                            }
+                          }
+                        ],
+                        "decomposedIdentities": {
+                          "values": [
+                            [
+                              {
+                                "0": [
+                                  {
+                                    "Literal": {
+                                      "Value": "'Consulting'"
+                                    }
+                                  }
+                                ]
+                              },
+                              {
+                                "1": [
+                                  {
+                                    "Literal": {
+                                      "Value": "'Strategy'"
+                                    }
+                                  }
+                                ]
+                              }
+                            ]
+                          ],
+                          "columns": [
+                            {
+                              "value": {
+                                "Column": {
+                                  "Expression": {
+                                    "SourceRef": {
+                                      "Entity": "Sales"
+                                    }
+                                  },
+                                  "Property": "Category"
+                                }
+                              }
+                            },
+                            {
+                              "value": {
+                                "Column": {
+                                  "Expression": {
+                                    "SourceRef": {
+                                      "Entity": "Sales"
+                                    }
+                                  },
+                                  "Property": "Subcategory"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        "valueMap": [
+                          {
+                            "0": "Consulting",
+                            "1": "Strategy"
+                          }
+                        ]
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          }
         }
       ],
       "data": [
@@ -240,7 +399,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Hierarchy (Tree)'"
+                  "Value": "'Hierarchy (tree)'"
                 }
               }
             },
@@ -269,66 +428,5 @@
         }
       ]
     }
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "71980cca3b5a998cbc60",
-        "field": {
-          "HierarchyLevel": {
-            "Expression": {
-              "Hierarchy": {
-                "Expression": {
-                  "SourceRef": {
-                    "Entity": "Sales"
-                  }
-                },
-                "Hierarchy": "Category Hierarchy"
-              }
-            },
-            "Level": "Category"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "42b67ef6962f6a65cfeb",
-        "field": {
-          "HierarchyLevel": {
-            "Expression": {
-              "Hierarchy": {
-                "Expression": {
-                  "SourceRef": {
-                    "Entity": "Sales"
-                  }
-                },
-                "Hierarchy": "Category Hierarchy"
-              }
-            },
-            "Level": "Subcategory"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "0b04d7725126dc56545b",
-        "field": {
-          "HierarchyLevel": {
-            "Expression": {
-              "Hierarchy": {
-                "Expression": {
-                  "SourceRef": {
-                    "Entity": "Sales"
-                  }
-                },
-                "Hierarchy": "Category Hierarchy"
-              }
-            },
-            "Level": "Product"
-          }
-        },
-        "type": "Categorical"
-      }
-    ]
   }
 }

@@ -1,5 +1,5 @@
 {
-  "$schema": "https://raw.githubusercontent.com/microsoft/powerbi-desktop-samples/refs/heads/main/Report%20Theme%20JSON%20Schema/reportThemeSchema-2.159.json",
+  "$schema": "https://raw.githubusercontent.com/microsoft/powerbi-desktop-samples/refs/heads/main/Report%20Theme%20JSON%20Schema/reportThemeSchema-2.160.json",
   "name": "pivotTable",
   "visualStyles": {
     "pivotTable": {
@@ -155,18 +155,18 @@
         "columnTotal": [
           {
             "applyToHeaders": false,
-            "backColor": {
-              "solid": {
-                "color": "{{otherColors.white}}"
-              }
-            },
             "fontColor": {
               "solid": {
                 "color": "{{otherColors.text}}"
               }
             },
             "fontFamily": "{{font.semibold.family}}",
-            "bold": false
+            "bold": false,
+            "backColor": {
+              "solid": {
+                "color": "{{otherColors.light}}"
+              }
+            }
           }
         ],
         "rowHeaders": [

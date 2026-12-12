@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "productmlineCh000011",
   "position": {
-    "x": 760,
-    "y": 652,
-    "z": 11,
-    "width": 1152,
-    "height": 420,
-    "tabOrder": 11
+    "x": 728,
+    "y": 592,
+    "z": 11000,
+    "height": 480,
+    "width": 1184,
+    "tabOrder": 11000
   },
   "visual": {
     "visualType": "lineChart",
@@ -33,24 +33,6 @@
             }
           ]
         },
-        "Series": {
-          "projections": [
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Sales"
-                    }
-                  },
-                  "Property": "Category"
-                }
-              },
-              "queryRef": "Sales.Category",
-              "nativeQueryRef": "Category"
-            }
-          ]
-        },
         "Y": {
           "projections": [
             {
@@ -61,33 +43,30 @@
                       "Entity": "_Measures"
                     }
                   },
-                  "Property": "Total Units"
+                  "Property": "Profit Margin %"
                 }
               },
-              "queryRef": "_Measures.Total Units",
-              "nativeQueryRef": "Total Units",
-              "displayName": "Units"
+              "queryRef": "_Measures.Profit Margin %",
+              "nativeQueryRef": "Profit Margin %",
+              "displayName": "This year"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Margin PY"
+                }
+              },
+              "queryRef": "_Measures.Margin PY",
+              "nativeQueryRef": "Margin PY",
+              "displayName": "Last year"
             }
           ]
         }
-      },
-      "sortDefinition": {
-        "sort": [
-          {
-            "field": {
-              "Column": {
-                "Expression": {
-                  "SourceRef": {
-                    "Entity": "Sales"
-                  }
-                },
-                "Property": "MonthName"
-              }
-            },
-            "direction": "Ascending"
-          }
-        ],
-        "isDefaultSort": true
       }
     },
     "visualContainerObjects": {
@@ -104,7 +83,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Units by month and category'"
+                  "Value": "'Profit margin by month'"
                 }
               }
             }
@@ -117,7 +96,7 @@
             "name": {
               "expr": {
                 "Literal": {
-                  "Value": "'Markers'"
+                  "Value": "'Comparison'"
                 }
               }
             }
@@ -145,6 +124,26 @@
               "expr": {
                 "Literal": {
                   "Value": "'tooltipmonth00000001'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'This year against last year'"
                 }
               }
             }

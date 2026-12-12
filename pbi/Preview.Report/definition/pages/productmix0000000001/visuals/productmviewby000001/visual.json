@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "productmviewby000001",
   "position": {
     "x": 1264,
-    "y": 224,
-    "z": 20,
-    "height": 88,
+    "y": 312,
+    "z": 12000,
+    "height": 56,
     "width": 648,
-    "tabOrder": 20
+    "tabOrder": 12000
   },
   "visual": {
     "visualType": "advancedSlicerVisual",
@@ -71,13 +71,6 @@
                                 "Value": "'''Sales''[Category]'"
                               }
                             }
-                          ],
-                          [
-                            {
-                              "Literal": {
-                                "Value": "'''Sales''[Subcategory]'"
-                              }
-                            }
                           ]
                         ]
                       }
@@ -108,17 +101,6 @@
                                   }
                                 ]
                               }
-                            ],
-                            [
-                              {
-                                "0": [
-                                  {
-                                    "Literal": {
-                                      "Value": "'''Sales''[Subcategory]'"
-                                    }
-                                  }
-                                ]
-                              }
                             ]
                           ],
                           "columns": [
@@ -139,9 +121,6 @@
                         "valueMap": [
                           {
                             "0": "Category"
-                          },
-                          {
-                            "0": "Subcategory"
                           }
                         ]
                       }

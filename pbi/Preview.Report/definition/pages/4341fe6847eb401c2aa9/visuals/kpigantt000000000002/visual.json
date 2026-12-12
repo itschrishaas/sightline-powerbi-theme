@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "kpigantt000000000002",
   "position": {
     "x": 964,
     "y": 952,
-    "z": 4,
-    "width": 470,
+    "z": 4000,
     "height": 120,
-    "tabOrder": 4
+    "width": 470,
+    "tabOrder": 4000
   },
   "visual": {
     "visualType": "cardVisual",
@@ -41,10 +41,35 @@
             "name": {
               "expr": {
                 "Literal": {
-                  "Value": "'KPI Tile'"
+                  "Value": "'KPI Tile Icon'"
                 }
               }
             }
+          }
+        }
+      ]
+    },
+    "objects": {
+      "image": [
+        {
+          "properties": {
+            "imageUrl": {
+              "expr": {
+                "Literal": {
+                  "Value": "'data:image/svg+xml;utf8,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 40 40%27%3E%3Crect width=%2740%27 height=%2740%27 rx=%278%27 fill=%27%230D9488%27 fill-opacity=%270.16%27/%3E%3Cpath transform=%27translate(8 8)%27 fill=%27%230D9488%27 d=%27M3 3.74805C3 3.33383 3.33579 2.99805 3.75 2.99805H20.2541C20.8722 2.99805 21.225 3.70369 20.8541 4.19811L16.6898 9.74927L20.8541 15.3004C21.225 15.7948 20.8722 16.5005 20.2541 16.5005L4.5 16.5V21.2499C4.5 21.6296 4.21785 21.9434 3.85177 21.993L3.75 21.9999C3.3703 21.9999 3.05651 21.7177 3.00685 21.3517L3 21.2499V3.74805ZM18.7539 4.49805H4.5V15.0005H18.7539L15.1522 10.1993C14.9522 9.93264 14.9522 9.5659 15.1522 9.29921L18.7539 4.49805Z%27/%3E%3C/svg%3E'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "data": [
+              {
+                "dataViewWildcard": {
+                  "matchingOption": 0
+                }
+              }
+            ],
+            "metadata": "Projects.Milestones Reached"
           }
         }
       ]
@@ -53,7 +78,7 @@
   "filterConfig": {
     "filters": [
       {
-        "name": "kpiganttflt2",
+        "name": "a8ec3d3cd927ba52d68a",
         "field": {
           "Measure": {
             "Expression": {

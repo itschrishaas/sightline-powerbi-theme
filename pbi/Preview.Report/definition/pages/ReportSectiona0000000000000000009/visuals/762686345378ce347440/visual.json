@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "762686345378ce347440",
   "position": {
     "x": 964,
-    "y": 104,
-    "z": 2,
-    "height": 968,
+    "y": 160,
+    "z": 2000,
+    "height": 912,
     "width": 948,
-    "tabOrder": 2
+    "tabOrder": 2000
   },
   "visual": {
     "visualType": "azureMap",
@@ -92,6 +92,34 @@
               "expr": {
                 "Literal": {
                   "Value": "10.982235431671143D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }

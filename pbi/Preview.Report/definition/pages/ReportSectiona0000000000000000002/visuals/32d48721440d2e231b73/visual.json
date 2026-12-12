@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "32d48721440d2e231b73",
   "position": {
     "x": 964,
     "y": 592,
-    "z": 4,
+    "z": 4000,
     "height": 480,
     "width": 948,
-    "tabOrder": 4
+    "tabOrder": 4000
   },
   "visual": {
     "visualType": "hundredPercentStackedColumnChart",
@@ -98,6 +98,26 @@
               "expr": {
                 "Literal": {
                   "Value": "'Preset: Presentation'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Segment share by category'"
                 }
               }
             }

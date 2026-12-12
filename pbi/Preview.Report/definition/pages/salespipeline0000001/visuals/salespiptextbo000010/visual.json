@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "salespiptextbo000010",
   "position": {
-    "x": 680,
-    "y": 772,
-    "z": 10,
-    "width": 1216,
-    "height": 300,
-    "tabOrder": 10
+    "x": 480,
+    "y": 752,
+    "z": 10000,
+    "height": 320,
+    "width": 1432,
+    "tabOrder": 10000
   },
   "visual": {
     "visualType": "textbox",
@@ -19,11 +19,13 @@
               {
                 "textRuns": [
                   {
-                    "value": "How to read this page",
+                    "value": "Half the leads qualify. ",
                     "textStyle": {
-                      "fontFamily": "Segoe UI Semibold",
-                      "fontSize": "14pt"
+                      "fontFamily": "Segoe UI Semibold"
                     }
+                  },
+                  {
+                    "value": "320 of 640 leads reach Qualified, the largest single loss in the funnel."
                   }
                 ]
               },
@@ -37,16 +39,33 @@
               {
                 "textRuns": [
                   {
-                    "value": "Open pipeline ",
+                    "value": "After that the rate holds. ",
                     "textStyle": {
                       "fontFamily": "Segoe UI Semibold"
                     }
                   },
                   {
-                    "value": "is the value in Qualified, Proposal and Negotiation — deals that can still be won or lost.",
+                    "value": "44% of deals move on to Proposal and to Negotiation, and 55% of negotiations are won."
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Deals grow on the way. ",
                     "textStyle": {
-                      "color": "#59636E"
+                      "fontFamily": "Segoe UI Semibold"
                     }
+                  },
+                  {
+                    "value": "The average deal rises from € 3.750 at Leads to € 6.774 in Negotiation, so larger deals are the ones that progress."
                   }
                 ]
               },
@@ -66,60 +85,67 @@
                     }
                   },
                   {
-                    "value": "divides won deals by all leads. It describes the whole funnel, not a single stage.",
-                    "textStyle": {
-                      "color": "#59636E"
-                    }
-                  }
-                ]
-              },
-              {
-                "textRuns": [
-                  {
-                    "value": ""
-                  }
-                ]
-              },
-              {
-                "textRuns": [
-                  {
-                    "value": "Conversion ",
-                    "textStyle": {
-                      "fontFamily": "Segoe UI Semibold"
-                    }
-                  },
-                  {
-                    "value": "compares each stage with the one before it. A sharp drop marks the stage where deals stall.",
-                    "textStyle": {
-                      "color": "#59636E"
-                    }
-                  }
-                ]
-              },
-              {
-                "textRuns": [
-                  {
-                    "value": ""
-                  }
-                ]
-              },
-              {
-                "textRuns": [
-                  {
-                    "value": "Average deal size ",
-                    "textStyle": {
-                      "fontFamily": "Segoe UI Semibold"
-                    }
-                  },
-                  {
-                    "value": "is pipeline value per opportunity in that stage.",
-                    "textStyle": {
-                      "color": "#59636E"
-                    }
+                    "value": "divides won deals by all leads (34 of 640). Open pipeline counts Qualified, Proposal and Negotiation."
                   }
                 ]
               }
             ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'What the funnel shows'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            },
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            }
           }
         }
       ]

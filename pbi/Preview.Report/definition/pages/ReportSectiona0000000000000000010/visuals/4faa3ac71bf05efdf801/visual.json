@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "4faa3ac71bf05efdf801",
   "position": {
-    "x": 8,
-    "y": 584,
-    "z": 14,
-    "height": 168,
+    "x": 648,
+    "y": 104,
+    "z": 3000,
+    "height": 96,
     "width": 632,
-    "tabOrder": 14
+    "tabOrder": 3000
   },
   "visual": {
     "visualType": "advancedSlicerVisual",
@@ -111,6 +111,26 @@
           }
         }
       ],
+      "layout": [
+        {
+          "properties": {
+            "style": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Cards'"
+                }
+              }
+            },
+            "cellPadding": {
+              "expr": {
+                "Literal": {
+                  "Value": "10L"
+                }
+              }
+            }
+          }
+        }
+      ],
       "selectionIcon": [
         {
           "properties": {
@@ -120,42 +140,7 @@
                   "Value": "true"
                 }
               }
-            },
-            "spacing": {
-              "expr": {
-                "Literal": {
-                  "Value": "10D"
-                }
-              }
             }
-          }
-        },
-        {
-          "properties": {
-            "spacing": {
-              "expr": {
-                "Literal": {
-                  "Value": "10D"
-                }
-              }
-            }
-          },
-          "selector": {
-            "id": "default"
-          }
-        },
-        {
-          "properties": {
-            "spacing": {
-              "expr": {
-                "Literal": {
-                  "Value": "10D"
-                }
-              }
-            }
-          },
-          "selector": {
-            "id": "selection:selected"
           }
         }
       ]
@@ -221,7 +206,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Tile (Selection Icon)'"
+                  "Value": "'Tile with selection icon'"
                 }
               }
             },
@@ -254,7 +239,7 @@
   "filterConfig": {
     "filters": [
       {
-        "name": "09e4beedaa80f37d9c03",
+        "name": "612b10e3d8caadcc461b",
         "field": {
           "Column": {
             "Expression": {

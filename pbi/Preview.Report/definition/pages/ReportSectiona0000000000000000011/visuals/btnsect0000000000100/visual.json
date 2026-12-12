@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "btnsect0000000000100",
   "position": {
     "x": 24,
     "y": 288,
-    "z": 19,
-    "width": 424,
+    "z": 14000,
     "height": 144,
-    "tabOrder": 19
+    "width": 424,
+    "tabOrder": 14000
   },
   "visual": {
     "visualType": "textbox",
@@ -30,7 +30,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Information, help, Q&A, bookmarks. Icon preset, 40 × 40 px, no label: the icon carries the meaning, the tooltip names it.",
+                    "value": "Information, help, Q&A and bookmarks. Icon preset at 40 × 40 px without a label; the tooltip gives the name.",
                     "textStyle": {
                       "color": "#59636E"
                     }

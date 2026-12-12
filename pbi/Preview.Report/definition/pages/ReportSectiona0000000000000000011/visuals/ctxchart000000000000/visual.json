@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "ctxchart000000000000",
   "position": {
     "x": 24,
-    "y": 720,
-    "z": 42,
+    "y": 672,
+    "z": 35000,
+    "height": 392,
     "width": 1872,
-    "height": 352,
-    "tabOrder": 42
+    "tabOrder": 35000
   },
   "visual": {
     "visualType": "columnChart",
@@ -73,7 +73,7 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
+                  "Value": "false"
                 }
               }
             },

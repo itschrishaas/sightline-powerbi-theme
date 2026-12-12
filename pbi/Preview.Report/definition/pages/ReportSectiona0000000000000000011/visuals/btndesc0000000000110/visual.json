@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "btndesc0000000000110",
   "position": {
     "x": 816,
     "y": 336,
-    "z": 23,
-    "width": 352,
+    "z": 18000,
     "height": 96,
-    "tabOrder": 23
+    "width": 352,
+    "tabOrder": 18000
   },
   "visual": {
     "visualType": "textbox",
@@ -29,7 +29,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Icon preset · links to the report documentation.",
+                    "value": "Icon preset. Links to the report documentation.",
                     "textStyle": {
                       "color": "#59636E"
                     }

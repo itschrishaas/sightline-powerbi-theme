@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "btndesc0000000000010",
   "position": {
     "x": 816,
     "y": 168,
-    "z": 14,
-    "width": 352,
+    "z": 9000,
     "height": 96,
-    "tabOrder": 14
+    "width": 352,
+    "tabOrder": 9000
   },
   "visual": {
     "visualType": "textbox",
@@ -29,7 +29,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Navigator preset · page back.",
+                    "value": "Navigator preset. Goes to the previous page.",
                     "textStyle": {
                       "color": "#59636E"
                     }

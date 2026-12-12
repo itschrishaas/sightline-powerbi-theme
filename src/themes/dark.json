@@ -111,6 +111,7 @@
   "dataColors": {
     "primary": "#2DD4BF",
     "primary_lighter": "#8FE0D6",
+    "primary_tint": "#14332F",
     "secondary": "#B39BFF",
     "secondary_lighter": "#D3C6FF",
     "red": "#FF7676",

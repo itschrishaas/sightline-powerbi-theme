@@ -1,5 +1,5 @@
 {
-  "$schema": "https://raw.githubusercontent.com/microsoft/powerbi-desktop-samples/refs/heads/main/Report%20Theme%20JSON%20Schema/reportThemeSchema-2.159.json",
+  "$schema": "https://raw.githubusercontent.com/microsoft/powerbi-desktop-samples/refs/heads/main/Report%20Theme%20JSON%20Schema/reportThemeSchema-2.160.json",
   "name": "shape",
   "visualStyles": {
     "shape": {
@@ -90,6 +90,92 @@
           {
             "customizeSpacing": true,
             "spaceBelowTitle": 4,
+            "spaceBelowSubTitle": 0,
+            "spaceBelowTitleArea": 0
+          }
+        ],
+        "padding": [
+          {
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          }
+        ],
+        "fill": [
+          {
+            "$id": "default",
+            "show": false,
+            "fillColor": {
+              "solid": {
+                "color": "{{otherColors.white}}"
+              }
+            },
+            "transparency": 100
+          }
+        ],
+        "shape": [
+          {
+            "roundEdge": 0
+          }
+        ],
+        "shadow": [
+          {
+            "$id": "default",
+            "show": false
+          }
+        ],
+        "background": [
+          {
+            "show": false
+          }
+        ],
+        "border": [
+          {
+            "show": false
+          }
+        ],
+        "dropShadow": [
+          {
+            "show": false
+          }
+        ],
+        "outline": [
+          {
+            "show": false
+          }
+        ]
+      },
+      "Section Header": {
+        "title": [
+          {
+            "show": true,
+            "fontFamily": "{{text.header.fontFace}}",
+            "fontSize": "{{text.header.fontSize}}",
+            "fontColor": {
+              "solid": {
+                "color": "{{otherColors.text}}"
+              }
+            },
+            "text": "Section title"
+          }
+        ],
+        "subTitle": [
+          {
+            "show": true,
+            "fontFamily": "{{font.family}}",
+            "fontSize": "{{font.sizes.xs}}",
+            "fontColor": {
+              "solid": {
+                "color": "{{otherColors.text_muted}}"
+              }
+            }
+          }
+        ],
+        "spacing": [
+          {
+            "customizeSpacing": true,
+            "spaceBelowTitle": 2,
             "spaceBelowSubTitle": 0,
             "spaceBelowTitleArea": 0
           }

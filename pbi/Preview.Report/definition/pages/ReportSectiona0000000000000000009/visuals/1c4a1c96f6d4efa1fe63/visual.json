@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "1c4a1c96f6d4efa1fe63",
   "position": {
     "x": 8,
-    "y": 104,
-    "z": 1,
-    "height": 968,
+    "y": 160,
+    "z": 1000,
+    "height": 912,
     "width": 948,
-    "tabOrder": 1
+    "tabOrder": 1000
   },
   "visual": {
     "visualType": "azureMap",
@@ -59,21 +59,49 @@
             "zoom": {
               "expr": {
                 "Literal": {
-                  "Value": "5.19D"
+                  "Value": "2.12D"
                 }
               }
             },
             "centerLatitude": {
               "expr": {
                 "Literal": {
-                  "Value": "48.05366560101632D"
+                  "Value": "41.60257720401333D"
                 }
               }
             },
             "centerLongitude": {
               "expr": {
                 "Literal": {
-                  "Value": "10.982235431671143D"
+                  "Value": "9.160727135894803D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }

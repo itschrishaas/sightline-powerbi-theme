@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "salespiptextbo000001",
   "position": {
     "x": 672,
     "y": 8,
-    "z": 1,
-    "width": 1240,
+    "z": 1000,
     "height": 88,
-    "tabOrder": 1
+    "width": 1240,
+    "tabOrder": 1000
   },
   "visual": {
     "visualType": "textbox",
@@ -19,9 +19,9 @@
               {
                 "textRuns": [
                   {
-                    "value": "Source: CRM opportunity snapshot (demo)",
+                    "value": "Demo data",
                     "textStyle": {
-                      "color": "#59636E"
+                      "color": "#59636e"
                     }
                   }
                 ],
@@ -32,7 +32,7 @@
                   {
                     "value": "Stages run Leads → Qualified → Proposal → Negotiation → Won",
                     "textStyle": {
-                      "color": "#59636E"
+                      "color": "#59636e"
                     }
                   }
                 ],

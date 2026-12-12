@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "btnsect0000000000200",
   "position": {
     "x": 24,
     "y": 456,
-    "z": 28,
-    "width": 424,
+    "z": 23000,
     "height": 144,
-    "tabOrder": 28
+    "width": 424,
+    "tabOrder": 23000
   },
   "visual": {
     "visualType": "textbox",
@@ -30,7 +30,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Act on the page's filter state. Text buttons are 160 × 40 px, placed next to the slicers they act on.",
+                    "value": "Change the page's filter state. Text buttons are 160 × 40 px and sit next to the slicers they act on.",
                     "textStyle": {
                       "color": "#59636E"
                     }

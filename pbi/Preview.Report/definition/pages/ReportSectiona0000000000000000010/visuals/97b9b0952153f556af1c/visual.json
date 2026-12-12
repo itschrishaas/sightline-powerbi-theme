@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "97b9b0952153f556af1c",
   "position": {
-    "x": 8,
-    "y": 760,
-    "z": 9,
-    "height": 168,
-    "width": 632,
-    "tabOrder": 9
+    "x": 1288,
+    "y": 216,
+    "z": 7000,
+    "height": 88,
+    "width": 624,
+    "tabOrder": 7000
   },
   "visual": {
     "visualType": "textSlicer",
@@ -76,7 +76,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Search Box'"
+                  "Value": "'Search box'"
                 }
               }
             },
@@ -106,23 +106,5 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "f2a91c7d3e5b4a6c8d9e",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Sales"
-              }
-            },
-            "Property": "Product"
-          }
-        },
-        "type": "Categorical"
-      }
-    ]
   }
 }

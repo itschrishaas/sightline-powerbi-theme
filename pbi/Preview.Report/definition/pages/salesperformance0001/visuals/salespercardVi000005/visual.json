@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "salespercardVi000005",
   "position": {
     "x": 392,
     "y": 104,
-    "z": 5,
-    "width": 376,
+    "z": 5000,
     "height": 152,
-    "tabOrder": 5
+    "width": 376,
+    "tabOrder": 5000
   },
   "visual": {
     "visualType": "cardVisual",
@@ -33,21 +33,6 @@
           ]
         }
       }
-    },
-    "visualContainerObjects": {
-      "stylePreset": [
-        {
-          "properties": {
-            "name": {
-              "expr": {
-                "Literal": {
-                  "Value": "'KPI Tile'"
-                }
-              }
-            }
-          }
-        }
-      ]
     },
     "objects": {
       "referenceLabel": [
@@ -245,6 +230,21 @@
               }
             ],
             "metadata": "_Measures.Sales vs Target %"
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "stylePreset": [
+        {
+          "properties": {
+            "name": {
+              "expr": {
+                "Literal": {
+                  "Value": "'KPI Tile'"
+                }
+              }
+            }
           }
         }
       ]

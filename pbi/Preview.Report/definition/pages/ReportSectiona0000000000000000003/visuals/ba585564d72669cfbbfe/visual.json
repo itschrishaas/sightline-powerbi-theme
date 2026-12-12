@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "ba585564d72669cfbbfe",
   "position": {
     "x": 648,
     "y": 592,
-    "z": 5,
+    "z": 5000,
     "height": 480,
     "width": 632,
-    "tabOrder": 5
+    "tabOrder": 5000
   },
   "visual": {
     "visualType": "stackedAreaChart",
@@ -98,6 +98,26 @@
               "expr": {
                 "Literal": {
                   "Value": "'Preset: Labelled'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Sales by month and category'"
+                }
+              }
+            },
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
                 }
               }
             }

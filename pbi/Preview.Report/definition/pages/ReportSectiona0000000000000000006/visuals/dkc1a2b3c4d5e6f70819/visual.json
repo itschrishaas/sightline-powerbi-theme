@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "dkc1a2b3c4d5e6f70819",
   "position": {
-    "x": 1592,
-    "y": 104,
-    "z": 9,
-    "height": 176,
-    "width": 320,
-    "tabOrder": 9
+    "x": 1288,
+    "y": 256,
+    "z": 7000,
+    "height": 232,
+    "width": 624,
+    "tabOrder": 7000
   },
   "visual": {
     "visualType": "cardVisual",
@@ -30,8 +30,45 @@
               "nativeQueryRef": "Total Sales"
             }
           ]
+        },
+        "TrendVisualCategory": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Sales"
+                    }
+                  },
+                  "Property": "MonthName"
+                }
+              },
+              "queryRef": "Sales.MonthName",
+              "nativeQueryRef": "MonthName",
+              "active": true
+            }
+          ]
         }
       }
+    },
+    "objects": {
+      "value": [
+        {
+          "properties": {
+            "labelDisplayUnits": {
+              "expr": {
+                "Literal": {
+                  "Value": "1000D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "_Measures.Total Sales"
+          }
+        }
+      ]
     },
     "visualContainerObjects": {
       "stylePreset": [
@@ -60,7 +97,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Preset: Dark KPI Card'"
+                  "Value": "'Preset: Dark KPI Card, with trend'"
                 }
               }
             },
@@ -75,23 +112,5 @@
         }
       ]
     }
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "956f86a147b76b0643d0",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "Total Sales"
-          }
-        },
-        "type": "Advanced"
-      }
-    ]
   }
 }

@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "a9aa1739999d4a552be7",
   "position": {
     "x": 1288,
     "y": 592,
-    "z": 6,
+    "z": 6000,
     "height": 480,
     "width": 624,
-    "tabOrder": 6
+    "tabOrder": 6000
   },
   "visual": {
     "visualType": "ribbonChart",
@@ -98,6 +98,26 @@
               "expr": {
                 "Literal": {
                   "Value": "'Preset: Comparison'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Sales by year and category'"
                 }
               }
             }

@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "salespercardVi000007",
   "position": {
     "x": 1160,
     "y": 104,
-    "z": 7,
-    "width": 376,
+    "z": 7000,
     "height": 152,
-    "tabOrder": 7
+    "width": 376,
+    "tabOrder": 7000
   },
   "visual": {
     "visualType": "cardVisual",
@@ -34,21 +34,6 @@
         }
       }
     },
-    "visualContainerObjects": {
-      "stylePreset": [
-        {
-          "properties": {
-            "name": {
-              "expr": {
-                "Literal": {
-                  "Value": "'KPI Tile'"
-                }
-              }
-            }
-          }
-        }
-      ]
-    },
     "objects": {
       "value": [
         {
@@ -56,14 +41,14 @@
             "labelDisplayUnits": {
               "expr": {
                 "Literal": {
-                  "Value": "1000000D"
+                  "Value": "1000D"
                 }
               }
             },
             "labelPrecision": {
               "expr": {
                 "Literal": {
-                  "Value": "1L"
+                  "Value": "0L"
                 }
               }
             }
@@ -151,14 +136,14 @@
             "valueDisplayUnits": {
               "expr": {
                 "Literal": {
-                  "Value": "1000000D"
+                  "Value": "1000D"
                 }
               }
             },
             "valuePrecision": {
               "expr": {
                 "Literal": {
-                  "Value": "1L"
+                  "Value": "0L"
                 }
               }
             }
@@ -201,6 +186,21 @@
             ],
             "metadata": "_Measures.Total Profit",
             "id": "field-3906af5f-b4b5-4af7-b815-c3d56189c3b5"
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "stylePreset": [
+        {
+          "properties": {
+            "name": {
+              "expr": {
+                "Literal": {
+                  "Value": "'KPI Tile'"
+                }
+              }
+            }
           }
         }
       ]

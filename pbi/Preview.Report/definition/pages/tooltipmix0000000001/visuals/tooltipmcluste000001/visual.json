@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "tooltipmcluste000001",
   "position": {
     "x": 8,
     "y": 168,
-    "z": 1,
-    "width": 504,
+    "z": 1000,
     "height": 224,
-    "tabOrder": 1
+    "width": 504,
+    "tabOrder": 1000
   },
   "visual": {
     "visualType": "clusteredBarChart",

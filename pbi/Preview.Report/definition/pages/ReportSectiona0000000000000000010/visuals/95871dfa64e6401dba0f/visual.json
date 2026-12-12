@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "95871dfa64e6401dba0f",
   "position": {
     "x": 648,
-    "y": 408,
-    "z": 15,
-    "height": 168,
+    "y": 760,
+    "z": 11000,
+    "height": 160,
     "width": 632,
-    "tabOrder": 15
+    "tabOrder": 11000
   },
   "visual": {
     "visualType": "advancedSlicerVisual",
@@ -23,11 +23,12 @@
                       "Entity": "Sales"
                     }
                   },
-                  "Property": "MonthName"
+                  "Property": "Year"
                 }
               },
-              "queryRef": "Sales.MonthName",
-              "nativeQueryRef": "MonthName"
+              "queryRef": "Sales.Year",
+              "nativeQueryRef": "Year",
+              "active": true
             }
           ]
         }
@@ -93,7 +94,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'List (Horizontal)'"
+                  "Value": "'List, horizontal'"
                 }
               }
             },
@@ -122,23 +123,5 @@
         }
       ]
     }
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "28c8647926b2a8bee8a7",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Sales"
-              }
-            },
-            "Property": "MonthName"
-          }
-        },
-        "type": "Categorical"
-      }
-    ]
   }
 }

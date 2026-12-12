@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "ctxnext0000000000000",
   "position": {
-    "x": 1856,
-    "y": 672,
-    "z": 41,
+    "x": 1858.8640275387265,
+    "y": 625.50774526678163,
+    "z": 34000,
     "height": 40,
     "width": 40,
-    "tabOrder": 41
+    "tabOrder": 34000
   },
   "visual": {
     "visualType": "actionButton",

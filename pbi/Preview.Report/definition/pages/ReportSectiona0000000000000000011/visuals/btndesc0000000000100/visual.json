@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "btndesc0000000000100",
   "position": {
     "x": 456,
     "y": 336,
-    "z": 21,
-    "width": 352,
+    "z": 16000,
     "height": 96,
-    "tabOrder": 21
+    "width": 352,
+    "tabOrder": 16000
   },
   "visual": {
     "visualType": "textbox",
@@ -29,7 +29,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Icon preset · opens a tooltip page or an explanatory bookmark.",
+                    "value": "Icon preset. Opens a tooltip page or a bookmark that explains the page.",
                     "textStyle": {
                       "color": "#59636E"
                     }

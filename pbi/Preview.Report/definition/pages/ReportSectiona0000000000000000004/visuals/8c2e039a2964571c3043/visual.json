@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "8c2e039a2964571c3043",
   "position": {
     "x": 964,
     "y": 592,
-    "z": 4,
+    "z": 4000,
     "height": 480,
     "width": 948,
-    "tabOrder": 4
+    "tabOrder": 4000
   },
   "visual": {
     "visualType": "funnel",
@@ -57,6 +57,28 @@
         }
       }
     },
+    "objects": {
+      "labels": [
+        {
+          "properties": {
+            "labelDisplayUnits": {
+              "expr": {
+                "Literal": {
+                  "Value": "1000D"
+                }
+              }
+            },
+            "labelPrecision": {
+              "expr": {
+                "Literal": {
+                  "Value": "0L"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
     "visualContainerObjects": {
       "stylePreset": [
         {
@@ -85,6 +107,26 @@
               "expr": {
                 "Literal": {
                   "Value": "'Preset: Presentation'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Pipeline value by stage'"
                 }
               }
             }

@@ -80,7 +80,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Button presets at real size, with purpose and usage'"
+                  "Value": "'Every button preset at its real size, with what it is for'"
                 }
               }
             }

@@ -49,3 +49,5 @@ table Pipeline
 				in
 					#"Changed Type"
 
+	annotation PBI_ResultType = Table
+

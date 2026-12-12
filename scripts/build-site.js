@@ -301,10 +301,15 @@ ${body}
 // ------------------------------------------------------------------ landing page
 
 function faqFromReadme() {
-  const readme = read("README.md")
+  const readme = read("docs/faq.md")
   const start = readme.indexOf("## Why not")
   const end = readme.indexOf("\n## ", start + 5)
-  const block = readme.slice(start, end).split("\n").slice(1).join("\n").trim()
+  const block = readme
+    .slice(start, end < 0 ? undefined : end)
+    .split("\n")
+    .slice(1)
+    .join("\n")
+    .trim()
   return block
     .split(/\n\s*\n/)
     .map((para) => {
@@ -415,9 +420,15 @@ ${swatches()}
 <h2 class="section-title">Every visual type, on fictional data.</h2>
 <p class="section-lead">The repository includes a Power BI project with a page per visual family. Presets: ${presets.map((p) => `<code>${p}</code>`).join(", ")}.</p>
 <div class="gallery">
-<figure><img src="img/charts.png" ${size("charts.png")} loading="lazy" alt="Line and area charts with their style presets"><figcaption><b>Charts.</b> Line, area and ribbon charts, one preset per chart.</figcaption></figure>
-<figure><img src="img/tables.png" ${size("tables.png")} loading="lazy" alt="A table and three matrices"><figcaption><b>Tables.</b> A table on Bordered, and the matrix presets.</figcaption></figure>
-<figure><img src="img/slicers.png" ${size("slicers.png")} loading="lazy" alt="A dashboard with tabs slicers"><figcaption><b>Slicers.</b> Tile slicers drawn as segmented tabs.</figcaption></figure>
+<figure><img src="img/product-mix.png" ${size("product-mix.png")} loading="lazy" alt="A product mix dashboard with KPI tiles, a scatter chart, a table and a line chart"><figcaption><b>Product mix.</b> KPI tiles with trend lines and field-parameter tabs.</figcaption></figure>
+<figure><img src="img/sales-pipeline.png" ${size("sales-pipeline.png")} loading="lazy" alt="A sales pipeline dashboard with a funnel, a column chart and a table"><figcaption><b>Pipeline.</b> Funnel, stage conversion and a table.</figcaption></figure>
+<figure><img src="img/cards.png" ${size("cards.png")} loading="lazy" alt="Every card preset next to a gauge and a KPI visual"><figcaption><b>Cards.</b> Every card preset, the gauge and the KPI visual.</figcaption></figure>
+<figure><img src="img/tables.png" ${size("tables.png")} loading="lazy" alt="A table and three matrices, one sharing a card with a bar chart"><figcaption><b>Tables.</b> The theme default, Condensed and Embedded.</figcaption></figure>
+<figure><img src="img/slicers.png" ${size("slicers.png")} loading="lazy" alt="List, tile, dropdown and date slicers"><figcaption><b>Slicers.</b> List, tile, dropdown and date slicers.</figcaption></figure>
+<figure><img src="img/style-presets.png" ${size("style-presets.png")} loading="lazy" alt="Button slicer presets and cards with trend charts"><figcaption><b>Presets.</b> Button slicers and cards with a trend chart.</figcaption></figure>
+<figure><img src="img/charts.png" ${size("charts.png")} loading="lazy" alt="Line and area charts with their style presets"><figcaption><b>Charts.</b> Line, area and ribbon charts, one preset each.</figcaption></figure>
+<figure><img src="img/gantt.png" ${size("gantt.png")} loading="lazy" alt="A Gantt chart with icon cards"><figcaption><b>Gantt.</b> The native Gantt chart with icon cards.</figcaption></figure>
+<figure><img src="img/maps.png" ${size("maps.png")} loading="lazy" alt="Two Azure Maps under section headers"><figcaption><b>Maps.</b> Azure Maps under a section header.</figcaption></figure>
 </div>
 </div></section>
 
