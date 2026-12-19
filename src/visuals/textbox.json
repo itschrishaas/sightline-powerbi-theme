@@ -48,8 +48,8 @@
         ],
         "text": [
           {
-            "fontFamily": "{{text.title.fontFace}}",
-            "fontSize": "{{text.title.fontSize}}",
+            "fontFamily": "{{font.semibold.family}}",
+            "fontSize": "{{font.sizes.xl}}",
             "color": {
               "solid": {
                 "color": "{{otherColors.text}}"

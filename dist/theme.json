@@ -14452,7 +14452,7 @@
     "title": {
       "fontFace": "'Segoe UI Semibold', wf_segoe-ui_semibold",
       "fontWeight": "normal",
-      "fontSize": 23,
+      "fontSize": 13,
       "color": "#09090B"
     },
     "largeTitle": {

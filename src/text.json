@@ -8,7 +8,7 @@
   "title": {
     "fontFace": "{{font.semibold.family}}",
     "fontWeight": "{{font.semibold.weight}}",
-    "fontSize": "{{font.sizes.xl}}",
+    "fontSize": "{{font.sizes.s}}",
     "color": "{{otherColors.text}}"
   },
   "largeTitle": {

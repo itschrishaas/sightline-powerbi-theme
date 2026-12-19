@@ -299,7 +299,7 @@ if (!onFillDeclared) {
 {
   const tc = theme.textClasses || {}
   const distinct = [
-    ["title", "largeTitle", "page title vs visual title"],
+    ["title", "largeTitle", "axis/slicer title vs visual title"],
     ["label", "smallLabel", "body label vs small label"],
   ]
   for (const [a, b, what] of distinct) {
@@ -308,6 +308,13 @@ if (!onFillDeclared) {
     } else {
       ok("type/collapse", `${what} are distinct`)
     }
+  }
+  // title formats axis titles and slicer headers, which sit inside the visual: never above its title
+  if (tc.title && tc.largeTitle && tc.title.fontSize > tc.largeTitle.fontSize) {
+    fail(
+      "type/collapse",
+      `title ${tc.title.fontSize}pt is larger than largeTitle ${tc.largeTitle.fontSize}pt: axis titles would outrank the visual title`,
+    )
   }
   if (tc.callout && tc.callout.fontSize < FLOOR.calloutMin) {
     fail("type/callout", `callout is ${tc.callout.fontSize}pt (KPI hero values need ≥ ${FLOOR.calloutMin}pt)`)

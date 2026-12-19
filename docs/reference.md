@@ -149,10 +149,10 @@ Two separate scales, because they scale differently.
 | Step   | pt  | Role                                      |
 | ------ | --- | ----------------------------------------- |
 | `xs`   | 11  | axes, legend, data labels, subtitles      |
-| `s`    | 13  | body text, table values, slicers, buttons |
+| `s`    | 13  | body text, table values, slicers, buttons, axis and slicer titles (`title`) |
 | `m`    | 16  | card labels, emphasis, `header`           |
 | `l`    | 19  | visual titles (`largeTitle`)              |
-| `xl`   | 23  | page titles (`title`)                     |
+| `xl`   | 23  | page titles (`Page Header` textbox)       |
 | `xxl`  | 28  | KPI headline value (`callout`)            |
 | `xxxl` | 36  | hero KPI                                  |
 

@@ -7,6 +7,12 @@ version; new presets, new tokens and visual refinements are a minor version.
 
 ## [Unreleased]
 
+- Text class `title` is 13 pt instead of 23 pt. Power BI uses it for axis titles, small
+  multiple titles, slicer headers and the multi-row card title, not for page titles, so an
+  axis title switched on rendered larger than the visual title above it. Visual titles
+  (`largeTitle`, 19 pt, the *Large title* text style in the Theme pane) are unchanged, and the
+  `Page Header` textbox preset keeps 23 pt.
+
 ## [1.1.0] - 2026-12-12
 
 Existing reports change slightly when they re-import the theme: card corners are 12 px, the
