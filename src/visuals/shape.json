@@ -150,11 +150,11 @@
         "title": [
           {
             "show": true,
-            "fontFamily": "{{text.header.fontFace}}",
-            "fontSize": "{{text.header.fontSize}}",
+            "fontFamily": "{{text.largeTitle.fontFace}}",
+            "fontSize": "{{text.largeTitle.fontSize}}",
             "fontColor": {
               "solid": {
-                "color": "{{otherColors.text}}"
+                "color": "{{text.largeTitle.color}}"
               }
             },
             "text": "Section title"

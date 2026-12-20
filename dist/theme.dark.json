@@ -14458,7 +14458,7 @@
     "largeTitle": {
       "fontFace": "'Segoe UI Semibold', wf_segoe-ui_semibold",
       "fontWeight": "normal",
-      "fontSize": 19,
+      "fontSize": 16,
       "color": "#FAFAFA"
     },
     "header": {

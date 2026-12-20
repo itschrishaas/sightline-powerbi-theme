@@ -14,7 +14,7 @@
   "largeTitle": {
     "fontFace": "{{font.semibold.family}}",
     "fontWeight": "{{font.semibold.weight}}",
-    "fontSize": "{{font.sizes.l}}",
+    "fontSize": "{{font.sizes.m}}",
     "color": "{{otherColors.text}}"
   },
   "header": {

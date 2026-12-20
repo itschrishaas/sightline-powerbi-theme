@@ -12,6 +12,10 @@ version; new presets, new tokens and visual refinements are a minor version.
   axis title switched on rendered larger than the visual title above it. Visual titles
   (`largeTitle`, 19 pt, the *Large title* text style in the Theme pane) are unchanged, and the
   `Page Header` textbox preset keeps 23 pt.
+- Text class `largeTitle` is 16 pt instead of 19 pt, and visual titles and the
+  `Section Header` shape preset read it instead of `header`. Visual titles already rendered at
+  16 pt, so nothing changes on the page; the class now matches what is drawn, and the colour
+  set under *Large title* in the Theme pane belongs to the same class as the title size.
 
 ## [1.1.0] - 2026-12-12
 

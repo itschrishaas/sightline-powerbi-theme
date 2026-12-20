@@ -150,8 +150,8 @@ Two separate scales, because they scale differently.
 | ------ | --- | ----------------------------------------- |
 | `xs`   | 11  | axes, legend, data labels, subtitles      |
 | `s`    | 13  | body text, table values, slicers, buttons, axis and slicer titles (`title`) |
-| `m`    | 16  | card labels, emphasis, `header`           |
-| `l`    | 19  | visual titles (`largeTitle`)              |
+| `m`    | 16  | visual titles (`largeTitle`), card labels, emphasis, `header` |
+| `l`    | 19  | `Dark Panel` title, button icons          |
 | `xl`   | 23  | page titles (`Page Header` textbox)       |
 | `xxl`  | 28  | KPI headline value (`callout`)            |
 | `xxxl` | 36  | hero KPI                                  |
