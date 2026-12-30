@@ -1,0 +1,153 @@
+{
+  "actionButtonSection": [
+    {
+      "show": false,
+      "position": "withinTitle",
+      "alignment": "right",
+      "backgroundShow": false,
+      "dividerShow": false,
+      "sectionIndividualPadding": false,
+      "sectionPadding": 0
+    },
+    {
+      "$id": "state:default",
+      "iconShow": true,
+      "iconColor": {
+        "solid": {
+          "color": "{{otherColors.text_muted}}"
+        }
+      },
+      "iconSize": 14,
+      "labelColor": {
+        "solid": {
+          "color": "{{otherColors.text_muted}}"
+        }
+      },
+      "labelFontFamily": "{{font.semibold.family}}",
+      "labelFontSize": "{{font.sizes.xs}}",
+      "labelBold": false,
+      "fillShow": true,
+      "fillColor": {
+        "solid": {
+          "color": "{{otherColors.white}}"
+        }
+      },
+      "fillTransparency": 0,
+      "borderShow": true,
+      "borderColor": {
+        "solid": {
+          "color": "{{borders.color}}"
+        }
+      },
+      "borderWidth": 1,
+      "borderTransparency": 0,
+      "shadowShow": false,
+      "glowShow": false
+    },
+    {
+      "$id": "state:hover",
+      "iconShow": true,
+      "iconColor": {
+        "solid": {
+          "color": "{{buttons.hover.value.fontColor}}"
+        }
+      },
+      "iconSize": 14,
+      "labelColor": {
+        "solid": {
+          "color": "{{buttons.hover.value.fontColor}}"
+        }
+      },
+      "labelFontFamily": "{{font.semibold.family}}",
+      "labelFontSize": "{{font.sizes.xs}}",
+      "labelBold": false,
+      "fillShow": true,
+      "fillColor": {
+        "solid": {
+          "color": "{{buttons.hover.background.color}}"
+        }
+      },
+      "fillTransparency": 0,
+      "borderShow": true,
+      "borderColor": {
+        "solid": {
+          "color": "{{buttons.hover.border.color}}"
+        }
+      },
+      "borderWidth": 1,
+      "borderTransparency": 0,
+      "shadowShow": false,
+      "glowShow": false
+    },
+    {
+      "$id": "state:selected",
+      "iconShow": true,
+      "iconColor": {
+        "solid": {
+          "color": "{{dataColors.primary}}"
+        }
+      },
+      "iconSize": 14,
+      "labelColor": {
+        "solid": {
+          "color": "{{dataColors.primary}}"
+        }
+      },
+      "labelFontFamily": "{{font.semibold.family}}",
+      "labelFontSize": "{{font.sizes.xs}}",
+      "labelBold": false,
+      "fillShow": true,
+      "fillColor": {
+        "solid": {
+          "color": "{{dataColors.primary_tint}}"
+        }
+      },
+      "fillTransparency": 0,
+      "borderShow": true,
+      "borderColor": {
+        "solid": {
+          "color": "{{dataColors.primary}}"
+        }
+      },
+      "borderWidth": 1,
+      "borderTransparency": 0,
+      "shadowShow": false,
+      "glowShow": false
+    },
+    {
+      "$id": "state:disabled",
+      "iconShow": true,
+      "iconColor": {
+        "solid": {
+          "color": "{{otherColors.gray}}"
+        }
+      },
+      "iconSize": 14,
+      "labelColor": {
+        "solid": {
+          "color": "{{otherColors.gray}}"
+        }
+      },
+      "labelFontFamily": "{{font.semibold.family}}",
+      "labelFontSize": "{{font.sizes.xs}}",
+      "labelBold": false,
+      "fillShow": true,
+      "fillColor": {
+        "solid": {
+          "color": "{{otherColors.white}}"
+        }
+      },
+      "fillTransparency": 0,
+      "borderShow": true,
+      "borderColor": {
+        "solid": {
+          "color": "{{borders.color}}"
+        }
+      },
+      "borderWidth": 1,
+      "borderTransparency": 0,
+      "shadowShow": false,
+      "glowShow": false
+    }
+  ]
+}

@@ -1,9 +1,18 @@
 {
-  "$schema": "https://raw.githubusercontent.com/microsoft/powerbi-desktop-samples/refs/heads/main/Report%20Theme%20JSON%20Schema/reportThemeSchema-2.160.json",
+  "$schema": "https://raw.githubusercontent.com/microsoft/powerbi-desktop-samples/refs/heads/main/Report%20Theme%20JSON%20Schema/reportThemeSchema-2.161.json",
   "name": "tableEx",
   "visualStyles": {
     "tableEx": {
       "*": {
+        "spacing": [
+          {
+            "spaceBelowTitle": 6,
+            "spaceBelowSubTitle": 4,
+            "spaceAbovePlotArea": 0,
+            "customizeSpacing": true
+          }
+        ],
+        "actionButtonSection": "{{def.table.actionButtonSection}}",
         "columnHeaders": "{{def.table.columnHeaders}}",
         "grid": "{{def.table.grid}}",
         "values": "{{def.table.values}}",

@@ -20,7 +20,7 @@ In Power BI Desktop, open **View → Themes → Browse for themes** and pick the
 The release also has `Sightline-Preview.pbix`, the preview report with its data, so you can
 click through every visual before you put the theme on your own report.
 
-The theme sets a 1920×1080 page and is tested with Power BI Desktop 2.160.
+The theme sets a 1920×1080 page and is tested with Power BI Desktop 2.161.
 
 ## Screenshots
 

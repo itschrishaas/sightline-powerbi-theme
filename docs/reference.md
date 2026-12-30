@@ -266,7 +266,7 @@ Extend `chartPalette` in `src/variables.json` and `src/themes/dark.json`. The ga
 
 ```json
 {
-  "$schema": "https://raw.githubusercontent.com/microsoft/powerbi-desktop-samples/refs/heads/main/Report%20Theme%20JSON%20Schema/reportThemeSchema-2.160.json",
+  "$schema": "https://raw.githubusercontent.com/microsoft/powerbi-desktop-samples/refs/heads/main/Report%20Theme%20JSON%20Schema/reportThemeSchema-2.161.json",
   "name": "<visualType>",
   "visualStyles": {
     "<visualType>": {
@@ -572,8 +572,21 @@ preset), `categoryAxisPlain` (without gridline properties, for `waterfallChart`)
   theme's `visualStyles` against `themeCollection.customTheme.reportVersionAtImport.visual` in
   `report.json`. If an object is newer than that version, nothing about it renders, and nothing
   reports an error. When you copy a theme into a report by script, set `visual` to the version
-  Desktop writes into the report's `visual.json` files (`2.15.0` for Desktop 2.160). Found with
+  Desktop writes into the report's `visual.json` files (`2.15.0` for Desktop 2.160, `2.16.0` for Desktop 2.161). Found with
   the card trend objects; see _Card trend charts_.
+
+- **Some defaults come from Power BI's base theme.** Fluent2-CY26SU11 shows the Filter and Sort
+  action buttons on tables and matrices and adds 16 px above the content of every visual
+  (`spacing.spaceAbovePlotArea`). This theme switches the buttons off and sets the space to 0 on
+  tables, matrices and the gauge, and to 6 px elsewhere (at 0, card and slicer titles touch the
+  tile).
+  To use the buttons, switch on _General → Action buttons_ on the visual. Their look comes from
+  `src/definitions/table/actionButtonSection.json`: `xs` text and a 14 px icon in `text_muted` on
+  the card colour with a `borders.color` hairline, and `primary` on `primary_tint` while
+  selected. The state entries need `"$id": "state:default"` and so on.
+- **Matrix total positions need import version 2.16.0** (Desktop 2.161). The theme sets
+  `rowTotal.rowGrandTotalPosition: "Bottom"` and `subTotals.rowSubtotalsPositionV2: "Top"`. Below
+  that version both are ignored and Power BI's default applies, which looks the same.
 
 ## Not controllable via a theme
 
@@ -603,6 +616,8 @@ The build gates check the theme file: its schema and the design rules above. Not
 - `PBIR_VISUAL_TYPE_UNKNOWN` for a native Gantt visual in the report, for the same reason.
 - `PBIR_FORMATTING_PROP_UNKNOWN` for `categoryAxis.autoExpand` on charts with a hierarchy axis or a field parameter. It is set in the report, not the theme, and is in schema 2.159.
 - 10 × `PBIR_FORMATTING_OBJECT_UNKNOWN` for the card trend objects on `cardVisual` (`trendVisualLibrary`, `lineTrendVisual`, `barColumnTrendVisual`, `cartesianTrendVisual`, `valueAxis`, `shapeMapTrendVisual` in `"*"`, plus the copies in `KPI Tile` and `Dark KPI Card`). They are in schema 2.160 and render in Desktop 2.160; CLI 0.5.0 predates them.
+- 4 × `PBIR_THEME_VISUAL_PROP_UNKNOWN` for `rowTotal.rowGrandTotalPosition` and `subTotals.rowSubtotalsPositionV2` on `pivotTable`, and 2 × `PBIR_FORMATTING_OBJECT_UNKNOWN` for `actionButtonSection` on `tableEx` and `pivotTable`. In schema 2.161 and applied by Desktop 2.161; CLI 0.5.0 predates them.
+- `PBIR_VCO_UNKNOWN` for `actionButtonSection` on a table or matrix with the action buttons switched on (two on the *Tables & Matrix* page). Same reason, set in the report instead of the theme.
 - `PBIR_ROLE_UNKNOWN` for the role `TrendVisualCategory` on a card with a trend axis. It is the role Desktop 2.160 writes; CLI 0.5.0 predates it.
 - `PBIR_SCHEMA_UNREACHABLE` when the CLI cannot download a schema, and the warning `PBIR_SLICER_HEADER_MAY_CLIP` for a dropdown slicer in an 88 px header row. Neither is about the theme.
 

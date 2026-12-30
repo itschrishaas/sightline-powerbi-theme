@@ -93,6 +93,17 @@ Each of these looked like a theme bug and was not, or looked fine and was broken
   `BoldHeaderFlashyRows`, `Sparse`, `Condensed`. Without a theme style of that name they
   render like `"*"`, or break. The theme defines all of them; keep it that way when you
   change table tokens. The tile slicer's `Tab` is the same case.
+- **The base theme leaks through.** Anything the theme leaves out comes from Microsoft's base
+  theme, and that changes between releases. Fluent2-CY26SU11 added `actionButtonSection.show:
+  true` on tables and matrices and `spacing.spaceAbovePlotArea: 16` on everything. When a
+  release moves visuals around, compare `StaticResources/SharedResources/BaseThemes/` first.
+- **Action buttons use their own state ids.** `actionButtonSection` entries need `"$id":
+  "state:default"` (`state:hover`, `state:selected`, `state:disabled`). With `"default"` or no
+  `$id`, colours are ignored without an error. `show`, `position` and the section padding go in
+  the entry without `$id`. The design lives in `src/definitions/table/actionButtonSection.json`.
+- **Matrix subtotal position has two properties.** Below import version 2.16.0 Desktop reads
+  `subTotals.rowSubtotalsPosition`, from 2.16.0 on only `rowSubtotalsPositionV2`. The theme sets
+  V2. `rowTotal.rowGrandTotalPosition` also needs 2.16.0.
 - **Matrix totals read backwards:** `pivotTable.columnTotal` is the Total _column_,
   `rowTotal` the Total _row_.
 - **Tile slicer (`advancedSlicerVisual`):** the muted tab track (`layout.backgroundShow`)
@@ -126,14 +137,17 @@ formatting lookup). If they are installed:
    `pbi/Preview.Report/definition/report.json` (`themeCollection.customTheme.name` and the
    `RegisteredResources` item), and delete the old file. Set
    `themeCollection.customTheme.reportVersionAtImport.visual` to the visual schema version
-   Desktop writes (`2.15.0` for Desktop 2.160): objects newer than that version are ignored.
+   Desktop writes (`2.16.0` for Desktop 2.161): objects newer than that version are ignored.
 2. `powerbi-report-author validate pbi/Preview.Report`. These findings are known and accepted:
-   `PBIR_THEME_VISUAL_PROP_UNKNOWN` for `padding.*` on `cardVisual` and `advancedSlicerVisual`,
+   `PBIR_THEME_VISUAL_PROP_UNKNOWN` for `padding.*` on `cardVisual` and `advancedSlicerVisual`
+   and for `rowGrandTotalPosition` and `rowSubtotalsPositionV2` on `pivotTable`,
+   `PBIR_FORMATTING_OBJECT_UNKNOWN` for `actionButtonSection` on `tableEx` and `pivotTable`,
    `PBIR_FORMATTING_OBJECT_UNKNOWN` for `slicer.dropdown` and for the card trend objects
    (`trendVisualLibrary`, `lineTrendVisual`, `barColumnTrendVisual`, `cartesianTrendVisual`,
    `valueAxis`, `shapeMapTrendVisual`), `PBIR_THEME_VISUAL_UNKNOWN` and
    `PBIR_VISUAL_TYPE_UNKNOWN` for `ganttChart`, `PBIR_FORMATTING_PROP_UNKNOWN` for
    `categoryAxis.autoExpand`, `PBIR_ROLE_UNKNOWN` for the card role `TrendVisualCategory`,
+   `PBIR_VCO_UNKNOWN` for `actionButtonSection` on a visual with the buttons switched on,
    `PBIR_SCHEMA_UNREACHABLE`, and the warning
    `PBIR_SLICER_HEADER_MAY_CLIP`. Anything else is a real error.
 3. `powerbi-desktop reload`, then screenshot the affected pages. A screenshot taken right

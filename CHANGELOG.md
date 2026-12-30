@@ -7,11 +7,27 @@ version; new presets, new tokens and visual refinements are a minor version.
 
 ## [Unreleased]
 
+## [1.2.0] - 2026-12-30
+
+After you import this version, tables and matrices lose their Filter and Sort buttons, and content
+sits closer to the visual title. Check pages where a visual was sized to the old spacing.
+
+- Tables and matrices no longer show the **Filter** and **Sort** action buttons by default.
+  Power BI's base theme (Fluent2-CY26SU11) switches them on, which pushed the content down.
+  Switch them on per visual under _General → Action buttons_. They are styled for that case:
+  small outline buttons level with the title, tinted in the primary colour while selected. The
+  *Tables & Matrix* page of the preview shows them.
+- Less space between the title and the content: `spaceAbovePlotArea` is 0 on tables, matrices
+  and the gauge, and 6 px on everything else. The same base theme adds 16 px there, on top of
+  `spaceBelowTitle`. Cards and slicers need the 6 px, or the title touches the tile.
+- Matrix: the row grand total is at the bottom and row subtotals are at the top, now set
+  explicitly. This looks the same as Power BI's own default. The two properties need Desktop
+  2.161 and a theme import version of 2.16.0.
+- Schema 2.161.
 - Text class `title` is 13 pt instead of 23 pt. Power BI uses it for axis titles, small
   multiple titles, slicer headers and the multi-row card title, not for page titles, so an
-  axis title switched on rendered larger than the visual title above it. Visual titles
-  (`largeTitle`, 19 pt, the *Large title* text style in the Theme pane) are unchanged, and the
-  `Page Header` textbox preset keeps 23 pt.
+  axis title switched on rendered larger than the visual title above it. The `Page Header`
+  textbox preset keeps 23 pt.
 - Text class `largeTitle` is 16 pt instead of 19 pt, and visual titles and the
   `Section Header` shape preset read it instead of `header`. Visual titles already rendered at
   16 pt, so nothing changes on the page; the class now matches what is drawn, and the colour
@@ -109,6 +125,7 @@ First public release.
   chart panels left over from Power BI's base theme.
 - Preview report (`pbi/Preview.pbip`) showing every visual type on fictional data.
 
-[Unreleased]: https://github.com/itschrishaas/sightline-powerbi-theme/compare/v1.1.0...HEAD
+[Unreleased]: https://github.com/itschrishaas/sightline-powerbi-theme/compare/v1.2.0...HEAD
+[1.2.0]: https://github.com/itschrishaas/sightline-powerbi-theme/releases/tag/v1.2.0
 [1.1.0]: https://github.com/itschrishaas/sightline-powerbi-theme/releases/tag/v1.1.0
 [1.0.0]: https://github.com/itschrishaas/sightline-powerbi-theme/releases/tag/v1.0.0
